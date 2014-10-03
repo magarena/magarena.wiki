@@ -1,5 +1,13 @@
-![](http://magarena.googlecode.com/hg/resources/magic/data/icons/wizard.png)
-Fantasy card strategy game against computer opponent
+<table>
+<tr>
+<td>
+<img src="http://magarena.googlecode.com/hg/resources/magic/data/icons/wizard.png" alt="Magarena wiz" border="0" height="128" width="128"></td>
+<td rowspan="2">
+<h2>Magarena</h2>
+<br/>
+<h3>Fantasy card strategy game against computer opponent</h3></td>
+</tr>
+</table> 
 
 # About Magarena
 
