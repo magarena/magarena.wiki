@@ -25,7 +25,7 @@ Scripting Guide
 - [[List of Costs]]
 - [[List of Abilities]]
 - [[List of Effects]]
-- [List of Conditions](/magarena/magarena/wiki/ConditionList)
+- [[List of Conditions]]
 - [[Table of Timings]]
 - Groovy Code
   - [Groovy File Setup](/magarena/magarena/wiki/GroovyCode)
