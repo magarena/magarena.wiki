@@ -7,7 +7,7 @@ You can examine the structure of a card script by opening any of the text files 
 
 Below is an example of a card script:
 
-~~~~ {.prettyprint}
+```
 name=Abbey Griffin
 image=http://mtgimage.com/card/abbey%20griffin.jpg
 value=2.165
@@ -18,7 +18,7 @@ cost={3}{W}
 pt=2/2
 ability=flying;vigilance
 timing=main
-~~~~
+```
 
 A card script is a series of name, value pairs separated by the equals sign. Each name can only appear once.
 
@@ -53,7 +53,7 @@ Possible values are found here [[Table of Timings]] (mandatory)
 
 Another example of a card script:
 
-~~~~ {.prettyprint}
+```
 name=Higure, the Still Wind
 url=http://magiccards.info/query?q=!higure,%20the%20still%20wind
 image=http://mtgimage.com/card/higure,%20the%20still%20wind.jpg
@@ -67,7 +67,7 @@ ability=Ninjutsu {2}{U}{U};\
         Whenever SN deals combat damage to a player, you may search your library for a Ninja card, reveal it, and put it into your hand. If you do, shuffle your library.;\
         {2}: Target Ninja creature can't be blocked this turn.
 timing=main
-~~~~
+```
 
 Enchantments[](#Enchantments)
 =============================
@@ -117,7 +117,7 @@ target choice
 
 An example of an enchantment card script:
 
-~~~~ {.prettyprint}
+```
 name=Boar Umbra
 url=http://magiccards.info/roe/en/179.html
 image=http://magiccards.info/scans/en/roe/179.jpg
@@ -130,7 +130,7 @@ given_pt=3/3
 ability=totem armor
 timing=aura
 enchant=pump,pos creature
-~~~~
+```
 
 Cards that require Groovy code[](#Cards_that_require_Groovy_code)
 =================================================================
@@ -149,7 +149,7 @@ For example, Spirit of the Night can be written using Groovy. Its card script is
 
 `Magarena/Spirit_of_the_Night.txt`
 
-~~~~ {.prettyprint}
+```
 name=Spirit of the Night
 url=http://magiccards.info/mr/en/44.html
 image=http://magiccards.info/scans/en/mr/44.jpg
@@ -162,11 +162,11 @@ pt=6/5
 ability=flying;trample;haste;protection from black
 timing=main
 requires_groovy_code
-~~~~
+```
 
 The corresponding Groovy script is `Magarena/Spirit_of_the_Night.groovy`
 
-~~~~ {.prettyprint}
+```Groovy
 [
     new MagicStatic(MagicLayer.Ability) {
         @Override
@@ -177,7 +177,7 @@ The corresponding Groovy script is `Magarena/Spirit_of_the_Night.groovy`
         }
     }
 ]
-~~~~
+```
 
 If the card script specifies the `requires_groovy_code` property, then it requires a separate groovy file. If we take "Guardians' Pledge" as an example, it consists of the following:
 
