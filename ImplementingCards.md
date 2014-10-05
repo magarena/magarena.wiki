@@ -3,7 +3,8 @@ Some of the information on this page is likely to change as we are in the proces
 Base structure of a card script[](#Base_structure_of_a_card_script)
 ===================================================================
 
-You can examine the base structure of a card script by opening any of the text files in release/magarena/scripts/\
+You can examine the base structure of a card script by opening any of the text files in release/magarena/scripts/
+
 Below is an example of a card script:
 
 ~~~~ {.prettyprint}
