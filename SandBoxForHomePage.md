@@ -1,8 +1,8 @@
 ### Screenshots[](#Screenshots)
 
   ---------------------------------------------------------------------------------------------------------------------------------------------
-  [![](http://wiki.magarena.googlecode.com/hg/screenshots/maincombat.jpg)](http://wiki.magarena.googlecode.com/hg/screenshots/maincombat.jpg)
-  [![](http://wiki.magarena.googlecode.com/hg/screenshots/deckeditor.jpg)](http://wiki.magarena.googlecode.com/hg/screenshots/deckeditor.jpg)
+  [[screenshots/maincombat.jpg]]
+  [[screenshots/deckeditor.jpg]]
   ---------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Acknowledgements[](#Acknowledgements)
