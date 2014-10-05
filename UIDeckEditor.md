@@ -12,6 +12,6 @@ A deck needs to be compliant with the following rules or you will not be able to
 -   The minimun deck size is 40.
 -   A deck may contain no more than 4 copies of any named card, with the exception of "basic lands".
 
-Just as on the [Deck View screen](/p/magarena/wiki/UIDeckView), the Duel menu allows you to load or save a deck.
+Just as on the [Deck View screen](/magarena/magarena/wiki/UIDeckView), the Duel menu allows you to load or save a deck.
 
-Once you've finished constructing your deck, you can start the game by chosing 'Play game' from the Duel menu, or click the 'Close' button to go back to the [Deck View screen](/p/magarena/wiki/UIDeckView).
+Once you've finished constructing your deck, you can start the game by chosing 'Play game' from the Duel menu, or click the 'Close' button to go back to the [Deck View screen](/magarena/magarena/wiki/UIDeckView).

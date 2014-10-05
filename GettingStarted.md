@@ -37,9 +37,9 @@ Please refer to the new version forum announcement or click on *Help -\> README*
 
 ### Download new card images[](#Download_new_card_images)
 
-For obvious reasons the downloaded zip file does not contain any card images - at the time of writing there are over 14,000 cards which can be viewed in the [Card Explorer](/p/magarena/wiki/UICardExplorer) which requires approximately one and a half gigabytes of disk space for the images.
+For obvious reasons the downloaded zip file does not contain any card images - at the time of writing there are over 14,000 cards which can be viewed in the [Card Explorer](/magarena/magarena/wiki/UICardExplorer) which requires approximately one and a half gigabytes of disk space for the images.
 
-Card images can easily be downloaded using the [Download Card Images dialog](/p/magarena/wiki/UIDownloadImages). Proxy settings can be updated in the Preferences dialog.
+Card images can easily be downloaded using the [Download Card Images dialog](/magarena/magarena/wiki/UIDownloadImages). Proxy settings can be updated in the Preferences dialog.
 
 ### Import existing data (including card images)[](#Import_existing_data_(including_card_images))
 

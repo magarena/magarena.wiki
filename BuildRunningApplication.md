@@ -1,4 +1,4 @@
-See the documentation for [cloning the repository](http://code.google.com/p/magarena/wiki/CloningRepository) before reading this guide.
+See the documentation for [cloning the repository](http://code.google.com/magarena/magarena/wiki/CloningRepository) before reading this guide.
 
 In order to build the package, we need to use the build.xml file provided, this tells the system how to build and compile the source code. Right click on build.xml, select Run As -\> Ant build.
 

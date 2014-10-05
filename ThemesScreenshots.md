@@ -1,7 +1,7 @@
 Magarena themes[](#Magarena_themes)
 ===================================
 
-Magarena allows you to [customize](/p/magarena/wiki/CustomizingMagarena#Themes) its look-and-feel using themes. Below are screenshots of each theme, some of which are included by default and others have to be [downloaded](http://code.google.com/p/magarena/downloads/list) separately.
+Magarena allows you to [customize](/magarena/magarena/wiki/CustomizingMagarena#Themes) its look-and-feel using themes. Below are screenshots of each theme, some of which are included by default and others have to be [downloaded](http://code.google.com/p/magarena/downloads/list) separately.
 
 Blackswamp[](#Blackswamp)
 -------------------------

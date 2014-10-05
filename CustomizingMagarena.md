@@ -46,7 +46,7 @@ Magarena provides the following default themes :
 -   granite
 -   opal
 
-It is however possible to create downloadable user themes. All themes can be found on the [download page](http://code.google.com/p/magarena/downloads/list). An overview of how they look can be found [here](/p/magarena/wiki/ThemesScreenshots). There are two ways to place a theme in the mods folder :
+It is however possible to create downloadable user themes. All themes can be found on the [download page](http://code.google.com/magarena/magarena/downloads/list). An overview of how they look can be found [here](/p/magarena/wiki/ThemesScreenshots). There are two ways to place a theme in the mods folder :
 
 -   a theme folder with a name ending with **`_`theme**
 -   a theme zip file with a filename ending with **`_`theme.zip**

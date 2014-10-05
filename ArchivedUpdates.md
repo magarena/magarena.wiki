@@ -87,7 +87,7 @@ This release includes 8 premade decks and 119 cards. More cards have been conver
 
 This release includes two new AIs, a honest Monte Carlo Tree Search AI and a cheating Vegas AI. We have been experimenting with an honest Monte Carlo Tree Search AI for a while but its performance was rather poor. The breakthrough was to use a random selection of the opponent's library as the opponent's hand during the random playout phase of the AI.
 
-We [benchmarked](https://code.google.com/p/magarena/wiki/AIComparison) all current AIs. The strongest is the cheating version of the Monte Carlo Tree Search AI at level 8. Surprisingly, the honest version at level 8 is the second strongest, outperforming even the cheating Minimax AI at level 8.
+We [benchmarked](https://code.google.com/magarena/magarena/wiki/AIComparison) all current AIs. The strongest is the cheating version of the Monte Carlo Tree Search AI at level 8. Surprisingly, the honest version at level 8 is the second strongest, outperforming even the cheating Minimax AI at level 8.
 
 ### 29th Mar 2013: 1.36 released[](#29th_Mar_2013:_1.36_released)
 
@@ -153,13 +153,13 @@ The color property in the card script is now derived from the cost if it is not 
 
 ### 1st July 2012: 1.27 released[](#1st_July_2012:_1.27_released)
 
-This release adds three premade decks, 157 new cards, and improvements to the [card script](https://code.google.com/p/magarena/wiki/ImplementingCards). Under the hood, there is a major change to the way continous effects are applied to permanents.
+This release adds three premade decks, 157 new cards, and improvements to the [card script](https://code.google.com/magarena/magarena/wiki/ImplementingCards). Under the hood, there is a major change to the way continous effects are applied to permanents.
 
 ### 26th May 2012: 1.26 released[](#26th_May_2012:_1.26_released)
 
-It is the last weekend of May and time for another release of Magarena. This release adds four new premade decks, 47 new cards, and a bunch of bug fixes. For more details, check out the [changelog](http://code.google.com/p/magarena/source/browse/release/README.txt#55).
+It is the last weekend of May and time for another release of Magarena. This release adds four new premade decks, 47 new cards, and a bunch of bug fixes. For more details, check out the [changelog](http://code.google.com/magarena/magarena/source/browse/release/README.txt#55).
 
-Look forward to hearing your feedback on our [forum](http://www.slightlymagic.net/forum/viewforum.php?f=82) and [issues page](https://code.google.com/p/magarena/issues/list).
+Look forward to hearing your feedback on our [forum](http://www.slightlymagic.net/forum/viewforum.php?f=82) and [issues page](https://code.google.com/magarena/magarena/issues/list).
 
 ### 29th April March 2012: 1.25 released[](#29th_April_March_2012:_1.25_released)
 
@@ -179,7 +179,7 @@ The game now show counters for every permanent, not just for creatures, and disp
 
 ### 28th January 2012: 1.22 released[](#28th_January_2012:_1.22_released)
 
-End of the month and a new release as usual. This release fixed a handful of bugs, adds an option that hopefully makes using the game on a touchscreen easier and adds 17 new decks for you to play around with. There's a known bug ([ issue 112 ](/p/magarena/issues/detail?id=112 "aether vial's and Legacy's Allure abilities missing") - AEther Vial's and Legacy's Allure's abilities don't work) that we hope to fix soon. A list of all changes can be found in the [Change Log](http://code.google.com/p/magarena/source/browse/release/README.txt?r=bda15422a9e6#55).
+End of the month and a new release as usual. This release fixed a handful of bugs, adds an option that hopefully makes using the game on a touchscreen easier and adds 17 new decks for you to play around with. There's a known bug ([ issue 112 ](/magarena/magarena/issues/detail?id=112 "aether vial's and Legacy's Allure abilities missing") - AEther Vial's and Legacy's Allure's abilities don't work) that we hope to fix soon. A list of all changes can be found in the [Change Log](http://code.google.com/p/magarena/source/browse/release/README.txt?r=bda15422a9e6#55).
 
 ### 26th December 2011: 1.21 released[](#26th_December_2011:_1.21_released)
 
@@ -248,7 +248,7 @@ This is a bug fix release for 1.20.
 -   fixed: description of Searing Touch says it deals 3 damage when it should be only 1 damage
 -   fixed: opening the Keywords/Readme screen would cause keyboard shortcuts to stop working
 
-Documentation on card script can be found at [ImplementingCards](/p/magarena/wiki/ImplementingCards)
+Documentation on card script can be found at [ImplementingCards](/magarena/magarena/wiki/ImplementingCards)
 
 ### 26th November 2011: Critical bug with card abilities found[](#26th_November_2011:_Critical_bug_with_card_abilities_found)
 
@@ -270,13 +270,13 @@ This release is brought to you by beholder, melvin, and wait321. There are lots 
 
 A creature enchanged with Pacifism could still attack due to a bug in the way the game state is copied for the AI. This has been fixed in the developer build.
 
-Updates before 1.18 has been archived at [ArchivedUpdates](/p/magarena/wiki/ArchivedUpdates).
+Updates before 1.18 has been archived at [ArchivedUpdates](/magarena/magarena/wiki/ArchivedUpdates).
 
 Added a screenshots section to the home page and a Screenshots wiki page. -- melvin
 
 ### 23th September 2011: 1.18 released[](#23th_September_2011:_1.18_released)
 
-Version 1.18 is released! This release is brought to you by beholder, melvin, and wait321. We have a ton of new cards, bug fixes, and major changed under the hood. Details in the [README](http://code.google.com/p/magarena/source/browse/release/README.txt?r=86e14708b248b85ee8709c3467e5e10151f016e4). -- melvin
+Version 1.18 is released! This release is brought to you by beholder, melvin, and wait321. We have a ton of new cards, bug fixes, and major changed under the hood. Details in the [README](http://code.google.com/magarena/magarena/source/browse/release/README.txt?r=86e14708b248b85ee8709c3467e5e10151f016e4). -- melvin
 
 ### 13th September 2011: Noble Hierarch's missing mana ability fixed[](#13th_September_2011:_Noble_Hierarch's_missing_mana_ability)
 
@@ -290,13 +290,13 @@ We have also added a crash log to the game. Whenever the game crashes, it will w
 
 As a small bonus, there are about 30+ new cards in this bug fix release.
 
-See [README](http://code.google.com/p/magarena/source/browse/release/README.txt?r=22f9948d325bcf1a2486346ae5cf8460e9b0f91d) for the full changelog. -- melvin
+See [README](http://code.google.com/magarena/magarena/source/browse/release/README.txt?r=22f9948d325bcf1a2486346ae5cf8460e9b0f91d) for the full changelog. -- melvin
 
 ### 26th August 2011: 1.17 released[](#26th_August_2011:_1.17_released)
 
 A new release in time for the weekend :) This release is brought to you by beholder and melvin.
 
-Thanks to the efforts of beholder, a number of cards was added, bringing the total number of cards supported by Magarena to 945. A number of significant issues have also been fixed. For more details, please refer to the [README](http://code.google.com/p/magarena/source/browse/release/README.txt?r=e26685c39167396eaf778fe11cc1a7998f258895) -- melvin
+Thanks to the efforts of beholder, a number of cards was added, bringing the total number of cards supported by Magarena to 945. A number of significant issues have also been fixed. For more details, please refer to the [README](http://code.google.com/magarena/magarena/source/browse/release/README.txt?r=e26685c39167396eaf778fe11cc1a7998f258895) -- melvin
 
 ### 22nd August 2011: Working Mac startup script[](#22nd_August_2011:_Working_Mac_startup_script)
 
@@ -312,7 +312,7 @@ Many thanks to those who have tried the 1.16 release and provided feedback via t
 
 ### 25th July 2011: 1.16 released[](#25th_July_2011:_1.16_released)
 
-Time of the month for another release of Magarena. In version 1.16, the GUI should be much more responsive when playing against the computationally intensive Monte Carlo AI and you can now play against a variant of the Minimax AI that cheats. See the [README](http://code.google.com/p/magarena/source/browse/release/README.txt?r=1b3212f2195cbf7aed652561dc7f6d173daa8054) file for a more detailed changelog. -- melvin
+Time of the month for another release of Magarena. In version 1.16, the GUI should be much more responsive when playing against the computationally intensive Monte Carlo AI and you can now play against a variant of the Minimax AI that cheats. See the [README](http://code.google.com/magarena/magarena/source/browse/release/README.txt?r=1b3212f2195cbf7aed652561dc7f6d173daa8054) file for a more detailed changelog. -- melvin
 
 ### 21st June 2011: 1.15 released[](#21st_June_2011:_1.15_released)
 
@@ -324,9 +324,9 @@ Update: The download for 1.15 has been taken down as I have not gotten permissio
 
 Version 1.15 is released coming soon. There are 14 new cards and the cards have been reorganized into standard, extended, legacy cubes and all (vintage) cubes.
 
-1.15 includes two core engine changes to the combat damage phase and state-based actions to fix two long standing issues ([issue 7](http://code.google.com/p/magarena/issues/detail?id=7&can=1), [issue 11](http://code.google.com/p/magarena/issues/detail?id=11&can=1)). The game also tries to skip certain steps more intelligently so there is less clicking to pass priorirty.
+1.15 includes two core engine changes to the combat damage phase and state-based actions to fix two long standing issues ([issue 7](http://code.google.com/magarena/magarena/issues/detail?id=7&can=1), [issue 11](http://code.google.com/p/magarena/issues/detail?id=11&can=1)). The game also tries to skip certain steps more intelligently so there is less clicking to pass priorirty.
 
-For more details, please read the [README](http://code.google.com/p/magarena/source/browse/release/README.txt?r=6d382971bc56c24015f32e004a1b20ed01a2ff50) file -- melvin
+For more details, please read the [README](http://code.google.com/magarena/magarena/source/browse/release/README.txt?r=6d382971bc56c24015f32e004a1b20ed01a2ff50) file -- melvin
 
 ### 30th May 2011: 1.14a released[](#30th_May_2011:_1.14a_released)
 
@@ -345,4 +345,4 @@ Magarena 1.14 is released! There is only one new card in this release but there 
 
 The mercurial repository is up and issues have been migrated over from the original site.
 
-**Developers wanted!** If you play Magic: The Gathering, know how to program in Java, and want to contribute to making this a better game, [join our mailing list](http://groups.google.com/group/magarena/subscribe) and make a posting . Or simply make a [server side clone](http://code.google.com/p/magarena/source/clones) of the repository and start hacking. -- melvin
+**Developers wanted!** If you play Magic: The Gathering, know how to program in Java, and want to contribute to making this a better game, [join our mailing list](http://groups.google.com/group/magarena/subscribe) and make a posting . Or simply make a [server side clone](http://code.google.com/magarena/magarena/source/clones) of the repository and start hacking. -- melvin

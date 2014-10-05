@@ -44,18 +44,18 @@ color: Color(s) of this card. Automatically derived from cost if not specified. 
 
 pt: Power/toughness.
 
-mana: describes the mana abilities of lands, affects deck generation. See [ManaProperty](/p/magarena/wiki/ManaProperty)
+mana: describes the mana abilities of lands, affects deck generation. See [ManaProperty](/magarena/magarena/wiki/ManaProperty)
 
-ability: Includes all abilities (activated,triggered and static). [List of Abilities](/p/magarena/wiki/AbilityList) has a list of available abilities. Abilities are separated by ';' a new line is represented as a combined ';\\'
+ability: Includes all abilities (activated,triggered and static). [List of Abilities](/magarena/magarena/wiki/AbilityList) has a list of available abilities. Abilities are separated by ';' a new line is represented as a combined ';\\'
 
-effect: Instant/sorcery effect. [List of Effects](/p/magarena/wiki/EffectList) has a list of available effects.
+effect: Instant/sorcery effect. [List of Effects](/magarena/magarena/wiki/EffectList) has a list of available effects.
 
 set\_pt: Sets the power and toughness on a permanent. Mainly used on Auras that can animate permanents. (e.g. Living Terrain)
 
 given\_ability: grants additional ability to the "attached" card
 
 -   mainly used on Auras that can animate permanents. (e.g. Wind Zendikon) Other Auras would use the Ability "Enchanted `<permanent>` has `<ability>`"
--   supported abilities: [List of Abilities](/p/magarena/wiki/AbilityList) has a list of available abilities.
+-   supported abilities: [List of Abilities](/magarena/magarena/wiki/AbilityList) has a list of available abilities.
 
 given\_type: grants an additional type to the "attached" card
 
@@ -65,7 +65,7 @@ given\_color: grants additional color to the "attached" card
 
 -   for example Angelic Armaments has "given\_color=w"
 
-timing: Used by the AI. possible values are found here [Timings](/p/magarena/wiki/TimingTable) (mandatory)
+timing: Used by the AI. possible values are found here [Timings](/magarena/magarena/wiki/TimingTable) (mandatory)
 
 Another example of a card script:
 

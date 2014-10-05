@@ -23,7 +23,7 @@ The game interface is simply structured with all information on the left and the
 Status Panel[](#Status_Panel)
 -----------------------------
 
-The status panel in detail (note that these icons are part of a [theme](/p/magarena/wiki/CustomizingMagarena#Themes) and may look different):
+The status panel in detail (note that these icons are part of a [theme](/magarena/magarena/wiki/CustomizingMagarena#Themes) and may look different):
 
 -   ![](http://magarena.googlecode.com/hg/release/Magarena/mods/mystic_theme/life.png) - Remaining life points.
 -   ![](http://magarena.googlecode.com/hg/release/Magarena/mods/mystic_theme/hand.png) - Cards in hand.
@@ -40,7 +40,7 @@ Highlighting[](#Highlighting)
   ![](http://wiki.magarena.googlecode.com/hg/screenshots/highlightGreen.jpg)   ![](http://wiki.magarena.googlecode.com/hg/screenshots/highlightRed.jpg)
   ---------------------------------------------------------------------------- --------------------------------------------------------------------------
 
-The game defaults to using a highlight to indicate usable cards. This highlight will be green for normal play and red for combat. You can change the type of highlighting or turn it off completely on the [Preferences panel](/p/magarena/wiki/UIPreferences).
+The game defaults to using a highlight to indicate usable cards. This highlight will be green for normal play and red for combat. You can change the type of highlighting or turn it off completely on the [Preferences panel](/magarena/magarena/wiki/UIPreferences).
 
 Menu options[](#Menu_options)
 -----------------------------

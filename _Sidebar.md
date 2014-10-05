@@ -1,89 +1,89 @@
-[About Magarena](/p/magarena/wiki/AboutMagarena)
+[About Magarena](/magarena/magarena/wiki/AboutMagarena)
 
-[Getting started](/p/magarena/wiki/GettingStarted)
+[Getting started](/magarena/magarena/wiki/GettingStarted)
 
 Player Guide
 
-[User Interface](/p/magarena/wiki/UIGeneral)
+[User Interface](/magarena/magarena/wiki/UIGeneral)
 
-[Main Menu](/p/magarena/wiki/UIStartup)
+[Main Menu](/magarena/magarena/wiki/UIStartup)
 
-[New duel](/p/magarena/wiki/UINewDuel)
+[New duel](/magarena/magarena/wiki/UINewDuel)
 
-[Deck view](/p/magarena/wiki/UIDeckView)
+[Deck view](/magarena/magarena/wiki/UIDeckView)
 
-[Deck Editor](/p/magarena/wiki/UIDeckEditor)
+[Deck Editor](/magarena/magarena/wiki/UIDeckEditor)
 
-[Game screen](/p/magarena/wiki/UIGameView)
+[Game screen](/magarena/magarena/wiki/UIGameView)
 
-[Card Explorer](/p/magarena/wiki/UICardExplorer)
+[Card Explorer](/magarena/magarena/wiki/UICardExplorer)
 
--   [Card Script Viewer](/p/magarena/wiki/UICardScriptViewer)
+-   [Card Script Viewer](/magarena/magarena/wiki/UICardScriptViewer)
 
-[Download images](/p/magarena/wiki/UIDownloadImages)
+[Download images](/magarena/magarena/wiki/UIDownloadImages)
 
-[Preferences](/p/magarena/wiki/UIPreferences)
+[Preferences](/magarena/magarena/wiki/UIPreferences)
 
-[Menu bar](/p/magarena/wiki/UIMenu)
+[Menu bar](/magarena/magarena/wiki/UIMenu)
 
-[Keyboard shortcuts](/p/magarena/wiki/UIKeyboardShortcuts)
+[Keyboard shortcuts](/magarena/magarena/wiki/UIKeyboardShortcuts)
 
-[Customizing Magarena](/p/magarena/wiki/CustomizingMagarena)
+[Customizing Magarena](/magarena/magarena/wiki/CustomizingMagarena)
 
--   [Themes screenshots](/p/magarena/wiki/ThemesScreenshots)
+-   [Themes screenshots](/magarena/magarena/wiki/ThemesScreenshots)
 
-[Reporting an issue](/p/magarena/wiki/ReportIssue)
+[Reporting an issue](/magarena/magarena/wiki/ReportIssue)
 
 Scripting Guide
 
-[Base Structure](/p/magarena/wiki/ImplementingCards)
+[Base Structure](/magarena/magarena/wiki/ImplementingCards)
 
-[Mana Property](/p/magarena/wiki/ManaProperty)
+[Mana Property](/magarena/magarena/wiki/ManaProperty)
 
-[List of Costs](/p/magarena/wiki/CostList)
+[List of Costs](/magarena/magarena/wiki/CostList)
 
-[List of Abilities](/p/magarena/wiki/AbilityList)
+[List of Abilities](/magarena/magarena/wiki/AbilityList)
 
-[List of Effects](/p/magarena/wiki/EffectList)
+[List of Effects](/magarena/magarena/wiki/EffectList)
 
-[List of Conditions](/p/magarena/wiki/ConditionList)
+[List of Conditions](/magarena/magarena/wiki/ConditionList)
 
-[Table of Timings](/p/magarena/wiki/TimingTable)
+[Table of Timings](/magarena/magarena/wiki/TimingTable)
 
 Groovy Code
 
-[Groovy File Setup](/p/magarena/wiki/GroovyCode)
+[Groovy File Setup](/magarena/magarena/wiki/GroovyCode)
 
-[Groovy Basics](/p/magarena/wiki/GroovyBasics)
+[Groovy Basics](/magarena/magarena/wiki/GroovyBasics)
 
-[Groovy Triggers](/p/magarena/wiki/GroovyTriggers)
+[Groovy Triggers](/magarena/magarena/wiki/GroovyTriggers)
 
--   [List of Groovy Triggers](/p/magarena/wiki/ListGroovyTrigger)
+-   [List of Groovy Triggers](/magarena/magarena/wiki/ListGroovyTrigger)
 
-[Groovy Activations](/p/magarena/wiki/GroovyActivations)
+[Groovy Activations](/magarena/magarena/wiki/GroovyActivations)
 
-[Groovy Events and Actions](/p/magarena/wiki/GroovyEvents)
+[Groovy Events and Actions](/magarena/magarena/wiki/GroovyEvents)
 
--   [List of Groovy Events](/p/magarena/wiki/ListGroovyEvents)
--   [List of Groovy Actions](/p/magarena/wiki/ListGroovyActions)
+-   [List of Groovy Events](/magarena/magarena/wiki/ListGroovyEvents)
+-   [List of Groovy Actions](/magarena/magarena/wiki/ListGroovyActions)
 
-[Groovy Statics](/p/magarena/wiki/GroovyStatics)
+[Groovy Statics](/magarena/magarena/wiki/GroovyStatics)
 
-[Developer Guide](/p/magarena/wiki/DeveloperInfo)
+[Developer Guide](/magarena/magarena/wiki/DeveloperInfo)
 
--   [Design principles](/p/magarena/wiki/GameDesign)
--   [Cloning the repository](/p/magarena/wiki/CloningRepository)
--   [Building the application](/p/magarena/wiki/BuildRunningApplication)
--   [Testing and debugging](/p/magarena/wiki/TestingAndDebugging)
--   [Release process](/p/magarena/wiki/ReleaseProcess)
--   [Solution to common issues](/p/magarena/wiki/CommonIssues)
+-   [Design principles](/magarena/magarena/wiki/GameDesign)
+-   [Cloning the repository](/magarena/magarena/wiki/CloningRepository)
+-   [Building the application](/magarena/magarena/wiki/BuildRunningApplication)
+-   [Testing and debugging](/magarena/magarena/wiki/TestingAndDebugging)
+-   [Release process](/magarena/magarena/wiki/ReleaseProcess)
+-   [Solution to common issues](/magarena/magarena/wiki/CommonIssues)
 
-[New cards for next release](/p/magarena/wiki/UpcomingCards)
+[New cards for next release](/magarena/magarena/wiki/UpcomingCards)
 
-[Artificial Intelligence](/p/magarena/wiki/AIOverview)
+[Artificial Intelligence](/magarena/magarena/wiki/AIOverview)
 
--   [MiniMax](/p/magarena/wiki/AIMinimax)
--   [Monte-Carlo Tree Search](/p/magarena/wiki/AIMonteCarloTreeSearch)
--   [AI comparison](/p/magarena/wiki/AIComparison)
+-   [MiniMax](/magarena/magarena/wiki/AIMinimax)
+-   [Monte-Carlo Tree Search](/magarena/magarena/wiki/AIMonteCarloTreeSearch)
+-   [AI comparison](/magarena/magarena/wiki/AIComparison)
 
-[Links](/p/magarena/wiki/Links)
+[Links](/magarena/magarena/wiki/Links)

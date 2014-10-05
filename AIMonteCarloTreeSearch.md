@@ -5,7 +5,7 @@ Game playing AIs make use of an abstraction called a game tree. Each node in the
 
 For most games, the game tree is very large, therefore the objective of the AI is to explore a subset of the game tree to determine the best move to make.
 
-Monte-Carlo Tree Search (MCTS) is a kind of new game playing AI developed in 2006. Compared to the traditional [Minimax](/p/magarena/wiki/AIMinimax) algorithm, MCTS has the advantage that it does not need any domain knowledge, works well on games with large branching factors, and be made to run in a fix amount of time. However, MCTS is unable to discover intricate lines of play that can lead to a win.
+Monte-Carlo Tree Search (MCTS) is a kind of new game playing AI developed in 2006. Compared to the traditional [Minimax](/magarena/magarena/wiki/AIMinimax) algorithm, MCTS has the advantage that it does not need any domain knowledge, works well on games with large branching factors, and be made to run in a fix amount of time. However, MCTS is unable to discover intricate lines of play that can lead to a win.
 
 Each iteration of MCTS consist of the followng four steps:
 
@@ -52,7 +52,7 @@ Root parallelization is a simple and easy way to utilize multiple core. The idea
 Evaluation Cut-off[](#Evaluation_Cut-off)
 -----------------------------------------
 
-Instead of always playing till the end of the game in a simulation, we can make use of an evaluation function (such as the one developed in the [Minimax implementation](/p/magarena/wiki/AIMinimax)) to terminate early when the result of the evaluation function is above/below a certain threshold. Alternatively, we can simulate random moves for a certain number of steps (3 turns) and then result of the evaluation function. This helps to reduce the time taken for a single simulation and increase the total number simulations we can execute.
+Instead of always playing till the end of the game in a simulation, we can make use of an evaluation function (such as the one developed in the [Minimax implementation](/magarena/magarena/wiki/AIMinimax)) to terminate early when the result of the evaluation function is above/below a certain threshold. Alternatively, we can simulate random moves for a certain number of steps (3 turns) and then result of the evaluation function. This helps to reduce the time taken for a single simulation and increase the total number simulations we can execute.
 
 References[](#References)
 =========================

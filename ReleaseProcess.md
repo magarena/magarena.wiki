@@ -15,9 +15,9 @@ Procedure[](#Procedure)
 
 Write release announcement in README.txt file
 
-Update [SandBoxForHomePage](/p/magarena/wiki/SandBoxForHomePage) wiki page with release announcement (copy from README.txt)
+Update [SandBoxForHomePage](/magarena/magarena/wiki/SandBoxForHomePage) wiki page with release announcement (copy from README.txt)
 
-Update links to download the release on [SandBoxForHomePage](/p/magarena/wiki/SandBoxForHomePage)
+Update links to download the release on [SandBoxForHomePage](/magarena/magarena/wiki/SandBoxForHomePage)
 
 Build release zips using "make zips"
 
@@ -39,8 +39,8 @@ Upload the zip files to the release page [https://github.com/magarena/magarena/r
 
     <ver>
 
-Copy content of [SandBoxForHomePage](/p/magarena/wiki/SandBoxForHomePage) to the home page (under Administer tab, click on project summary)
+Copy content of [SandBoxForHomePage](/magarena/magarena/wiki/SandBoxForHomePage) to the home page (under Administer tab, click on project summary)
 
-Move the previous release announcement to [ArchivedUpdates](/p/magarena/wiki/ArchivedUpdates)
+Move the previous release announcement to [ArchivedUpdates](/magarena/magarena/wiki/ArchivedUpdates)
 
 Announce the release on forum as an announcement

@@ -5,11 +5,11 @@ Preferences[](#Preferences)
 
 Theme
 
--   The game includes a few themes on default. You can download [more themes](http://code.google.com/p/magarena/downloads/list) or [create your own](/p/magarena/wiki/CustomizingMagarena#Themes).
+-   The game includes a few themes on default. You can download [more themes](http://code.google.com/magarena/magarena/downloads/list) or [create your own](/p/magarena/wiki/CustomizingMagarena#Themes).
 
 Avatar
 
--   Chose a set of avatar images. You can define custom player avatars by [making a theme](/p/magarena/wiki/CustomizingMagarena#Themes).
+-   Chose a set of avatar images. You can define custom player avatars by [making a theme](/magarena/magarena/wiki/CustomizingMagarena#Themes).
 
 Highlight - The game can highlight cards to indicate you can use them. Some options can be configured:
 

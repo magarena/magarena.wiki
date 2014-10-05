@@ -1,7 +1,7 @@
-Magarena 1.54 [Installation Guide](/p/magarena/wiki/GettingStarted) · [Change Log](https://code.google.com/p/magarena/source/browse/release/README.txt?r=ba9cb560166240d73ee55ab88e85a7ea3aa09cfd#70)[](#Magarena_1.54_%C2%B7)
+Magarena 1.54 [Installation Guide](/magarena/magarena/wiki/GettingStarted) · [Change Log](https://code.google.com/p/magarena/source/browse/release/README.txt?r=ba9cb560166240d73ee55ab88e85a7ea3aa09cfd#70)[](#Magarena_1.54_%C2%B7)
 ==============================================================================================================================================================================================================================
 
-Magarena is a single-player fantasy card game played against a computer opponent. The [rules](/p/magarena/wiki/GameRules) for Magarena are based on the [first modern collectible card game](http://en.wikipedia.org/wiki/Magic:_The_Gathering). Learn more [about Magarena](/p/magarena/wiki/AboutMagarena).
+Magarena is a single-player fantasy card game played against a computer opponent. The [rules](/magarena/magarena/wiki/GameRules) for Magarena are based on the [first modern collectible card game](http://en.wikipedia.org/wiki/Magic:_The_Gathering). Learn more [about Magarena](/p/magarena/wiki/AboutMagarena).
 
 #### [Download Magarena 1.54 for Windows/Linux](https://github.com/magarena/magarena/releases/download/1.54/Magarena-1.54.zip)
 
@@ -14,7 +14,7 @@ Related project: Project Firemind[](#Related_project:_Project_Firemind)
 
 [Project Firemind](http://firemind.ch) is an automated play testing service based on Magarena's AI. You can submit decks and have the AI play test them against other decks.
 
-28th September 2014: 1.54 released [(Archived Updates)](/p/magarena/wiki/ArchivedUpdates)[](#28th_September_2014:_1.54_released)
+28th September 2014: 1.54 released [(Archived Updates)](/magarena/magarena/wiki/ArchivedUpdates)[](#28th_September_2014:_1.54_released)
 --------------------------------------------------------------------------------------------------------------------------------
 
 In collaboration with Project Firemind, we've added a feature that lets you run duels from Project Firemind on your computer. You'll first need to obtain your access key from your Project Firemind profile page, then enter it in Settings -\> Run Firemind Worker.

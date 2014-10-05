@@ -18,10 +18,10 @@ This screen is used to define the settings, the players and their decks for a du
           Click this section to manage your player profiles.
 
   **C**   **AI Player Profile**\
-          Click this section to manage the AI player profiles. Three profiles are created by default representing the three types of AI that are currently implemented in Magarena - Les Vegas, Mini Max and Monty Carlo. Monty Carlo is considered to offer the best challenge (see [AIComparison](/p/magarena/wiki/AIComparison)).
+          Click this section to manage the AI player profiles. Three profiles are created by default representing the three types of AI that are currently implemented in Magarena - Les Vegas, Mini Max and Monty Carlo. Monty Carlo is considered to offer the best challenge (see [AIComparison](/magarena/magarena/wiki/AIComparison)).
 
   **D**   **Player Decks**\
           Click each of these sections to select the deck for each player.
   ------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Click Next when you're satisfied with your choices, that will take you to the [deck view screen](/p/magarena/wiki/UIDeckView).
+Click Next when you're satisfied with your choices, that will take you to the [deck view screen](/magarena/magarena/wiki/UIDeckView).

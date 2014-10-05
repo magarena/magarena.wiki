@@ -1,1 +1,1 @@
-move to [AIComparison](/p/magarena/wiki/AIComparison)
+move to [AIComparison](/magarena/magarena/wiki/AIComparison)

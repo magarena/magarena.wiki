@@ -3,7 +3,7 @@ Card Explorer[](#Card_Explorer)
 
 ![](http://wiki.magarena.googlecode.com/hg/screenshots/2014-card-explorer.jpg)
 
-The Card Explorer allows you to browse through all the cards at any time you wish. No changes to a deck can be made here, use the [Deck Editor](/p/magarena/wiki/UIDeckEditor) for that.
+The Card Explorer allows you to browse through all the cards at any time you wish. No changes to a deck can be made here, use the [Deck Editor](/magarena/magarena/wiki/UIDeckEditor) for that.
 
   --- -----------------------------------------------------------------------------------------------------------------------------------------------------------------------
       **Description**
@@ -18,7 +18,7 @@ The Card Explorer allows you to browse through all the cards at any time you wis
 
   E   Community rating from 0.0 (useless) to 5.0 (awesome) as sourced from the [Gatherer website](http://gatherer.wizards.com). Missing cards have a default rating of 2.5.
 
-  F   Opens the [Card Script viewer](/p/magarena/wiki/UICardScriptViewer) which lets you examine the underlying script and groovy files behind the selected card.\
+  F   Opens the [Card Script viewer](/magarena/magarena/wiki/UICardScriptViewer) which lets you examine the underlying script and groovy files behind the selected card.\
       You can also double click the table row to do the same thing.
   --- -----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
