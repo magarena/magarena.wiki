@@ -1,6 +1,3 @@
-Groovy File Setup[](#Groovy_File_Setup)
-=======================================
-
 Groovy files are essentially a renamed .txt file, however there are other formatting options to take into consideration.
 
 -   Unix-style line endings: Line endings are LF - This may be an issue for users running Windows, which defaults to CRLF. (LF=Line Feed, CRLF=Carriage Return, Line Feed)
