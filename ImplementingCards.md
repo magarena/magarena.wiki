@@ -22,28 +22,34 @@ timing=main
 
 A card script is a series of name, value pairs separated by the equals sign. Each name can only appear once.
 
-**name=** name of the card. (mandatory)  
-**image=** URL to the card's image. (mandatory)  
-**value=** Community rating of the card from Gatherer. Needed by the AI. (mandatory)  
-**removal=** Bonus to value for removal/direct damage effect, ranges from 1 to 5. For example, Vindicate (Destroy target permanent) has removal=5, while Lightning Bolt has removal=3.  
-**rarity=** If a card has different rarities for some prints just choose the most recent. It will only affect the generated decks. Rarity can be Common, Uncommon, Rare or Mythic. (mandatory)  
-**type=** Type(s) of card (Artifact/Creature/Instant/etc.). Also used for Supertype. (e.g. Legendary cards.) (mandatory)  
-**subtype=** Subtype(s) of this card.  
-**cost=** Mana cost. (mandatory)  
-**color=** Color(s) of this card. Automatically derived from cost if not specified. Only necessary if the card has no colored casting cost. (e.g. Tokens)  
-**pt=** Power/toughness.  
-**mana=** describes the mana abilities of lands, affects deck generation. See [[Mana Property]]  
-**ability=**: Includes all abilities (activated,triggered and static). [[List of Abilities]] has a list of available abilities. Abilities are separated by `;` a new line is represented as a combined `;\`  
-**effect=**: Instant/sorcery effect. [[List of Effects]] has a list of available effects.  
-**set\_pt=** Sets the power and toughness on a permanent. Mainly used on Auras that can animate permanents. (e.g. Living Terrain)  
-**given\_ability=** grants additional ability to the "attached" card  
-    -mainly used on Auras that can animate permanents. (e.g. Wind Zendikon) Other Auras would use the Ability "Enchanted `<permanent>` has `<ability>`"  
-    -supported abilities: [[List of Abilities]] has a list of available abilities.  
-**given\_type=** grants an additional type to the "attached" card  
-**given\_subtype=** grants additional subtypes to the "attached" card  
-**given\_color=** grants additional color to the "attached" card  
-    -for example Angelic Armaments has "given\_color=w"  
-**timing=** Used by the AI. possible values are found here [[Table of Timings]] (mandatory)
+* **name** - Name of the card. (mandatory)  
+* **image** - URL to the card's image. (mandatory)  
+* **value** Community rating of the card from Gatherer. Needed by the AI. (mandatory)  
+* **removal** - Bonus to value for removal/direct damage effect, ranges from 1 to 5.  
+For example, Vindicate (Destroy target permanent) has removal=5, while Lightning Bolt has removal=3.  
+* **rarity** - If a card has different rarities for some prints just choose the most recent. It will only affect the generated decks. Rarity can be Common, Uncommon, Rare or Mythic. (mandatory)  
+* **type** Type(s) of card (Artifact/Creature/Instant/etc.). Also used for Supertype. (e.g. Legendary cards.) (mandatory)  
+* **subtype** - Subtype(s) of this card.  
+* **cost** - Mana cost. (mandatory)  
+* **color** - Color(s) of this card. Automatically derived from cost if not specified.  
+Only necessary if the card has no colored casting cost. (e.g. Tokens)  
+* **pt** - Power/toughness.  
+* **mana** - Describes the mana abilities of lands, affects deck generation. See [[Mana Property]]  
+* **ability** - Includes all abilities (activated,triggered and static).  
+[[List of Abilities]] has a list of available abilities. Abilities are separated by `;` a new line is represented as a combined `;\`  
+* **effect** - Instant/Sorcery effect.  
+[[List of Effects]] has a list of available effects.  
+* **set\_pt** - Sets the power and toughness on a permanent.  
+Mainly used on Auras that can animate permanents. (e.g. Living Terrain)  
+* **given\_ability** - Grants additional ability to the "attached" card  
+Mainly used on Auras that can animate permanents. (e.g. Wind Zendikon) Other Auras would use the Ability "Enchanted `<permanent>` has `<ability>`"  
+Supported abilities: [[List of Abilities]] has a list of available abilities.  
+* **given\_type** - Grants an additional type to the "attached" card  
+* **given\_subtype** - Grants additional subtypes to the "attached" card  
+* **given\_color** - Grants additional color to the "attached" card  
+For example Angelic Armaments has "`given_color=w`"
+* **timing** - Used by the AI.  
+Possible values are found here [[Table of Timings]] (mandatory)
 
 Another example of a card script:
 
