@@ -1,9 +1,9 @@
 Some of the information on this page is likely to change as we are in the process of adding more functionality to the card scripts. We'll try our best to keep this page updated (*last updated to natural language scripts in Magarena 1.49*).
 
-Base structure of a card script[](#Base_structure_of_a_card_script)
+Basic structure of a card script[](#Basic_structure_of_a_card_script)
 ===================================================================
 
-You can examine the base structure of a card script by opening any of the text files in release/magarena/scripts/
+You can examine the structure of a card script by opening any of the text files in release/magarena/scripts/
 
 Below is an example of a card script:
 
