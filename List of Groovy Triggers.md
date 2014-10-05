@@ -20,20 +20,13 @@ List of Triggers[](#List_of_Triggers)
 
 Phase and Step triggers
 
-[MagicAtBeginOfCombatTrigger](https://github.com/magarena/magarena/blob/master/src/magic/model/trigger/MagicAtBeginOfCombatTrigger.java)
-
-[MagicAtDrawTrigger](https://github.com/magarena/magarena/blob/master/src/magic/model/trigger/MagicAtDrawTrigger.java)
-
-[MagicAtEndOfCombatTrigger](https://github.com/magarena/magarena/blob/master/src/magic/model/trigger/MagicAtEndOfCombatTrigger.java)
-
-[MagicAtEndOfTurnTrigger](https://github.com/magarena/magarena/blob/master/src/magic/model/trigger/MagicAtEndOfTurnTrigger.java)
-
-[MagicAtUntapTrigger](https://github.com/magarena/magarena/blob/master/src/magic/model/trigger/MagicAtUntapTrigger.java)
-
-[MagicAtUpkeepTrigger](https://github.com/magarena/magarena/blob/master/src/magic/model/trigger/MagicAtUpkeepTrigger.java)
-
-[MagicAtYourUpkeepTrigger](https://github.com/magarena/magarena/blob/master/src/magic/model/trigger/MagicAtYourUpkeepTrigger.java)
-
+-  [MagicAtBeginOfCombatTrigger](https://github.com/magarena/magarena/blob/master/src/magic/model/trigger/MagicAtBeginOfCombatTrigger.java)
+-  [MagicAtDrawTrigger](https://github.com/magarena/magarena/blob/master/src/magic/model/trigger/MagicAtDrawTrigger.java)
+-  [MagicAtEndOfCombatTrigger](https://github.com/magarena/magarena/blob/master/src/magic/model/trigger/MagicAtEndOfCombatTrigger.java)
+-  [MagicAtEndOfTurnTrigger](https://github.com/magarena/magarena/blob/master/src/magic/model/trigger/MagicAtEndOfTurnTrigger.java)
+-  [MagicAtUntapTrigger](https://github.com/magarena/magarena/blob/master/src/magic/model/trigger/MagicAtUntapTrigger.java)
+-  [MagicAtUpkeepTrigger](https://github.com/magarena/magarena/blob/master/src/magic/model/trigger/MagicAtUpkeepTrigger.java)
+-  [MagicAtYourUpkeepTrigger](https://github.com/magarena/magarena/blob/master/src/magic/model/trigger/MagicAtYourUpkeepTrigger.java)
 -   [MagicCumulativeUpkeepTrigger](https://github.com/magarena/magarena/blob/master/src/magic/model/trigger/MagicCumulativeUpkeepTrigger.java)
 
 [MagicEchoTrigger](https://github.com/magarena/magarena/blob/master/src/magic/model/trigger/MagicEchoTrigger.java)
