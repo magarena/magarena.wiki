@@ -9,7 +9,6 @@ Below is an example of a card script:
 
 ~~~~ {.prettyprint}
 name=Abbey Griffin
-url=http://magiccards.info/query?q=%21abbey%20griffin
 image=http://mtgimage.com/card/abbey%20griffin.jpg
 value=2.165
 rarity=C
@@ -176,8 +175,8 @@ The corresponding Groovy script is `Magarena/Spirit_of_the_Night.groovy`
 
 If the card script specifies the `requires_groovy_code` property, then it requires a separate groovy file. If we take "Guardians' Pledge" as an example, it consists of the following:
 
--   release/magarena/scripts/Guardians\_\_Pledge.txt
--   release/magarena/scripts/Guardians\_\_Pledge.groovy
+-   `release/magarena/scripts/Guardians__Pledge.txt`
+-   `release/magarena/scripts/Guardians__Pledge.groovy`
 
 A script file can refer to a specific groovy file using:
 
@@ -187,6 +186,6 @@ For example: `requires_groovy_code=Guardians__Pledge` can be placed on a card sc
 
 Multiple groovy file references are separated by a semi-colon ';'
 
--   requires\_groovy\_code=Firebreathing;Strands of Undeath;Keldon Mantle
+-   `requires_groovy_code=Firebreathing;Strands of Undeath;Keldon Mantle`
 
 This line is from the `Keldon_Mantle.txt` script file. Notice how it also has to reference its own groovy file.
