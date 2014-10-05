@@ -22,7 +22,7 @@ Player Guide
 Scripting Guide
 - [[Basic Structure]]
 - [[Mana Property]]
-- [List of Costs](/magarena/magarena/wiki/CostList)
+- [[List of Costs]]
 - [[List of Abilities]]
 - [[List of Effects]]
 - [List of Conditions](/magarena/magarena/wiki/ConditionList)
