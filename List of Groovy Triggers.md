@@ -1,6 +1,3 @@
-Magic Triggers[](#Magic_Triggers)
-=================================
-
 Triggers with branches are referred to by those further down the branch.
 
 For example:
