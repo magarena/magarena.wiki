@@ -31,7 +31,7 @@ Scripting Guide
   - [[Groovy File Setup]]
   - [[Groovy Basics]]
   - [Groovy Triggers](/magarena/magarena/wiki/GroovyTriggers)
-    - [List of Groovy Triggers](/magarena/magarena/wiki/ListGroovyTrigger)
+    - [[List of Groovy Triggers]]
   - [Groovy Activations](/magarena/magarena/wiki/GroovyActivations)
   - [Groovy Events and Actions](/magarena/magarena/wiki/GroovyEvents)
     - [List of Groovy Events](/magarena/magarena/wiki/ListGroovyEvents)
