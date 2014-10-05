@@ -7,7 +7,7 @@ What Groovy Does[](#What_Groovy_Does)
 
 Groovy files do nothing unless their related card script refers to them. A `requires_groovy_code` in the script file is essential for them to work.
 
-~~~~ {.prettyprint}
+```
 name=Seedborn Muse
 image=http://mtgimage.com/card/seedborn%20muse.jpg
 value=4.325
@@ -19,9 +19,9 @@ pt=2/4
 timing=main
 requires_groovy_code
 oracle=Untap all permanents you control during each other player's untap step.
-~~~~
+```
 
-~~~~ {.prettyprint}
+```Groovy
 [
     new MagicAtUpkeepTrigger() {
         @Override
@@ -45,7 +45,7 @@ oracle=Untap all permanents you control during each other player's untap step.
         }
     }
 ]
-~~~~
+```
 
 By directly calling methods and functions, Groovy code allows you to create cards which are unable to function as a pure Script file. There is plenty of flexibility, and also some tricks, which can allow a vast majority of cards to be developed.
 
@@ -53,30 +53,39 @@ Working through the example groovy, here's the structure of what's occuring:
 
 -   Square brackets - Each code is enclosed in square brackets.
 
-`[]`
+```Groovy
+[]
+```
 
 Primary function - What this code is triggered from, activated by. What it's doing.
 
-`new MagicAtUpkeepTrigger()`
+```Groovy
+new MagicAtUpkeepTrigger()
+```
 
 Function body - Enclosed in curly brackets. What occurs when triggered, activated.
 
-`{}`
+```Groovy
+{}
+```
 
 Function specific - In this instance a trigger is activated, and includes a check. These are always overridden
 
-`@Overide`
+```Groovy
+@Overide
+```
 
 to replace a default blank trigger.
 
-`public MagicEvent executeTrigger(...`
+```Groovy
+public MagicEvent executeTrigger(...
+```
+The outcome of the trigger or activation, also Overridden
 
--   The outcome of the trigger or activation, also Overridden
-
-~~~~ {.prettyprint}
+```Groovy
 @Override
 public void executeEvent(...
-~~~~
+```
 
 More detailed explanations can be found on the individual Function groups.
 
