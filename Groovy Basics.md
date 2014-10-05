@@ -1,4 +1,4 @@
-Groovy files are only a small step away from the source code of Magarena, and closely duplicates Java code. Having a copy of the source code for Magarena (See [[Developer Info]]) can be very useful, but not essential.
+Groovy files are only a small step away from the source code of Magarena, and closely duplicates Java code. Having a copy of the source code for Magarena (See [[Developer Guide]]) can be very useful, but not essential.
 
 The Functions can be referred from browsing the [Source code](https://github.com/magarena/magarena/tree/master/src/magic/model).
 
