@@ -336,3 +336,8 @@
     <td class="tg-031e"></td>
   </tr>
 </table>
+
+\* 'Main' is also known as 'Land', 'Enchantment', 'Artifact', 'Aura', 'Equipment' and 'Draw'  
+\** 'Second Main' is also known as 'Tap Land' and 'Next Turn'  
+\*** Will be cast/activated after blockers are declared (if any)  
+'X' applies to any players' turn, unless specified
