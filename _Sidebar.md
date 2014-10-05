@@ -38,7 +38,7 @@ Scripting Guide
     - [List of Groovy Actions](/magarena/magarena/wiki/ListGroovyActions)
   - [Groovy Statics](/magarena/magarena/wiki/GroovyStatics)
 
-[Developer Guide](/magarena/magarena/wiki/DeveloperInfo)
+[[Developer Guide]]
 - [Design principles](/magarena/magarena/wiki/GameDesign)
 - [Cloning the repository](/magarena/magarena/wiki/CloningRepository)
 - [Building the application](/magarena/magarena/wiki/BuildRunningApplication)
