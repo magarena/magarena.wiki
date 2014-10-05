@@ -1,8 +1,5 @@
-Conditions[](#Conditions)
-=========================
-
--   (text) = optional text
--   [text1|text2..] = a choice of text1 or text2 etc.
+-   `(text)` = optional text
+-   `[text1|text2..]` = a choice of text1 or text2 etc.
 -   SN = used to represent a card name/name of source
 -   `<permanent>` = a permanent
 -   `<amount>` = a number in words
