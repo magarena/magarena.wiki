@@ -1,6 +1,3 @@
-List of Effects[](#List_of_Effects)
-===================================
-
 -   `(text)` = optional text
 -   `[text1|text2..]` = a choice between text1 and text2 etc.
 -   SN = used to represent a card name/name of source
