@@ -323,18 +323,18 @@
     <td untap></td>
     <td upkeep></td>
     <td draw></td>
-    <td precombat main align="center">X</td>
+    <td precombat main align="center">X (And at least one other spell cast)</td>
     <td begin combat></td>
-    <td declare attack align="center">X</td>
-    <td declare block align="center">X</td>
+    <td declare attack align="center">X (And at least one other spell cast)</td>
+    <td declare block align="center">X (And at least one other spell cast)</td>
     <td first combat></td>
     <td second combat></td>
     <td end combat></td>
     <td postcombat main align="center">X</td>
-    <td end align="centre">X</td>
+    <td end align="centre">X (And at least one other spell cast)</td>
     <td cleanup></td>
-    <td response align="center">X</td>
-    <td spell on stack align="center">X</td>
+    <td response align="center">X (And at least one other spell cast)</td>
+    <td spell on stack align="center">X (And at least one other spell cast)</td>
   </tr>
   <tr>
     <td class="tg-031e">Lose Evasion</td>
