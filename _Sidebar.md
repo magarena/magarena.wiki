@@ -21,7 +21,7 @@ Player Guide
 
 Scripting Guide
 - [Base Structure](/magarena/magarena/wiki/ImplementingCards)
-- [Mana Property](/magarena/magarena/wiki/ManaProperty)
+- [[Mana Property|Mana Property]]
 - [List of Costs](/magarena/magarena/wiki/CostList)
 - [List of Abilities](/magarena/magarena/wiki/AbilityList)
 - [List of Effects](/magarena/magarena/wiki/List of Effects)
