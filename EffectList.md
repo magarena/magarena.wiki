@@ -1,0 +1,104 @@
+List of Effects[](#List_of_Effects)
+===================================
+
+-   (text) = optional text
+-   [text1|text2..] = a choice between text1 and text2 etc.
+-   SN = used to represent a card name/name of source
+-   `<choice>` = a target or spell/permanent/player
+-   `<group>` = a group of `<choice>`, eg 'All players', 'each green creature', 'tapped lands you control'
+-   `<amount>` = number in words
+-   `<n>` = number in digits
+-   `<ability>` = an Ability, see [List of Abilities](/p/magarena/wiki/AbilityList) for a list of all abilities available
+-   `<pt change>` = a change in power and/or toughness, eg '+1/+1', '-2/-2' or '+3/-1'
+-   `<cost>` = any cost, see [List of Costs](/p/magarena/wiki/CostList) for a list of all costs available.
+-   `<mana cost>` = a mana cost, eg '{2}{G}{G}', '{1}{G/W}'
+-   `<token name>` = the full name of a token, eg '3/3 green Centaur creature token'
+-   `<counter type>` = the name of a counter, eg '+1/+1', 'charge', '-1/-1', 'time'
+-   `<condition>` = A restriction on when an ability can be activated or effect takes place, see [List of Conditions](/p/magarena/wiki/ConditionList) for a list of conditions available.
+
+Effects[](#Effects)
+-------------------
+
+-   At the beginning of each upkeep, if no spells were cast last turn, transform SN.
+-   At the beginning of each upkeep, if a player cast two or more spells last turn, transform SN.
+-   attach SN to `<choice>`.
+-   `[<choice>|[Y|y]ou]` draw(s) `<amount>` card(s).
+-   `[<choice>|<group>]` gain(s) `<ability>` until end of turn.
+-   `[<choice>|<group>|SN]` get(s) `<pt change>` until end of turn.
+-   `[<choice>|[Y|y]ou]` draw(s) `<amount>` card(s)(, then discard(s) `<amount>` card(s).)
+-   `[Y|y]`ou draw `<amount>` card(s) and lose(s) `<n>` life.
+-   `[SN|<group>]` get(s) `<pt change>` and gain `<ability>` until end of turn.
+-   `[Y|y]`ou gain `<n>` life.
+-   `[Y|y]`ou lose `<n>` life.
+-   `<choice> <ability>` this turn.
+-   `<choice>` discard(s) `<amount>` card(s) (at random).
+-   `<choice>` doesn't untap during your next untap step.
+-   `<choice>` gains `<n>` life.
+-   `<choice>` get(s) `<pt change>` and `[gain(s)|is] <ability>` until end of turn.
+-   `<choice>` lose(s) `<n>` life (and you gain `<n>` life).
+-   `<choice>` puts the top `<amount>` card(s) of his or her library into his or her graveyard.
+-   counter `<choice>` unless its controller pays `<cost>`.
+-   counter `<choice>`.
+-   destroy `[<choice>|<group>]`. (`[It|They]` can't be regenerated.)
+-   detain `<choice>`
+-   Draw a card at the beginning of the next turn's upkeep.
+-   exile `<choice>` (from graveyard.)
+-   exile SN.
+-   each `<group>` discards `<amount>` card(s) (at random).
+-   each `<group>` draws `<amount>` card(s).
+-   each `<group>` loses `<n>` life.
+-   flip SN.
+-   pay `<cost>`. If you don't, sacrifice SN.
+-   populate
+-   prevent all combat damage that would be dealt this turn.
+-   prevent all combat damage that would be dealt by `<choice>` this turn.
+-   prevent the next `<n>` damage that would be dealt to `[<choice>|you|SN]` this turn.
+-   prevent all damage that would be dealt to `<choice>` this turn.
+-   put `[<choice>|SN]` on top of its owner's library.
+-   put `<amount> <counter type>` counters on `[<choice>|<group>|SN]`.
+-   put `<choice>` from `[a|an opponent's]` graveyard onto the battlefield under your control.
+-   put `<choice>` from your graveyard on top of your library.
+-   put `<choice>` from your hand onto the battlefield (tapped).
+-   put the top `<amount>` card(s) of your library into your graveyard.
+-   put (`[a|an]`) `<amount> <token name>` onto the battlefield.
+-   regenerate `[<choice>|SN]`.
+-   remove `<amount> <counter type>` counters from SN.
+-   remove a +1/+1 counter from `[SN|it]` at end of combat.
+-   return `<choice>` from your graveyard to the battlefield.
+-   return `<choice>` from your graveyard to your hand.
+-   return `<choice>` to its owner's hand.
+-   return SN from the graveyard to its owner's hand.
+-   return SN to its owner's hand.
+-   sacrifice `[SN|it]` (at the beginning of the next end step).
+-   Scry `<n>`
+-   search your library for `<choice>`, reveal `[it|that card]`, and put it into your hand. `[If you do,|Then]` shuffle your library.
+-   search your library for `<choice>[,| and]` and put `[it|that card]` into your graveyard. `[If you do,|Then]` shuffle your library.
+-   search your library for `<choice>[,| and]` and put it onto the battlefield (tapped)`[. T|, t]`hen shuffle your library.
+-   search your library for `<choice>[,| and]` reveal `[it,|that card.]` (then) `[S|s]`huffle your library`[, then| and]` put `[that|the]` card on top of it.
+-   SN `<ability>` this turn.
+-   SN deal(s) `<n>` damage to `[<choice>|<group>|you]`.
+-   SN deal(s) `<n>` damage to each `<group>` and each `<group>`.
+-   SN doesn't untap during your next untap step.
+-   SN gain(s) `<ability>` until end of turn.
+-   SN get(s) `<pt change> [until end of turn|and] <ability>` this turn.
+-   switch `[<choice>|SN]`'s power and toughness until end of turn.
+-   tap `[<choice>|SN|all <group>]`.
+-   tap or untap `<choice>`
+-   transform SN.
+-   turn SN face down.
+-   turn `<choice>` face `[down|up]`.
+-   untap `[<choice>|SN|all <group>]`.
+
+Linking Effects[](#Linking_Effects)
+-----------------------------------
+
+Effects can be paired together with the use of the tilde `'~'` with no spaces. The second effect is always a non-targeted effect. e.g. Destroy target creature.\~Draw a card.
+
+Effect Suffixes[](#Effect_Suffixes)
+-----------------------------------
+
+These can be added to the end of an effect to further limit when an activated ability may be activated.
+
+-   Activate this ability (only)(if) `<condition>`
+
+

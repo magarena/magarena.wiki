@@ -1,0 +1,59 @@
+Only the following abilities can be used in the "given\_ability" property:
+
+-   attacks each turn if able
+-   can't block
+-   can't attack or block
+-   can't block creatures without flying
+-   can't be blocked by creatures with flying
+-   can't be blocked except by creatures with flying
+-   can't be blocked except by creatures with flying or reach
+-   can't be blocked by humans
+-   can't be blocked by black creatures
+-   can't be blocked by blue creatures
+-   can't be blocked by green creatures
+-   can't be blocked by red creatures
+-   can't be blocked by white creatures
+-   can block creatures with shadow
+-   can't be countered
+-   hexproof
+-   deathtouch
+-   defender
+-   doesn't untap during untap step
+-   double strike
+-   fear
+-   flash
+-   flying
+-   first strike
+-   forestwalk
+-   indestructible
+-   islandwalk
+-   haste
+-   lifelink
+-   mountainwalk
+-   persist
+-   plainswalk
+-   protection from black
+-   protection from blue
+-   protection from green
+-   protection from red
+-   protection from white
+-   protection from monocolored
+-   protection from all colors
+-   protection from creatures
+-   protection from Demons
+-   protection from Dragons
+-   protection from Vampires
+-   protection from Werewolves
+-   protection from Zombies
+-   reach
+-   shadow
+-   shroud
+-   swampwalk
+-   trample
+-   unblockable
+-   vigilance
+-   wither
+-   intimidate
+-   infect
+-   undying
+
