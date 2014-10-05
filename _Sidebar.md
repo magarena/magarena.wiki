@@ -20,7 +20,7 @@ Player Guide
 - [Reporting an issue](/magarena/magarena/wiki/ReportIssue)
 
 Scripting Guide
-- [Base Structure](/magarena/magarena/wiki/ImplementingCards)
+- [[Basic Structure]]
 - [[Mana Property]]
 - [List of Costs](/magarena/magarena/wiki/CostList)
 - [[List of Abilities]]
