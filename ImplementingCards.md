@@ -32,9 +32,9 @@ A card script is a series of name, value pairs separated by the equals sign. Eac
 **cost=** Mana cost. (mandatory)  
 **color=** Color(s) of this card. Automatically derived from cost if not specified. Only necessary if the card has no colored casting cost. (e.g. Tokens)  
 **pt=** Power/toughness.  
-**mana=** describes the mana abilities of lands, affects deck generation. See [Mana Property](/magarena/magarena/wiki/Mana Property)  
+**mana=** describes the mana abilities of lands, affects deck generation. See [[Mana Property|Mana Property]]  
 **ability=**: Includes all abilities (activated,triggered and static). [List of Abilities](/magarena/magarena/wiki/AbilityList) has a list of available abilities. Abilities are separated by ';' a new line is represented as a combined ';\\'  
-**effect=**: Instant/sorcery effect. [List of Effects](/magarena/magarena/wiki/List of Effects) has a list of available effects.  
+**effect=**: Instant/sorcery effect. [[List of Effects]|[List of Effects]] has a list of available effects.  
 **set\_pt=** Sets the power and toughness on a permanent. Mainly used on Auras that can animate permanents. (e.g. Living Terrain)  
 **given\_ability=** grants additional ability to the "attached" card
     -mainly used on Auras that can animate permanents. (e.g. Wind Zendikon) Other Auras would use the Ability "Enchanted `<permanent>` has `<ability>`"
