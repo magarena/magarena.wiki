@@ -53,33 +53,23 @@ Working through the example groovy, here's the structure of what's occuring:
 
 -   Square brackets - Each code is enclosed in square brackets.
 
-~~~~ {.prettyprint}
-[]
-~~~~
+`[]`
 
 Primary function - What this code is triggered from, activated by. What it's doing.
 
-~~~~ {.prettyprint}
-new MagicAtUpkeepTrigger()
-~~~~
+`new MagicAtUpkeepTrigger()`
 
 Function body - Enclosed in curly brackets. What occurs when triggered, activated.
 
-~~~~ {.prettyprint}
-{}
-~~~~
+`{}`
 
 Function specific - In this instance a trigger is activated, and includes a check. These are always overridden
 
-~~~~ {.prettyprint}
-@Overide
-~~~~
+`@Overide`
 
-> to replace a default blank trigger.
->
-> ~~~~ {.prettyprint}
-> public MagicEvent executeTrigger(...
-> ~~~~
+to replace a default blank trigger.
+
+`public MagicEvent executeTrigger(...`
 
 -   The outcome of the trigger or activation, also Overridden
 
