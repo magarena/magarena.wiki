@@ -5,7 +5,7 @@ Triggers with branches are referred to by those further down the branch.
 
 For example:
 
-> `MagicDethroneTrigger` refers to `MagicWhenSelfAttacksTrigger`, which refers to the `MagicWhenAttacksTrigger`.
+`MagicDethroneTrigger` refers to `MagicWhenSelfAttacksTrigger`, which refers to the `MagicWhenAttacksTrigger`.
 
 Using a trigger closer to the top of the branch gives more control over the effects. In fact in the above example, `MagicDethroneTrigger` and `MagicWhenSelfAttacksTrigger` could both be replaced with the `MagicWhenAttacksTrigger`, using conditions to match either circumstance.
 
