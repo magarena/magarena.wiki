@@ -20,17 +20,17 @@ List of Conditions[](#List_of_Conditions)
 -   you have `<amount>` or more cards in hand
 -   you have more cards in hand than each opponent
 -   you have no cards in hand
--   `[your opponent|defending player]` controls a(n) `<permanent>`
+-   `[your opponent|defending player]` controls a`(n)` `<permanent>`
 -   seven or more cards in your graveyard
 -   you control three or more artifacts
 -   you have no cards in hand
 -   you have 25 or more life
--   you have 30 or more life (and an opponent has 10 or less life)
--   `[SN|it]` has `<amount>` (or more) `<counter type>` counters on it
+-   you have 30 or more life `(and an opponent has 10 or less life)`
+-   `[SN|it]` has `<amount>` `(or more)` `<counter type>` counters on it
 -   `[SN is|it's]` `[equipped|enchanted|untapped]`
 -   SN is monstrous
 -   it's `[blocked|attacking (alone)]`
--   it's (not) your turn
+-   it's `(not)` your turn
 -   there are no cards in your graveyard
 -   a library has twenty or fewer cards in it
 -   a player cast two or more spells last turn
