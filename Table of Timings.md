@@ -16,20 +16,20 @@
     <th class="tg-s6z2" rowspan="2">Spell on Stack</th>
   </tr>
   <tr>
-    <td class="tg-031e" colspan="2">Steps</td>
-    <td class="tg-s6z2">Untap</td>
-    <td class="tg-s6z2">Upkeep</td>
-    <td class="tg-s6z2">Draw</td>
-    <td class="tg-s6z2">Beginning of Combat</td>
-    <td class="tg-s6z2">Declare Attackers</td>
-    <td class="tg-s6z2">Combat Damage</td>
-    <td class="tg-s6z2">Combat Damage</td>
-    <td class="tg-s6z2">End of Combat</td>
-    <td class="tg-s6z2">End</td>
-    <td class="tg-s6z2">Cleanup</td>
+    <th class="tg-031e" colspan="2">Steps</th>
+    <th class="tg-s6z2">Untap</th>
+    <th class="tg-s6z2">Upkeep</th>
+    <th class="tg-s6z2">Draw</th>
+    <th class="tg-s6z2">Beginning of Combat</th>
+    <th class="tg-s6z2">Declare Attackers</th>
+    <th class="tg-s6z2">Combat Damage</th>
+    <th class="tg-s6z2">Combat Damage</th>
+    <th class="tg-s6z2">End of Combat</th>
+    <th class="tg-s6z2">End</th>
+    <th class="tg-s6z2">Cleanup</th>
   </tr>
   <tr>
-    <td class="tg-031e" rowspan="18">Timing</td>
+    <th class="tg-031e" rowspan="18">Timing</th>
     <td class="tg-031e">Main</td>
     <td class="tg-031e"></td>
     <td class="tg-031e"></td>
