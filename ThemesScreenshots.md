@@ -6,54 +6,54 @@ Magarena allows you to [customize](/magarena/magarena/wiki/CustomizingMagarena#T
 Blackswamp[](#Blackswamp)
 -------------------------
 
-![](http://wiki.magarena.googlecode.com/hg/screenshots/theme_blackswamp.jpg)
+[[screenshots/theme_blackswamp.jpg]]
 
 Bluemarble[](#Bluemarble)
 -------------------------
 
-![](http://wiki.magarena.googlecode.com/hg/screenshots/theme_bluemarble.jpg)
+[[screenshots/theme_bluemarble.jpg]]
 
 Darkbattle[](#Darkbattle)
 -------------------------
 
-![](http://wiki.magarena.googlecode.com/hg/screenshots/theme_darkbattle.jpg)
+[[screenshots/theme_darkbattle.jpg]]
 
 Felt[](#Felt)
 -------------
 
-![](http://wiki.magarena.googlecode.com/hg/screenshots/theme_felt.jpg)
+[[screenshots/theme_felt.jpg]]
 
 Gothic[](#Gothic)
 -----------------
 
-![](http://wiki.magarena.googlecode.com/hg/screenshots/theme_gothic.jpg)
+[[screenshots/theme_gothic.jpg]]
 
 Greenforest[](#Greenforest)
 ---------------------------
 
-![](http://wiki.magarena.googlecode.com/hg/screenshots/theme_greenforest.jpg)
+[[screenshots/theme_greenforest.jpg]]
 
 Moon[](#Moon)
 -------------
 
-![](http://wiki.magarena.googlecode.com/hg/screenshots/theme_moon.jpg)
+[[screenshots/theme_moon.jpg]]
 
 Mystic[](#Mystic)
 -----------------
 
-![](http://wiki.magarena.googlecode.com/hg/screenshots/theme_mystic.jpg)
+[[screenshots/theme_mystic.jpg]]
 
 Nature[](#Nature)
 -----------------
 
-![](http://wiki.magarena.googlecode.com/hg/screenshots/theme_nature.jpg)
+[[screenshots/theme_nature.jpg]]
 
 Redfire[](#Redfire)
 -------------------
 
-![](http://wiki.magarena.googlecode.com/hg/screenshots/theme_redfire.jpg)
+[[screenshots/theme_redfire.jpg]]
 
 Whiteangel[](#Whiteangel)
 -------------------------
 
-![](http://wiki.magarena.googlecode.com/hg/screenshots/theme_whiteangel.jpg)
+[[screenshots/theme_whiteangel.jpg]]

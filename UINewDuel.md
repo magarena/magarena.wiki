@@ -1,7 +1,7 @@
 New Duel[](#New_Duel)
 =====================
 
-![](http://wiki.magarena.googlecode.com/hg/screenshots/2014-new-duel.jpg)
+[[screenshots/2014-new-duel.jpg]]
 
 This screen is used to define the settings, the players and their decks for a duel. Clicking Next effectively saves any changes made and will be restored the next time you access this screen.
 

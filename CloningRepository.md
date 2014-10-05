@@ -4,14 +4,14 @@ Firstly, we need to checkout a copy of the project repository from [http://code.
 
 First we need to load up the Eclipse IDE, and then select Help -\> Eclipse Market Place. The Eclipse Market Place allows us to search for and download any Eclipse compatible plugin, and in this case, we are going to download the MercurialEclipse plugin. Another way of downloading this plugin is to download it directly from the website [http://www.javaforge.com/project/HGE](http://www.javaforge.com/project/HGE).
 
-![](http://wiki.magarena.googlecode.com/hg/screenshots/MercurialEclipse%20plugin.jpg)
+[[screenshots/MercurialEclipse%20plugin.jpg]]
 
 Once MercurialEclipse has been downloaded and installed, in Eclipse select File -\> Import. You should now see the Mercurial import source, select the option "Clone Existing Mercurial Repository".
 
-![](http://wiki.magarena.googlecode.com/hg/screenshots/Clone%20Mercurial%20Repository.jpg)
+[[screenshots/Clone%20Mercurial%20Repository.jpg]]
 
 For the Repository location, enter the URL [https://code.google.com/magarena/magarena/](https://code.google.com/p/magarena/) in the URL box.
 
-![](http://wiki.magarena.googlecode.com/hg/screenshots/Repository%20location.jpg)
+[[screenshots/Repository%20location.jpg]]
 
 You may also want to change the parent directory or the clone directory name to your liking. After all that is done, click Finish and the cloned repository will appear in Eclipse. Read about how to compile the source code on the [Building a running application](http://code.google.com/magarena/magarena/wiki/BuildRunningApplication) page.

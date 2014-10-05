@@ -1,4 +1,4 @@
-![](http://wiki.magarena.googlecode.com/hg/screenshots/downloadImages.jpg)
+[[screenshots/downloadImages.jpg]]
 
 The [downloaded zip file](/magarena/magarena/wiki/GettingStarted) does not contain any card images since it would be far too big - at the time of writing there are over 14,000 cards which can be viewed in the [Card Explorer](/p/magarena/wiki/UICardExplorer) which requires approximately one and a half gigabytes of disk space for the images.
 

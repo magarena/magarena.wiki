@@ -1,7 +1,7 @@
 Card Explorer[](#Card_Explorer)
 ===============================
 
-![](http://wiki.magarena.googlecode.com/hg/screenshots/2014-card-explorer.jpg)
+[[screenshots/2014-card-explorer.jpg]]
 
 The Card Explorer allows you to browse through all the cards at any time you wish. No changes to a deck can be made here, use the [Deck Editor](/magarena/magarena/wiki/UIDeckEditor) for that.
 

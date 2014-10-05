@@ -1,7 +1,7 @@
 Preferences[](#Preferences)
 ===========================
 
-![](http://wiki.magarena.googlecode.com/hg/screenshots/preferences.jpg)
+[[screenshots/preferences.jpg]]
 
 Theme
 

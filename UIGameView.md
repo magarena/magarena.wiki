@@ -3,7 +3,7 @@ Main Screen[](#Main_Screen)
 
 The game interface is simply structured with all information on the left and the actual game play on the right. The image below explains each part of this screen.
 
-![](http://wiki.magarena.googlecode.com/hg/screenshots/gamescreen.jpg)
+[[screenshots/gamescreen.jpg]]
 
 1.  The AI's current status (symbols are explained below).
 2.  Hover over or click on this to see a list of all messages.
@@ -36,9 +36,9 @@ The status panel in detail (note that these icons are part of a [theme](/magaren
 Highlighting[](#Highlighting)
 -----------------------------
 
-  ---------------------------------------------------------------------------- --------------------------------------------------------------------------
-  ![](http://wiki.magarena.googlecode.com/hg/screenshots/highlightGreen.jpg)   ![](http://wiki.magarena.googlecode.com/hg/screenshots/highlightRed.jpg)
-  ---------------------------------------------------------------------------- --------------------------------------------------------------------------
+  ----------------------------------- ---------------------------------
+  [[screenshots/highlightGreen.jpg]]   [[screenshots/highlightRed.jpg]]
+  ----------------------------------- ---------------------------------
 
 The game defaults to using a highlight to indicate usable cards. This highlight will be green for normal play and red for combat. You can change the type of highlighting or turn it off completely on the [Preferences panel](/magarena/magarena/wiki/UIPreferences).
 
