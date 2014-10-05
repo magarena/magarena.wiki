@@ -1,8 +1,6 @@
 ![](http://magarena.googlecode.com/hg/resources/magic/data/icons/wizard.png)
 
-**Magarena** \
-
-### Fantasy card strategy game against computer opponent
+# Magarena · Fantasy card strategy game against computer opponent
 
 About Magarena[](#About_Magarena)
 =================================
