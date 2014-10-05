@@ -24,7 +24,7 @@ Scripting Guide
 - [Mana Property](/magarena/magarena/wiki/ManaProperty)
 - [List of Costs](/magarena/magarena/wiki/CostList)
 - [List of Abilities](/magarena/magarena/wiki/AbilityList)
-- [List of Effects](/magarena/magarena/wiki/EffectList)
+- [List of Effects]
 - [List of Conditions](/magarena/magarena/wiki/ConditionList)
 - [Table of Timings](/magarena/magarena/wiki/TimingTable)
 - Groovy Code
