@@ -8,7 +8,7 @@ List of Costs[](#List_of_Costs)
 -   `<counter type>` = the name of a counter, eg. '+1/+1', 'charge', '-1/-1', 'time'
 -   `<card location>` = a card location, eg. 'a graveyard', 'your hand', 'your library'
 -   `[text1|text2|..]` = a choice between text1 and text2 etc.
--   (text) = optional text
+-   `(text)` = optional text
 -   \# = Don't input this or the text following, an explanation of the cost
 
 Costs[](#Costs)
@@ -22,15 +22,15 @@ Costs[](#Costs)
 -   Exile a `<type>` card from `<card location>`
 -   Exile SN
 -   Pay `<n>` life
--   {`<mana cost>`} \# A regular mana cost, eg '{2}{R}{G}', '{B/W}{B/W}'
+-   `<mana cost>` \# A regular mana cost, eg '{2}{R}{G}', '{B/W}{B/W}'
 -   Remove a `<counter type>` from a creature you control
--   Remove `<amount> <counter type>` counter(s) from SN
--   Put `<amount> <counter type>` counter(s) on SN
+-   Remove `<amount> <counter type>` counter`(s)` from SN
+-   Put `<amount> <counter type>` counter`(s)` on SN
 -   Sacrifice another creature
 -   Sacrifice `<choice>`
 -   Sacrifice SN
--   Tap (another) `<amount>` untapped `<choice>`
--   Untap (another) `<amount>` tapped `<choice>`
+-   Tap `(another)` `<amount>` untapped `<choice>`
+-   Untap `(another)` `<amount>` tapped `<choice>`
 -   {T} \# Tap this permanent
 -   {Q} \# Untap this permanent
 
