@@ -28,7 +28,7 @@ Scripting Guide
 - [[List of Conditions]]
 - [[Table of Timings]]
 - Groovy Code
-  - [Groovy File Setup](/magarena/magarena/wiki/GroovyCode)
+  - [[Groovy File Setup]]
   - [[Groovy Basics]]
   - [Groovy Triggers](/magarena/magarena/wiki/GroovyTriggers)
     - [List of Groovy Triggers](/magarena/magarena/wiki/ListGroovyTrigger)
