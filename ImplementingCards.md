@@ -43,7 +43,7 @@ A card script is a series of name, value pairs separated by the equals sign. Eac
 **given\_type=** grants an additional type to the "attached" card  
 **given\_subtype=** grants additional subtypes to the "attached" card  
 **given\_color=** grants additional color to the "attached" card  
-    -for example Angelic Armaments has "given\_color=w"
+    -for example Angelic Armaments has "given\_color=w"  
 **timing=** Used by the AI. possible values are found here [Timings](/magarena/magarena/wiki/TimingTable) (mandatory)
 
 Another example of a card script:
