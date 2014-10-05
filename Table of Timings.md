@@ -9,7 +9,7 @@
     <th class="tg-031e" colspan="2">Phases</th>
     <th class="tg-s6z2" colspan="3">Beginning</th>
     <th class="tg-s6z2" rowspan="2">Precombat Main</th>
-    <th class="tg-s6z2" colspan="5">Combat</th>
+    <th class="tg-s6z2" colspan="6">Combat</th>
     <th class="tg-s6z2" rowspan="2">Postcombat Main</th>
     <th class="tg-s6z2" colspan="2">Ending</th>
     <th class="tg-s6z2" rowspan="2">Response</th>
@@ -22,318 +22,337 @@
     <th class="tg-s6z2">Draw</th>
     <th class="tg-s6z2">Beginning of Combat</th>
     <th class="tg-s6z2">Declare Attackers</th>
-    <th class="tg-s6z2">Combat Damage</th>
-    <th class="tg-s6z2">Combat Damage</th>
+    <th class="tg-s6z2">Declare Blockers</th>
+    <th class="tg-s6z2">First Combat Damage</th>
+    <th class="tg-s6z2">Second Combat Damage</th>
     <th class="tg-s6z2">End of Combat</th>
     <th class="tg-s6z2">End</th>
     <th class="tg-s6z2">Cleanup</th>
   </tr>
   <tr>
     <th class="tg-031e" rowspan="18">Timing</th>
-    <td class="tg-031e">Main</td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
+    <td class="tg-031e">Main*</td>
+    <td untap></td>
+    <td upkeep></td>
+    <td draw></td>
+    <td precombat main align="center">X</td>
+    <td begin combat></td>
+    <td declare attack></td>
+    <td declare block></td>
+    <td first combat></td>
+    <td second combat></td>
+    <td end combat></td>
+    <td postcombat main></td>
+    <td end></td>
+    <td cleanup></td>
+    <td response></td>
+    <td spell on stack></td>
   </tr>
   <tr>
     <td class="tg-031e">First Main</td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
+    <td untap></td>
+    <td upkeep></td>
+    <td draw></td>
+    <td precombat main></td>
+    <td begin combat></td>
+    <td declare attack></td>
+    <td declare block></td>
+    <td first combat></td>
+    <td second combat></td>
+    <td end combat></td>
+    <td postcombat main></td>
+    <td end></td>
+    <td cleanup></td>
+    <td response></td>
+    <td spell on stack></td>
   </tr>
   <tr>
     <td class="tg-031e">Second Main</td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
+    <td untap></td>
+    <td upkeep></td>
+    <td draw></td>
+    <td precombat main></td>
+    <td begin combat></td>
+    <td declare attack></td>
+    <td declare block></td>
+    <td first combat></td>
+    <td second combat></td>
+    <td end combat></td>
+    <td postcombat main></td>
+    <td end></td>
+    <td cleanup></td>
+    <td response></td>
+    <td spell on stack></td>
   </tr>
   <tr>
     <td class="tg-031e">Flash</td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
+    <td untap></td>
+    <td upkeep></td>
+    <td draw></td>
+    <td precombat main></td>
+    <td begin combat></td>
+    <td declare attack></td>
+    <td declare block></td>
+    <td first combat></td>
+    <td second combat></td>
+    <td end combat></td>
+    <td postcombat main></td>
+    <td end></td>
+    <td cleanup></td>
+    <td response></td>
+    <td spell on stack></td>
   </tr>
   <tr>
     <td class="tg-031e">Counter Flash</td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
+    <td untap></td>
+    <td upkeep></td>
+    <td draw></td>
+    <td precombat main></td>
+    <td begin combat></td>
+    <td declare attack></td>
+    <td declare block></td>
+    <td first combat></td>
+    <td second combat></td>
+    <td end combat></td>
+    <td postcombat main></td>
+    <td end></td>
+    <td cleanup></td>
+    <td response></td>
+    <td spell on stack></td>
   </tr>
   <tr>
     <td class="tg-031e">Pump Flash</td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
+    <td untap></td>
+    <td upkeep></td>
+    <td draw></td>
+    <td precombat main></td>
+    <td begin combat></td>
+    <td declare attack></td>
+    <td declare block></td>
+    <td first combat></td>
+    <td second combat></td>
+    <td end combat></td>
+    <td postcombat main></td>
+    <td end></td>
+    <td cleanup></td>
+    <td response></td>
+    <td spell on stack></td>
   </tr>
   <tr>
     <td class="tg-031e">Tapping</td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
+    <td untap></td>
+    <td upkeep></td>
+    <td draw></td>
+    <td precombat main></td>
+    <td begin combat></td>
+    <td declare attack></td>
+    <td declare block></td>
+    <td first combat></td>
+    <td second combat></td>
+    <td end combat></td>
+    <td postcombat main></td>
+    <td end></td>
+    <td cleanup></td>
+    <td response></td>
+    <td spell on stack></td>
   </tr>
   <tr>
     <td class="tg-031e">Removal</td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
+    <td untap></td>
+    <td upkeep></td>
+    <td draw></td>
+    <td precombat main></td>
+    <td begin combat></td>
+    <td declare attack></td>
+    <td declare block></td>
+    <td first combat></td>
+    <td second combat></td>
+    <td end combat></td>
+    <td postcombat main></td>
+    <td end></td>
+    <td cleanup></td>
+    <td response></td>
+    <td spell on stack></td>
   </tr>
   <tr>
     <td class="tg-031e">Pump</td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
+    <td untap></td>
+    <td upkeep></td>
+    <td draw></td>
+    <td precombat main></td>
+    <td begin combat></td>
+    <td declare attack></td>
+    <td declare block></td>
+    <td first combat></td>
+    <td second combat></td>
+    <td end combat></td>
+    <td postcombat main></td>
+    <td end></td>
+    <td cleanup></td>
+    <td response></td>
+    <td spell on stack></td>
   </tr>
   <tr>
     <td class="tg-031e">Spell</td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
+    <td untap></td>
+    <td upkeep></td>
+    <td draw></td>
+    <td precombat main></td>
+    <td begin combat></td>
+    <td declare attack></td>
+    <td declare block></td>
+    <td first combat></td>
+    <td second combat></td>
+    <td end combat></td>
+    <td postcombat main></td>
+    <td end></td>
+    <td cleanup></td>
+    <td response></td>
+    <td spell on stack></td>
   </tr>
   <tr>
     <td class="tg-031e">Counter</td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
+    <td untap></td>
+    <td upkeep></td>
+    <td draw></td>
+    <td precombat main></td>
+    <td begin combat></td>
+    <td declare attack></td>
+    <td declare block></td>
+    <td first combat></td>
+    <td second combat></td>
+    <td end combat></td>
+    <td postcombat main></td>
+    <td end></td>
+    <td cleanup></td>
+    <td response></td>
+    <td spell on stack></td>
   </tr>
   <tr>
     <td class="tg-031e">Attack</td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
+    <td untap></td>
+    <td upkeep></td>
+    <td draw></td>
+    <td precombat main></td>
+    <td begin combat></td>
+    <td declare attack></td>
+    <td declare block></td>
+    <td first combat></td>
+    <td second combat></td>
+    <td end combat></td>
+    <td postcombat main></td>
+    <td end></td>
+    <td cleanup></td>
+    <td response></td>
+    <td spell on stack></td>
   </tr>
   <tr>
     <td class="tg-031e">Block</td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
+    <td untap></td>
+    <td upkeep></td>
+    <td draw></td>
+    <td precombat main></td>
+    <td begin combat></td>
+    <td declare attack></td>
+    <td declare block></td>
+    <td first combat></td>
+    <td second combat></td>
+    <td end combat></td>
+    <td postcombat main></td>
+    <td end></td>
+    <td cleanup></td>
+    <td response></td>
+    <td spell on stack></td>
   </tr>
   <tr>
     <td class="tg-031e">Animate</td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
+    <td untap></td>
+    <td upkeep></td>
+    <td draw></td>
+    <td precombat main></td>
+    <td begin combat></td>
+    <td declare attack></td>
+    <td declare block></td>
+    <td first combat></td>
+    <td second combat></td>
+    <td end combat></td>
+    <td postcombat main></td>
+    <td end></td>
+    <td cleanup></td>
+    <td response></td>
+    <td spell on stack></td>
   </tr>
   <tr>
     <td class="tg-031e">Token</td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
+    <td untap></td>
+    <td upkeep></td>
+    <td draw></td>
+    <td precombat main></td>
+    <td begin combat></td>
+    <td declare attack></td>
+    <td declare block></td>
+    <td first combat></td>
+    <td second combat></td>
+    <td end combat></td>
+    <td postcombat main></td>
+    <td end></td>
+    <td cleanup></td>
+    <td response></td>
+    <td spell on stack></td>
   </tr>
   <tr>
     <td class="tg-031e">Must Attack</td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
+    <td untap></td>
+    <td upkeep></td>
+    <td draw></td>
+    <td precombat main></td>
+    <td begin combat></td>
+    <td declare attack></td>
+    <td declare block></td>
+    <td first combat></td>
+    <td second combat></td>
+    <td end combat></td>
+    <td postcombat main></td>
+    <td end></td>
+    <td cleanup></td>
+    <td response></td>
+    <td spell on stack></td>
   </tr>
   <tr>
     <td class="tg-031e">Storm</td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
+    <td untap></td>
+    <td upkeep></td>
+    <td draw></td>
+    <td precombat main></td>
+    <td begin combat></td>
+    <td declare attack></td>
+    <td declare block></td>
+    <td first combat></td>
+    <td second combat></td>
+    <td end combat></td>
+    <td postcombat main></td>
+    <td end></td>
+    <td cleanup></td>
+    <td response></td>
+    <td spell on stack></td>
   </tr>
   <tr>
     <td class="tg-031e">Lose Evasion</td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
+    <td untap></td>
+    <td upkeep></td>
+    <td draw></td>
+    <td precombat main></td>
+    <td begin combat></td>
+    <td declare attack></td>
+    <td declare block></td>
+    <td first combat></td>
+    <td second combat></td>
+    <td end combat></td>
+    <td postcombat main></td>
+    <td end></td>
+    <td cleanup></td>
+    <td response></td>
+    <td spell on stack></td>
   </tr>
 </table>
 
