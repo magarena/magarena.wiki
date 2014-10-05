@@ -184,7 +184,7 @@ A script file can refer to a specific groovy file using:
 
 For example: `requires_groovy_code=Guardians__Pledge` can be placed on a card script which duplicates the abilities of Guardians' Pledge without having a renamed copy of the groovy file. The referred Groovy code can be either the cardname or the groovy code filename.
 
-Multiple groovy file references are separated by a semi-colon ';'
+Multiple groovy file references are separated by a semi-colon `;`
 
 -   `requires_groovy_code=Firebreathing;Strands of Undeath;Keldon Mantle`
 
