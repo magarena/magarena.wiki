@@ -21,12 +21,12 @@ Player Guide
 
 Scripting Guide
 - [Base Structure](/magarena/magarena/wiki/ImplementingCards)
-- [[Mana Property|Mana Property]]
+- [[Mana Property]]
 - [List of Costs](/magarena/magarena/wiki/CostList)
-- [List of Abilities](/magarena/magarena/wiki/AbilityList)
-- [List of Effects](/magarena/magarena/wiki/List of Effects)
+- [[List of Abilities]]
+- [[List of Effects]]
 - [List of Conditions](/magarena/magarena/wiki/ConditionList)
-- [Table of Timings](/magarena/magarena/wiki/TimingTable)
+- [[Table of Timings]]
 - Groovy Code
   - [Groovy File Setup](/magarena/magarena/wiki/GroovyCode)
   - [Groovy Basics](/magarena/magarena/wiki/GroovyBasics)
