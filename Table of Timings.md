@@ -22,7 +22,7 @@
     <th class="tg-s6z2">Draw</th>
     <th class="tg-s6z2">Beginning of Combat</th>
     <th class="tg-s6z2">Declare Attackers</th>
-    <th class="tg-s6z2">Declare Blockers</th>
+    <th class="tg-s6z2">Declare Blockers***</th>
     <th class="tg-s6z2">First Combat Damage</th>
     <th class="tg-s6z2">Second Combat Damage</th>
     <th class="tg-s6z2">End of Combat</th>
@@ -42,7 +42,7 @@
     <td first combat></td>
     <td second combat></td>
     <td end combat></td>
-    <td postcombat main></td>
+    <td postcombat main align="center">X</td>
     <td end></td>
     <td cleanup></td>
     <td response></td>
@@ -53,7 +53,7 @@
     <td untap></td>
     <td upkeep></td>
     <td draw></td>
-    <td precombat main></td>
+    <td precombat main align="center">X</td>
     <td begin combat></td>
     <td declare attack></td>
     <td declare block></td>
@@ -67,7 +67,7 @@
     <td spell on stack></td>
   </tr>
   <tr>
-    <td class="tg-031e">Second Main</td>
+    <td class="tg-031e">Second Main**</td>
     <td untap></td>
     <td upkeep></td>
     <td draw></td>
@@ -78,7 +78,7 @@
     <td first combat></td>
     <td second combat></td>
     <td end combat></td>
-    <td postcombat main></td>
+    <td postcombat main align="center">X</td>
     <td end></td>
     <td cleanup></td>
     <td response></td>
@@ -91,13 +91,13 @@
     <td draw></td>
     <td precombat main></td>
     <td begin combat></td>
-    <td declare attack></td>
+    <td declare attack align="center">X (Opponents)</td>
     <td declare block></td>
     <td first combat></td>
     <td second combat></td>
     <td end combat></td>
     <td postcombat main></td>
-    <td end></td>
+    <td end align="center">X (Opponents)</td>
     <td cleanup></td>
     <td response></td>
     <td spell on stack></td>
@@ -109,16 +109,16 @@
     <td draw></td>
     <td precombat main></td>
     <td begin combat></td>
-    <td declare attack></td>
+    <td declare attack align="center">X (Opponents)</td>
     <td declare block></td>
     <td first combat></td>
     <td second combat></td>
     <td end combat></td>
     <td postcombat main></td>
-    <td end></td>
+    <td end align="center">X (Opponents)</td>
     <td cleanup></td>
     <td response></td>
-    <td spell on stack></td>
+    <td spell on stack align="center">X (Opponents)</td>
   </tr>
   <tr>
     <td class="tg-031e">Pump Flash</td>
@@ -127,15 +127,15 @@
     <td draw></td>
     <td precombat main></td>
     <td begin combat></td>
-    <td declare attack></td>
+    <td declare attack align="center">X (Opponents)</td>
     <td declare block></td>
     <td first combat></td>
     <td second combat></td>
     <td end combat></td>
     <td postcombat main></td>
-    <td end></td>
+    <td end align="center">X (Opponents)</td>
     <td cleanup></td>
-    <td response></td>
+    <td response align="center">X</td>
     <td spell on stack></td>
   </tr>
   <tr>
@@ -143,17 +143,17 @@
     <td untap></td>
     <td upkeep></td>
     <td draw></td>
-    <td precombat main></td>
+    <td precombat main align="centre">X</td>
     <td begin combat></td>
-    <td declare attack></td>
+    <td declare attack>X</td>
     <td declare block></td>
     <td first combat></td>
     <td second combat></td>
     <td end combat></td>
-    <td postcombat main></td>
+    <td postcombat main align="centre">X</td>
     <td end></td>
     <td cleanup></td>
-    <td response></td>
+    <td response align="centre">X</td>
     <td spell on stack></td>
   </tr>
   <tr>
@@ -161,17 +161,17 @@
     <td untap></td>
     <td upkeep></td>
     <td draw></td>
-    <td precombat main></td>
+    <td precombat main align="centre">X</td>
     <td begin combat></td>
     <td declare attack></td>
-    <td declare block></td>
+    <td declare block align="centre">X</td>
     <td first combat></td>
     <td second combat></td>
     <td end combat></td>
-    <td postcombat main></td>
+    <td postcombat main align="centre">X</td>
     <td end></td>
     <td cleanup></td>
-    <td response></td>
+    <td response align="centre">X</td>
     <td spell on stack></td>
   </tr>
   <tr>
@@ -179,17 +179,17 @@
     <td untap></td>
     <td upkeep></td>
     <td draw></td>
-    <td precombat main></td>
+    <td precombat main align="centre">X (Yours)</td>
     <td begin combat></td>
     <td declare attack></td>
-    <td declare block></td>
+    <td declare block align="centre">X</td>
     <td first combat></td>
     <td second combat></td>
     <td end combat></td>
     <td postcombat main></td>
     <td end></td>
     <td cleanup></td>
-    <td response></td>
+    <td response align="centre">X</td>
     <td spell on stack></td>
   </tr>
   <tr>
@@ -208,7 +208,7 @@
     <td end></td>
     <td cleanup></td>
     <td response></td>
-    <td spell on stack></td>
+    <td spell on stack align="centre">X</td>
   </tr>
   <tr>
     <td class="tg-031e">Counter</td>
@@ -226,7 +226,7 @@
     <td end></td>
     <td cleanup></td>
     <td response></td>
-    <td spell on stack></td>
+    <td spell on stack align="centre">X (Opponents)</td>
   </tr>
   <tr>
     <td class="tg-031e">Attack</td>
@@ -235,7 +235,7 @@
     <td draw></td>
     <td precombat main></td>
     <td begin combat></td>
-    <td declare attack></td>
+    <td declare attack align="centre">X</td>
     <td declare block></td>
     <td first combat></td>
     <td second combat></td>
@@ -254,7 +254,7 @@
     <td precombat main></td>
     <td begin combat></td>
     <td declare attack></td>
-    <td declare block></td>
+    <td declare block align="centre">X</td>
     <td first combat></td>
     <td second combat></td>
     <td end combat></td>
@@ -269,9 +269,9 @@
     <td untap></td>
     <td upkeep></td>
     <td draw></td>
-    <td precombat main></td>
+    <td precombat main align="centre">X (Yours)</td>
     <td begin combat></td>
-    <td declare attack></td>
+    <td declare attack align="centre">X (Opponents)</td>
     <td declare block></td>
     <td first combat></td>
     <td second combat></td>
@@ -287,17 +287,17 @@
     <td untap></td>
     <td upkeep></td>
     <td draw></td>
-    <td precombat main></td>
+    <td precombat main align="centre">X (Yours)</td>
     <td begin combat></td>
-    <td declare attack></td>
+    <td declare attack align="centre">X (Opponents)</td>
     <td declare block></td>
     <td first combat></td>
     <td second combat></td>
     <td end combat></td>
     <td postcombat main></td>
-    <td end></td>
+    <td end align="centre">X (Opponents)</td>
     <td cleanup></td>
-    <td response></td>
+    <td response align="centre">X</td>
     <td spell on stack></td>
   </tr>
   <tr>
@@ -305,7 +305,7 @@
     <td untap></td>
     <td upkeep></td>
     <td draw></td>
-    <td precombat main></td>
+    <td precombat main align="centre">X (Opponents)</td>
     <td begin combat></td>
     <td declare attack></td>
     <td declare block></td>
@@ -323,28 +323,28 @@
     <td untap></td>
     <td upkeep></td>
     <td draw></td>
-    <td precombat main></td>
+    <td precombat main align="centre">X</td>
     <td begin combat></td>
-    <td declare attack></td>
-    <td declare block></td>
+    <td declare attack align="centre">X</td>
+    <td declare block align="centre">X</td>
     <td first combat></td>
     <td second combat></td>
     <td end combat></td>
-    <td postcombat main></td>
-    <td end></td>
+    <td postcombat main align="centre">X</td>
+    <td end align="centre">X</td>
     <td cleanup></td>
-    <td response></td>
-    <td spell on stack></td>
+    <td response align="centre">X</td>
+    <td spell on stack align="centre">X</td>
   </tr>
   <tr>
     <td class="tg-031e">Lose Evasion</td>
     <td untap></td>
     <td upkeep></td>
     <td draw></td>
-    <td precombat main></td>
+    <td precombat main align="centre">X (Opponents)</td>
     <td begin combat></td>
     <td declare attack></td>
-    <td declare block></td>
+    <td declare block align="centre">X (Opponents)</td>
     <td first combat></td>
     <td second combat></td>
     <td end combat></td>
