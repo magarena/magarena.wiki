@@ -18,38 +18,38 @@ in the [Themes subform](http://www.slightlymagic.net/forum/viewforum.php?f=89).
 -------------------------
 [[screenshots/theme_bluemarble.jpg]]
 
-[Darkbattle](https://github.com/magarena/magarena-themes/releases/download/1.0/darkbattle_theme.zip )
+[Darkbattle](https://github.com/magarena/magarena-themes/releases/download/1.0/darkbattle_theme.zip)
 -------------------------
 [[screenshots/theme_darkbattle.jpg]]
 
-[Gothic](https://github.com/magarena/magarena-themes/releases/download/1.0/gothic_theme.zip )
+[Gothic](https://github.com/magarena/magarena-themes/releases/download/1.0/gothic_theme.zip)
 -----------------
 [[screenshots/theme_gothic.jpg]]
 
-[Greenforest](https://github.com/magarena/magarena-themes/releases/download/1.0/greenforest_theme.zip )
+[Greenforest](https://github.com/magarena/magarena-themes/releases/download/1.0/greenforest_theme.zip)
 ---------------------------
 [[screenshots/theme_greenforest.jpg]]
 
-[Moon](https://github.com/magarena/magarena-themes/releases/download/1.0/moon_theme.zip )
+[Moon](https://github.com/magarena/magarena-themes/releases/download/1.0/moon_theme.zip)
 -------------
 [[screenshots/theme_moon.jpg]]
 
-[Mystic](https://github.com/magarena/magarena-themes/releases/download/1.0/mystic_theme.zip )
+[Mystic](https://github.com/magarena/magarena-themes/releases/download/1.0/mystic_theme.zip)
 -----------------
 [[screenshots/theme_mystic.jpg]]
 
-[Nature](https://github.com/magarena/magarena-themes/releases/download/1.0/nature_theme.zip )
+[Nature](https://github.com/magarena/magarena-themes/releases/download/1.0/nature_theme.zip)
 -----------------
 [[screenshots/theme_nature.jpg]]
 
-[Redfire](https://github.com/magarena/magarena-themes/releases/download/1.0/redfire_theme.zip )
+[Redfire](https://github.com/magarena/magarena-themes/releases/download/1.0/redfire_theme.zip)
 -------------------
 [[screenshots/theme_redfire.jpg]]
 
-[Whiteangel](https://github.com/magarena/magarena-themes/releases/download/1.0/whiteangel_theme.zip )
+[Whiteangel](https://github.com/magarena/magarena-themes/releases/download/1.0/whiteangel_theme.zip)
 -------------------------
 [[screenshots/theme_whiteangel.jpg]]
 
-[Felt](https://github.com/magarena/magarena-themes/releases/download/1.0/felt_theme.zip )
+[Felt](https://github.com/magarena/magarena-themes/releases/download/1.0/felt_theme.zip)
 -------------
 [[screenshots/theme_felt.jpg]]
