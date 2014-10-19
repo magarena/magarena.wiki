@@ -50,6 +50,6 @@ in the [Themes subform](http://www.slightlymagic.net/forum/viewforum.php?f=89).
 -------------------------
 [[screenshots/theme_whiteangel.jpg]]
 
-[Felt](https://github.com/magarena/magarena-themes/releases/download/1.0/felt_theme.zip)
+[Felt](https://github.com/magarena/magarena-themes/releases/download/1.0/felt_theme.zip) (included in the game)
 -------------
 [[screenshots/theme_felt.jpg]]
