@@ -8,7 +8,7 @@ theme is already included by default. You can also download additional user crea
 
 ##Installation Instructions
 
-To install a single theme simply copy the zip file into the _Magarena/mods_ folder, there is no need to extract the archive. The theme will then be available the next time you start Magarena from the Settings -> Preferences -> Look & Feel tab. If the zip file contains multiple themes as is the case in the forum then you should extract these archives first.
+To install a single theme simply copy the zip file into the _Magarena/mods_ folder, there is no need to extract the archive. The theme will then be available the next time you start Magarena from the Settings -> Preferences -> Look & Feel tab. If the zip file contains multiple themes as is often the case in the forum then you should extract these archives first.
 
 ##More Themes
 Please click on the theme name to download the zip file.
