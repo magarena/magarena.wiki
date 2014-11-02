@@ -5,7 +5,7 @@ theme is already included by default. You can also download additional user crea
 
 ###Installation Instructions
 
-To install a single theme simply copy the zip file into the ``<install location>/Magarena/mods`` folder, there is no need to extract the archive although it will also work with an uncompressed folder as well. The theme will then be available the next time you start Magarena from the Settings -> Preferences -> Look & Feel tab. If the zip file contains multiple themes as is often the case in the forum then you should extract these archives first.
+To install a single theme simply copy the zip file into the ``<install location>/Magarena/mods`` folder, there is no need to extract the archive although it will also work with an uncompressed folder as well. The theme will then be available the next time you start Magarena from the _Settings -> Preferences -> Look & Feel_ tab. If the zip file contains multiple themes as is often the case in the forum then you should extract these archives first.
 
 ###Custom Background
 If you would prefer your own background then you can override the theme image by dragging an image file into Magarena. On Windows 7, this has been tested to work both with image files dragged from the file explorer and even images dragged directly from the Firefox browser. On Linux, dragging the image directly from the browser does not seem to work at the moment but it works fine if you download the image first.
