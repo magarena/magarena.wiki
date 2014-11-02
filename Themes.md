@@ -9,9 +9,9 @@ To install a single theme simply copy the zip file into the ``<install>/Magarena
 ###Custom Background
 If you would prefer your own background then you can override the theme image by dragging an image file into Magarena. On Windows 7, this has been tested to work both with image files dragged from the file explorer and even images dragged directly from the Firefox browser. On Linux, dragging the image directly from the browser does not seem to work at the moment but it works fine if you download the image first.
 
-For loads of amazing backdrops check out [Wallpaper Abyss](http://wall.alphacoders.com/highest_rated.php). It even has options to crop/stretch images to suit your resolution.
-
 You can switch the background on or off independently of the theme via the _Settings -> Preferences -> Look & Feel -> Custom background_ option.
+
+For loads of amazing backdrops check out [Wallpaper Abyss](http://wall.alphacoders.com/highest_rated.php). It even has options to crop/stretch images to suit your resolution.
 
 ###More Themes
 Please click on the theme name to download the zip file.
