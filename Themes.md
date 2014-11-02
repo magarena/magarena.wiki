@@ -1,7 +1,7 @@
 Magarena allows you to
 [customize](/magarena/magarena/wiki/CustomizingMagarena#Themes) its
 look-and-feel using themes. Below are some additional themes that you can download - please note the Felt
-theme is already included by default. You can also download additional user created themes and share the ones you create in the [Themes sub-forum](http://www.slightlymagic.net/forum/viewforum.php?f=89).
+theme is already included by default. You can also download additional user created themes and share the ones you create in the [Themes forum](http://www.slightlymagic.net/forum/viewforum.php?f=89).
 
 ###Installation Instructions
 
