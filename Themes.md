@@ -1,5 +1,4 @@
-Magarena lets you [customize](/magarena/magarena/wiki/CustomizingMagarena#Themes) its
-look-and-feel using themes. Below you can find a selection of popular themes to download - please note the [Felt](https://github.com/magarena/magarena-themes/releases/download/1.0/felt_theme.zip) theme is already included by default. There are also loads of excellent user created themes available in the [Themes forum](http://www.slightlymagic.net/forum/viewforum.php?f=89).
+Magarena lets you change its look-and-feel using themes. Below you can find a selection of popular themes to download - please note the [Felt](https://github.com/magarena/magarena-themes/releases/download/1.0/felt_theme.zip) theme is already included by default. There are also loads of excellent user created themes available in the [Themes forum](http://www.slightlymagic.net/forum/viewforum.php?f=89). Please see [[Customizing Themes|CustomizingMagarena#Themes]] on how to create your own theme.
 
 ###Installation Instructions
 
