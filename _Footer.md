@@ -1,0 +1,1 @@
+<div align="center"><img src="http://magarena.googlecode.com/hg/resources/magic/data/icons/wizard.png" align="middle" width="50" height="50"></div>
