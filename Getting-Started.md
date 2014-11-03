@@ -4,7 +4,7 @@ This page describes how to get the latest version of Magarena, install it and st
 Magarena is a java application that runs on Windows, Linux and Mac OSX. It requires the latest version of [Java runtime 7](http://www.java.com/getjava/). If you are using the Mac it is recommended that you install the JDK edition of java instead of the just the JRE. You will also need approximately one gigabyte of free space to store the card images.
 
 ##Installation
-Download the version of Magarena for your system and when it has finished, unzip it to any folder you prefer using your favorite tool. To start the game, open the new folder and:
+If you have not done so already, please download the latest version of Magarena from [here](https://magarena.github.io/). When it has finished, unzip it to any folder you prefer using your favorite tool. To start the game, open the new folder and:
 
 -   **Windows**: double-click Magarena.exe
 -   **Linux**: execute ./Magarena.sh
