@@ -1,1 +1,1 @@
-<div align="center"><img src="http://magarena.googlecode.com/hg/resources/magic/data/icons/wizard.png" align="middle" width="50" height="50"></div>
+<div align="center"><a href="https://magarena.github.io/"><img src="http://magarena.googlecode.com/hg/resources/magic/data/icons/wizard.png" width="50" height="50" title="Magarena home page"></a></div>
