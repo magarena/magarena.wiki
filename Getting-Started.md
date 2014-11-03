@@ -1,7 +1,7 @@
 This page describes how to get the latest version of Magarena, install it and start playing the game.
 
 ##Requirements
-Magarena is a java application that runs on Windows, Linux and Mac OSX. It requires the latest version of [Java runtime 7](http://www.java.com/getjava/).
+Magarena is a java application that runs on Windows, Linux and Mac OSX. It requires the latest version of [Java runtime 7](http://www.java.com/getjava/). If you are using the Mac it is recommended that you install the JDK edition instead of the JRE.
 
 ##Release Schedule
 A new version is released at the end of each month via an announcement in the [forum](http://www.slightlymagic.net/forum/viewforum.php?f=82). The next expected release date can be found in the README.txt file which can be viewed using the *Main Menu -\> Help -\> README* option.
