@@ -1,4 +1,4 @@
-##Requirements
+##Minium Requirements
 Magarena is a java application that runs on Windows, Linux and Mac OSX. It requires the latest version of [Java runtime 7](http://www.java.com/getjava/). If you are using the Mac it is recommended that you install the JDK edition of java instead of the just the JRE. You will also need approximately one gigabyte of free space to store the card images.
 
 ##Installation
