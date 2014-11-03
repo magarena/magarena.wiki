@@ -1,6 +1,6 @@
 [Welcome](/magarena/magarena/wiki)  
 [[Getting Started]]  
-[[Upgrading]]
+[[New releases]]
 
 Player Guide
 - [User Interface](/magarena/magarena/wiki/UIGeneral)
