@@ -23,9 +23,3 @@ Card images can easily be downloaded using the [Download Card Images dialog](/ma
 
 ###Import existing data (including card images)
 If you are upgrading from a previous version then it's far more convenient to let the application import your data from that version, including any images you have previously downloaded. To do this select the *Main Menu -\> Settings -\> Import* option to open the Import dialog. Simply click on the import button and select the existing Magarena folder to begin the import process.
-
-##Release Schedule
-A new version is released at the end of each month via an announcement in the [forum](http://www.slightlymagic.net/forum/viewforum.php?f=82). The next expected release date can be found in the README.txt file which can be viewed using the *Main Menu -\> Help -\> README* option.
-
-If you would prefer to stay up-to-date on a more regular basis then daily builds can be downloaded from the [build server](https://buildhive.cloudbees.com/job/melvinzhang/job/magarena/). The installation procedure is the same as for the main release.
-
