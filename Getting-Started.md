@@ -4,8 +4,8 @@ Magarena is a java application that runs on Windows, Linux and Mac OSX. It requi
 ##Installation
 If you have not done so already, please [download the latest version of Magarena](https://magarena.github.io/). When it has finished, unzip it to any folder you prefer using your favorite tool. To start the game, open the new folder and:
 
--   **Windows**: double-click Magarena.exe
--   **Linux**: execute ./Magarena.sh
+-   **Windows**: double-click ``Magarena.exe``
+-   **Linux**: execute ``Magarena.sh``
 -   **Mac OSX**: double-click the Magarena icon
 
 ####Updating from an earlier version[](#Updating_from_an_earlier_version)
