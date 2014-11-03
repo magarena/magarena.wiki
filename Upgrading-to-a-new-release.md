@@ -7,3 +7,6 @@ If you would prefer to stay up-to-date on a more regular basis then daily builds
 
 ###What's New
 Please refer to the new version forum announcement or click on *Help -\> README* from Magarena's Main Menu to see what has changed since the last release.
+
+###Import existing data (including card images)
+If you are upgrading from a previous version then it's far more convenient to let the application import your data from that version, including any images you have previously downloaded. To do this select the *Main Menu -\> Settings -\> Import* option to open the Import dialog. Simply click on the import button and select the existing Magarena folder to begin the import process.
