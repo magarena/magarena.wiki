@@ -8,10 +8,6 @@ If you have not done so already, please [download the latest version of Magarena
 -   **Linux**: execute ``Magarena.sh``
 -   **Mac OSX**: double-click the Magarena icon
 
-####Updating from an earlier version[](#Updating_from_an_earlier_version)
-
-If you are already using an earlier version of Magarena please do not extract the zip file into the existing folder. Instead, unzip the file to a brand new folder and use the Import function to migrate data to the new version if required (see next section).
-
 ##First use
 ###What's New
 Please refer to the new version forum announcement or click on *Help -\> README* from Magarena's Main Menu to see what has changed since the last release.
