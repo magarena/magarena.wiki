@@ -1,5 +1,4 @@
-[About Magarena](/magarena/magarena/wiki/AboutMagarena)
-
+[Welcome](/magarena/magarena/wiki)  
 [Getting started](/magarena/magarena/wiki/GettingStarted)
 
 Player Guide
