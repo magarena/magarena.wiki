@@ -13,6 +13,3 @@ If you have not done so already, please [download the latest version of Magarena
 For obvious reasons the downloaded zip file does not contain any card images - at the time of writing there are over 14,000 cards which can be viewed in the [Card Explorer](/magarena/magarena/wiki/UICardExplorer) which requires approximately one and a half gigabytes of disk space for the images.
 
 Card images can easily be downloaded using the [Download Card Images dialog](/magarena/magarena/wiki/UIDownloadImages). Proxy settings can be updated in the Preferences dialog.
-
-###Import existing data (including card images)
-If you are upgrading from a previous version then it's far more convenient to let the application import your data from that version, including any images you have previously downloaded. To do this select the *Main Menu -\> Settings -\> Import* option to open the Import dialog. Simply click on the import button and select the existing Magarena folder to begin the import process.
