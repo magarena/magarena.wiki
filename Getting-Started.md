@@ -9,9 +9,6 @@ If you have not done so already, please [download the latest version of Magarena
 -   **Mac OSX**: double-click the Magarena icon
 
 ##First use
-###What's New
-Please refer to the new version forum announcement or click on *Help -\> README* from Magarena's Main Menu to see what has changed since the last release.
-
 ###Download new card images
 For obvious reasons the downloaded zip file does not contain any card images - at the time of writing there are over 14,000 cards which can be viewed in the [Card Explorer](/magarena/magarena/wiki/UICardExplorer) which requires approximately one and a half gigabytes of disk space for the images.
 
