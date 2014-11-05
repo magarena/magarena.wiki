@@ -24,16 +24,19 @@ Specific algorithms for :
 -   Picking targets and colors
 -   Declaring attackers and blockers
 
-Difficulty level : number of main phases used for lookahead
+Difficulty level : number of seconds of thinking time
 
 The AI is limited by how far it can lookahead because the further the more
 processing power is needed. The AI will only play the best moves for the period
 in time it can lookahead, for instance a full turn. This also means that it
-will not try to hold back creatures or removal. To reduce the number of future
-game permutations, the AI must sometimes limit the number of choices it makes
-locally. The scoring system that is used has a large impact on how the computer
-plays and will sometimes result in choices a human player would not generally
-make. The AI does not work with fuzzy facts, e.g. it will not try to bluff or
-take into account the hand and unused mana of the player. A more detailed
-description of the AI can be found on the [Minimax AI page](/magarena/magarena/wiki/AIMinimax) 
+will not try to hold back creatures or removal.
+
+To reduce the number of future game permutations, the AI must sometimes limit
+the number of choices it makes locally. The scoring system that is used has a
+large impact on how the computer plays and will sometimes result in choices a
+human player would not generally make. The AI does not work with fuzzy facts,
+e.g. it will not try to bluff or take into account the hand and unused mana of
+the player.
+
+A more detailed description of the AI can be found on the [Minimax AI page](/magarena/magarena/wiki/AIMinimax) 
 and on the [Monte-Carlo Tree Search AI page](/magarena/magarena/wiki/AIMonteCarloTreeSearch).
