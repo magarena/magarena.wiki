@@ -10,6 +10,7 @@ Cabal Inquisitor
 Caress of Phyrexia
 Death Charmer
 Decimator Web
+Dualcaster Mage
 Ebon Praetor
 Gargantuan Gorilla
 Goblin Caves
@@ -37,6 +38,7 @@ Tainted Peak
 Tainted Wood
 Thermal Blast
 Tin-Wing Chimera
+Unstable Obelisk
 Vindictive Mob
 Zombie Assassin
 Zoologist
