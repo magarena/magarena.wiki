@@ -9,7 +9,7 @@ Player Guide
 [[Themes]]   
 [[Customizing Magarena|CustomizingMagarena]]
 
-**Screens**   
+**User Interface**   
 [[Main Menu Screen]]   
 [New duel](/magarena/magarena/wiki/UINewDuel)   
 [Deck view](/magarena/magarena/wiki/UIDeckView)   
