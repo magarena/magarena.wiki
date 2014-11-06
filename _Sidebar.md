@@ -5,21 +5,23 @@
 Player Guide
 ---
 ####Screens
-- [User Interface](/magarena/magarena/wiki/UIGeneral)
-  - [[Main Menu Screen]]
-  - [New duel](/magarena/magarena/wiki/UINewDuel)
-  - [Deck view](/magarena/magarena/wiki/UIDeckView)
-  - [Deck Editor](/magarena/magarena/wiki/UIDeckEditor)
-  - [Game screen](/magarena/magarena/wiki/UIGameView)
-  - [Card Explorer](/magarena/magarena/wiki/UICardExplorer)
-    - [Card Script Viewer](/magarena/magarena/wiki/UICardScriptViewer)
-  - [Download images](/magarena/magarena/wiki/UIDownloadImages)
-  - [Preferences](/magarena/magarena/wiki/UIPreferences)
-  - [Menu bar](/magarena/magarena/wiki/UIMenu)
-  - [Keyboard shortcuts](/magarena/magarena/wiki/UIKeyboardShortcuts)
-- [Customizing Magarena](/magarena/magarena/wiki/CustomizingMagarena)
-  - [Themes](/magarena/magarena/wiki/Themes)
-- [Reporting an issue](/magarena/magarena/wiki/ReportIssue)
+- [[Main Menu Screen]]
+- [New duel](/magarena/magarena/wiki/UINewDuel)
+- [Deck view](/magarena/magarena/wiki/UIDeckView)
+- [Deck Editor](/magarena/magarena/wiki/UIDeckEditor)
+- [Game screen](/magarena/magarena/wiki/UIGameView)
+- [Card Explorer](/magarena/magarena/wiki/UICardExplorer)
+- [Card Script Viewer](/magarena/magarena/wiki/UICardScriptViewer)
+- [Download images](/magarena/magarena/wiki/UIDownloadImages)
+- [Preferences](/magarena/magarena/wiki/UIPreferences)
+- [Menu bar](/magarena/magarena/wiki/UIMenu)
+
+[Keyboard shortcuts](/magarena/magarena/wiki/UIKeyboardShortcuts)
+
+[Customizing Magarena](/magarena/magarena/wiki/CustomizingMagarena)   
+[Themes](/magarena/magarena/wiki/Themes)
+
+[Reporting an issue](/magarena/magarena/wiki/ReportIssue)
 
 Scripting Guide
 ---
