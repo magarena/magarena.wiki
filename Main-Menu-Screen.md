@@ -8,6 +8,6 @@
 
 **[Deck Editor](/magarena/magarena/wiki/UIDeckEditor)** lets you create and manage your own decks or use a large variety of preconstructed decks.
 
-**Settings** opens a menu from which you can set your own preferences, download new images, import configuration, etc.
+**Settings** opens a menu from which you can set your preferences, download new images, import configuration, etc.
 
 **Help** contains links to what's new, online help, a glossary of MTG keywords supported by Magarena, etc.
