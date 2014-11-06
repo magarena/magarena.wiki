@@ -21,6 +21,7 @@ Player Guide
 - [Reporting an issue](/magarena/magarena/wiki/ReportIssue)
 
 Scripting Guide
+---
 - [[Basic Structure]]
 - [[Mana Property]]
 - [[List of Costs]]
@@ -40,6 +41,7 @@ Scripting Guide
   - [Groovy Statics](/magarena/magarena/wiki/GroovyStatics)
 
 [[Developer Guide]]
+---
 - [Design principles](/magarena/magarena/wiki/GameDesign)
 - [Cloning the repository](/magarena/magarena/wiki/CloningRepository)
 - [Building the application](/magarena/magarena/wiki/BuildRunningApplication)
