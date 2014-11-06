@@ -5,7 +5,9 @@
 
 Player Guide
 ---
-[[Keyboard shortcuts]]
+[[Keyboard shortcuts]]   
+[[Themes]]   
+[[Customizing Magarena|CustomizingMagarena]]
 
 **Screens**   
 [[Main Menu Screen]]   
@@ -18,9 +20,6 @@ Player Guide
 [Download images](/magarena/magarena/wiki/UIDownloadImages)   
 [Preferences](/magarena/magarena/wiki/UIPreferences)   
 [Menu bar](/magarena/magarena/wiki/UIMenu)
-
-[Themes](/magarena/magarena/wiki/Themes)   
-[Customizing Magarena](/magarena/magarena/wiki/CustomizingMagarena)   
 
 Scripting Guide
 ---
