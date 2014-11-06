@@ -3,6 +3,7 @@
 [[Upgrading to a new release]]
 
 Player Guide
+---
 - [User Interface](/magarena/magarena/wiki/UIGeneral)
   - [Main Menu](/magarena/magarena/wiki/UIStartup)
   - [New duel](/magarena/magarena/wiki/UINewDuel)
