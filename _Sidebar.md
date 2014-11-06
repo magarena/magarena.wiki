@@ -1,6 +1,7 @@
 [Welcome](/magarena/magarena/wiki)  
 [[Getting Started]]  
-[[Upgrading to a new release]]
+[Upgrading](https://github.com/magarena/magarena/wiki/Upgrading-to-a-new-release)   
+[Feedback/Bug Reporting](/magarena/magarena/wiki/ReportIssue)
 
 Player Guide
 ---
@@ -20,7 +21,6 @@ Player Guide
 
 [Themes](/magarena/magarena/wiki/Themes)   
 [Customizing Magarena](/magarena/magarena/wiki/CustomizingMagarena)   
-[Reporting an issue](/magarena/magarena/wiki/ReportIssue)
 
 Scripting Guide
 ---
