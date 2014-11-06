@@ -8,7 +8,7 @@ This wiki has been split into three main guides which can be accessed using the 
 1. **Scripting Guide**
 1. **Developers Guide**
 
-Please note that the wiki is a work-in-progress with some pages out-of-date or incomplete. If you would like to help maintain these pages you would be very welcome.
+Please note that the wiki is a work-in-progress with some pages out-of-date or incomplete. If you would like to help maintain these pages you would be very welcome (please see the [[feedback page|ReportIssue]]).
 
 ###Magarena History
 Magarena was developed over a time span of two years. It was designed and developed by [ubeefx](http://www.slightlymagic.net/forum/viewtopic.php?f=82&t=3686) as a hobby project. The name is a contraction of mage and arena. Development started in June 2009 and it became open source in November 2010. This generated a lot a valuable input and some nice contributions which finally resulted in the gold release in April 2011. 
