@@ -9,7 +9,7 @@ Player Guide
 **Screens**   
 [[Main Menu Screen]]   
 [New duel](/magarena/magarena/wiki/UINewDuel)   
-[Deck view](/magarena/magarena/wiki/UIDeckView)
+[Deck view](/magarena/magarena/wiki/UIDeckView)   
 [Deck Editor](/magarena/magarena/wiki/UIDeckEditor)   
 [Game screen](/magarena/magarena/wiki/UIGameView)   
 [Card Explorer](/magarena/magarena/wiki/UICardExplorer)   
