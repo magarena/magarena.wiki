@@ -11,6 +11,7 @@ The following keys can be used at anytime.
 
 ###Gameplay
 The following keyboard shortcuts are active during a game.
+
 |   |   |
 |:-:|---|
 | Space | perform action |
