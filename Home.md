@@ -1,3 +1,5 @@
+<div><img src="http://magarena.googlecode.com/hg/resources/magic/data/icons/wizard.png" width="120" height="120" title="Magarena logo"></div>
+
 Magarena is an open-source, single-player fantasy card game played against a computer opponent. The [[rules|GameRules]] for Magarena are based on (but not exactly the same as) the [first modern collectible card game](http://en.wikipedia.org/wiki/Magic:_The_Gathering). Its main goals are an [[advanced AI|AIOverview]], intuitive interface, engaging gameplay and program stability.
 
 This wiki has been split into three main guides which can be accessed using the navigation bar on the right -
