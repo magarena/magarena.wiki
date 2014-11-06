@@ -1,7 +1,7 @@
 [Welcome](/magarena/magarena/wiki)  
 [[Getting Started]]  
 [Upgrading](https://github.com/magarena/magarena/wiki/Upgrading-to-a-new-release)   
-[Feedback / Bug Reporting](/magarena/magarena/wiki/ReportIssue)
+[[Feedback / Bug Reporting|ReportIssue]]
 
 Player Guide
 ---
