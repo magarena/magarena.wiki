@@ -14,12 +14,12 @@ The following keyboard shortcuts are active during a game. _(TODO: out-of-date)_
 
 |   |   |
 |:-:|---|
-| Space | perform action |
-| Right Arrow | perform action |
-| Escape | undo |
-| Left Arrow | undo |
-| F1 | show or hide game messages |
-| M | show or hide game messages |
-| Y | yes button |
-| N | no button |
+| **space** | perform action |
+| **right arrow** | perform action |
+| **escape** | undo last move |
+| **left arrow** | undo last move |
+| **F1** | show or hide game messages |
+| **M** | show or hide game messages |
+| **Y** | yes button |
+| **N** | no button |
 
