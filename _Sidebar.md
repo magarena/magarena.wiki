@@ -18,8 +18,8 @@ Player Guide
 [Preferences](/magarena/magarena/wiki/UIPreferences)   
 [Menu bar](/magarena/magarena/wiki/UIMenu)
 
-[Customizing Magarena](/magarena/magarena/wiki/CustomizingMagarena)   
 [Themes](/magarena/magarena/wiki/Themes)   
+[Customizing Magarena](/magarena/magarena/wiki/CustomizingMagarena)   
 [Reporting an issue](/magarena/magarena/wiki/ReportIssue)
 
 Scripting Guide
