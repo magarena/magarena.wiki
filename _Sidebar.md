@@ -4,7 +4,7 @@
 
 Player Guide
 ---
-[Keyboard shortcuts](/magarena/magarena/wiki/UIKeyboardShortcuts)
+[[Keyboard shortcuts]]
 
 **Screens**   
 [[Main Menu Screen]]   
