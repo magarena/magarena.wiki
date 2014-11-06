@@ -1,4 +1,5 @@
 [[screenshots/2014-MainMenu.jpg]]
+You can click on the Magarena logo (the small wizard image) at any time to display an About dialog which contains version details, links to the Magarena forums and code repository and memory usage diagnostics.
 
 **[New duel](/magarena/magarena/wiki/UINewDuel)** lets you choose the players and their decks for a new game.
 
