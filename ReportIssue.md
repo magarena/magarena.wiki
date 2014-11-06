@@ -11,7 +11,7 @@ There are a few things you can do to greatly help us keep that page organized an
 -   If you find a duplicate issue that's still open, feel free to leave a comment on it. You can get email notifications on any changes to the issue by clicking the star to the left of the description.
 -   If you find a duplicate issue that is closed, but you feel it shouldn't have, then please submit a new issue and mention the duplicate issue you found.
 -   Use a descriptive summary.
--   Give as many details about the bug as you can; Cards in play, the phase, AI setting, etc. A screenshot can be very helpful.
+-   Give as many details about the bug as you can; Cards in play, the phase, AI setting, etc. A screenshot can be very helpful (did you know you can use the [[F10 key|Keyboard shortcuts]] shortcut).
 -   If you are reporting a crash, please attach the crash.log file. It's located in the main game folder.
 -   It's much easier for us when each issue has one thing we can take action on. So please don't report more than one item per issue. Make a new issue for each thing you want to report instead.
 -   Most issues will be either be a bug report or a future request. You can set the type of issue yourself by clicking on the Labels textfield. A list will popup where you can pick one.
