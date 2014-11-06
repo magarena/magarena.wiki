@@ -16,11 +16,9 @@ Player Guide
 - [Preferences](/magarena/magarena/wiki/UIPreferences)
 - [Menu bar](/magarena/magarena/wiki/UIMenu)
 
-[Keyboard shortcuts](/magarena/magarena/wiki/UIKeyboardShortcuts)
-
+[Keyboard shortcuts](/magarena/magarena/wiki/UIKeyboardShortcuts)   
 [Customizing Magarena](/magarena/magarena/wiki/CustomizingMagarena)   
-[Themes](/magarena/magarena/wiki/Themes)
-
+[Themes](/magarena/magarena/wiki/Themes)   
 [Reporting an issue](/magarena/magarena/wiki/ReportIssue)
 
 Scripting Guide
