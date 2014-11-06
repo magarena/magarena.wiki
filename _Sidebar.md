@@ -4,6 +4,7 @@
 
 Player Guide
 ---
+**Screens**   
 [[Main Menu Screen]]   
 [New duel](/magarena/magarena/wiki/UINewDuel)   
 [Deck view](/magarena/magarena/wiki/UIDeckView)
