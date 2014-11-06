@@ -1,7 +1,7 @@
 [Welcome](/magarena/magarena/wiki)  
 [[Getting Started]]  
 [[Upgrading|Upgrading-to-a-new-release]]   
-:beetle: [[Feedback / Bug Reporting|ReportIssue]]
+[[Feedback / Bug Reporting|ReportIssue]]
 
 Player Guide
 ---
