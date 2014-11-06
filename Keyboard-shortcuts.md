@@ -10,7 +10,7 @@ The following keys can be used at anytime.
 | **Esc** | the Escape key opens a screen-related menu if available otherwise closes the screen or dialog. On the main menu it can be used to quit to the desktop. |
 
 ###Gameplay
-The following keyboard shortcuts are active during a game.
+The following keyboard shortcuts are active during a game. _(TODO: out-of-date)_
 
 |   |   |
 |:-:|---|
