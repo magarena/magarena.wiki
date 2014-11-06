@@ -10,9 +10,15 @@ The following keys can be used at anytime.
 | **Esc** | the Escape key opens a screen-related menu if available otherwise closes the screen or dialog. On the main menu it can be used to quit to the desktop. |
 
 ###Gameplay
--   Space or Right Arrow key = action button
--   Escape or Left Arrow key = undo button
--   F1 or M key = show or hide game messages
--   Y key = yes button
--   N key = no button
+The following keyboard shortcuts are active during a game.
+|   |   |
+|:-:|---|
+| Space | perform action |
+| Right Arrow | perform action |
+| Escape | undo |
+| Left Arrow | undo |
+| F1 | show or hide game messages |
+| M | show or hide game messages |
+| Y | yes button |
+| N | no button |
 
