@@ -4,7 +4,7 @@
 
 **[Resume Duel](/magarena/magarena/wiki/UIDeckView)** loads the last duel played from the point of the last completed game. A duel is automatically saved at the end of each game.
 
-**[Card Explorer](/magarena/magarena/wiki/UICardExplorer)** shows a complete list of all cards and their properties. Includes both playable and unimplemented cards. You can filter the list based on numerous critera and sort the results as required. If you are interested in how cards are implemented in Magarena you can also view the script and groovy files for each card.
+**[Card Explorer](/magarena/magarena/wiki/UICardExplorer)** shows a complete list of all cards and their properties including both playable and (as yet) unimplemented cards. You can filter the list based on numerous critera and sort the results as required. If you are interested in how cards are implemented in Magarena you can also view the script and groovy files for each card.
 
 **[Deck Editor](/magarena/magarena/wiki/UIDeckEditor)** lets you create and manage your own decks or use a large variety of preconstructed decks.
 
