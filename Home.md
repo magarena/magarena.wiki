@@ -18,7 +18,7 @@ incomplete. If you would like to help maintain these pages you would be very
 welcome (please see the [[feedback page|ReportIssue]]).
 
 ###Magarena History
-Magarena was developed over a time span of two years. It was designed and
+Magarena was designed and
 developed by ubeefx as a hobby project. The name is a contraction of mage and
 arena. Development started in June 2009 and it became open source in [November
 2010](http://www.slightlymagic.net/forum/viewtopic.php?f=82&t=3631). This
@@ -28,4 +28,4 @@ resulted in the gold release in [April 2011](http://www.slightlymagic.net/forum/
 The project was continued in [May 2011](http://magarena.github.io/2011/05/21/First-post/) under a new maintainer,
 [Melvin](http://github.com/melvinzhang). Since then we have increased the
 number of developer contributing to the project and we continue to release
-monthly updates.
+[monthly updates](https://magarena.github.io/archive/).
