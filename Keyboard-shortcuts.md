@@ -9,7 +9,16 @@ The following keys can be used at anytime.
 | **F12** | toggles visibility of the UI so you can admire the background artwork in all its glory (see [[custom backgrounds|Themes#custom-background]])). |
 | **Esc** | the Escape key opens a screen-related menu if available otherwise closes the screen or dialog. On the main menu it can be used to quit to the desktop. |
 
-###Gameplay
+### Gameplay
+
+#### Mouse
+_LMB: left mouse button, RMB: right mouse button_
+
+|   |   |
+|:-:|---|
+| RMB click | in Hand zone is the same as clicking the action button |
+
+#### Keyboard
 The following keyboard shortcuts are active during a game. _(TODO: out-of-date)_
 
 |   |   |
