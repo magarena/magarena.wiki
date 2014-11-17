@@ -1,1 +1,1 @@
-<div align="center">[[home|https://magarena.github.io/]] • [[wiki|Home]]</div>
+<div align="center">[[home|https://magarena.github.io/]] • [[wiki|Home]] • <a href="#" class="scrollup">top</a></div>
