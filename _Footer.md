@@ -1,1 +1,1 @@
-<div align="center"><a href="https://magarena.github.io/"><img src="https://cloud.githubusercontent.com/assets/2363180/4979841/4e52ae08-68fa-11e4-9554-25753228ab51.png" width="145" height="50" title="Magarena home page"></a></div>
+<div align="center">[[home|https://magarena.github.io/]] • [[wiki|Home]]</div>
