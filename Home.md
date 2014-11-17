@@ -1,4 +1,4 @@
-<div><img src="http://magarena.googlecode.com/hg/resources/magic/data/icons/wizard.png" width="120" height="120" title="Magarena logo"></div>
+[[screenshots/bw-logo.png]]
 
 Magarena is an open-source, single-player fantasy card game played against a
 computer opponent. The [[rules|GameRules]] for Magarena are based on (but not
