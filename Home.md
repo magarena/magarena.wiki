@@ -1,5 +1,4 @@
-[[screenshots/bw-logo.png]]
-
+[[screenshots/bw-logo.png]]  
 Magarena is an open-source, single-player fantasy card game played against a
 computer opponent. The [[rules|GameRules]] for Magarena are based on (but not
 exactly the same as) the [first modern collectible card
