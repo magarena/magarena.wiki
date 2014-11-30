@@ -4,32 +4,7 @@ You can customize the following aspects of Magarena -
 * [[Decks|Customizing-Magarena#decks]]
 * [[Cubes|Customizing-Magarena#cubes]]
 
-Decks[](#Decks)
----------------
-
-Magarena supports loading and saving player decks in the decks folder. The deck files have as extension .dec and look as follows :
-
-~~~~ {.prettyprint}
-# some lands
-4 Plains
-4 Forest
-
-# some spells
-4 Watchwolf
-4 Wilt-Leaf Cavaliers
-4 Charging Troll
-~~~~
-
-Notice that user created deck files can have any number of cards. When the card name is not recognized, it will be ignored and an error message will list the unsupported cards. The custom card shuffler is however disabled when the amount of lands and spells is not equal to 16 and 24. To see other examples of deck files, just save a generated deck with Magarena. The easiest way to edit a deck is to use the build-in deck editor.
-
-Cubes[](#Cubes)
----------------
-
-It is possible to define custom card cubes next to the default cubes. To define a custom card cube, create a text file with a filename ending with **`_`cube.txt** in the mods folder. A cube file contains one card name per line for all cards in the cube. The [legacy](http://magarena.googlecode.com/hg/release/Magarena/mods/legacy_cube.txt) cube contains all cards. When creating a new duel, you can select the cube used to generate the decks.
-
-Themes[](#Themes)
------------------
-
+## Themes
 Magarena provides the following default themes :
 
 -   wood
@@ -144,3 +119,27 @@ value\_game\_border : width of border between battlefield and other zones
 value\_popup\_opacity : opacity of HQ card popups (0-100)
 
 Stretching preserves aspect ratio and might cut off a part of the image.
+
+Decks[](#Decks)
+---------------
+
+Magarena supports loading and saving player decks in the decks folder. The deck files have as extension .dec and look as follows :
+
+~~~~ {.prettyprint}
+# some lands
+4 Plains
+4 Forest
+
+# some spells
+4 Watchwolf
+4 Wilt-Leaf Cavaliers
+4 Charging Troll
+~~~~
+
+Notice that user created deck files can have any number of cards. When the card name is not recognized, it will be ignored and an error message will list the unsupported cards. The custom card shuffler is however disabled when the amount of lands and spells is not equal to 16 and 24. To see other examples of deck files, just save a generated deck with Magarena. The easiest way to edit a deck is to use the build-in deck editor.
+
+Cubes[](#Cubes)
+---------------
+
+It is possible to define custom card cubes next to the default cubes. To define a custom card cube, create a text file with a filename ending with **`_`cube.txt** in the mods folder. A cube file contains one card name per line for all cards in the cube. The [legacy](http://magarena.googlecode.com/hg/release/Magarena/mods/legacy_cube.txt) cube contains all cards. When creating a new duel, you can select the cube used to generate the decks.
+
