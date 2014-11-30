@@ -14,14 +14,16 @@ Themes are located in the `<install>/Magarena/mods` folder. There are two ways t
 
 The theme folder or zip file contains a file called `theme.properties` and any number of image files. The properties file contains all information about the theme. Check out one of the existing theme's contents to see an example. All properties can be left out or have an empty value.
 
-### Textures[](#Textures)
-
--   texture\_logo : image shown in photo gadget when user has no images
--   texture\_background : tileable background texture used for all screens except game screen
--   texture\_component : tileable texture used for all components
--   texture\_battlefield : texture used for for game screen background or battlefield zone
--   texture\_player : texture used for game screen player zone
--   texture\_hand : texture used for game screen hand zone
+### theme.properties
+#### Textures
+| property | description |
+| -------- | ----------- |
+| `texture\_logo` | image shown in photo gadget when user has no images |
+| `texture\_background` | tileable background texture used for all screens except game screen |
+| `texture\_component` | tileable texture used for all components |
+| `texture\_battlefield` | texture used for for game screen background or battlefield zone |
+| `texture\_player` | texture used for game screen player zone |
+| `texture\_hand` | texture used for game screen hand zone |
 
 ### Icons
 
