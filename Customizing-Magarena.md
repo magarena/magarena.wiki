@@ -19,12 +19,12 @@ A theme is defined by its `theme.properties` file. All properties can be left ou
 #### Textures
 | property | description |
 | -------- | ----------- |
-| `texture\_logo` | image shown in photo gadget when user has no images |
-| `texture\_background` | tileable background texture used for all screens except game screen |
-| `texture\_component` | tileable texture used for all components |
-| `texture\_battlefield` | texture used for for game screen background or battlefield zone |
-| `texture\_player` | texture used for game screen player zone |
-| `texture\_hand` | texture used for game screen hand zone |
+| ~~`texture_logo`~~ | ~~image shown in photo gadget when user has no images~~ |
+| `texture_background` | tileable background texture used for all screens except game screen |
+| `texture_component` | tileable texture used for all components |
+| `texture_battlefield` | texture used for for game screen background or battlefield zone |
+| `texture_player` | texture used for game screen player zone |
+| `texture_hand` | texture used for game screen hand zone |
 
 #### Icons
 | property | description |
