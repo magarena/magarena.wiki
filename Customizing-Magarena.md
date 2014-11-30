@@ -14,10 +14,6 @@ Themes are located in the `<install>/Magarena/mods` folder. There are two ways t
 
 The theme folder or zip file contains a file called `theme.properties` and any number of image files. The properties file contains all information about the theme. Check out one of the existing theme's contents to see an example. All properties can be left out or have an empty value.
 
-### Avatars[](#Avatars)
-
-It is possible to define custom player avatars in a theme. All avatar image files must be placed into the avatars folder inside the theme folder or zip. The images must be square, can be transparent and should preferably be 120x120. In the theme properties the avatars are then defined as avatar\_1, ..., avatar\_20 with as value the avatar image filename inside the avatars folder. There should be preferably 20 avatars and no gaps in the numbering. See moon theme for an example of custom avatars.
-
 ### Textures[](#Textures)
 
 -   texture\_logo : image shown in photo gadget when user has no images
@@ -27,7 +23,7 @@ It is possible to define custom player avatars in a theme. All avatar image file
 -   texture\_player : texture used for game screen player zone
 -   texture\_hand : texture used for game screen hand zone
 
-### Icons[](#Icons)
+### Icons
 
 -   icon\_life : player life icon
 -   icon\_prevent : prevented damage for player icon
@@ -44,7 +40,7 @@ It is possible to define custom player avatars in a theme. All avatar image file
 -   icon\_small\_graveyard : small graveyard icon
 -   icon\_small\_exile : small exile icon
 
-### Colors[](#Colors)
+### Colors
 
 Colors are either R,G,B or R,G,B,A with all color components in hexadecimal with range 00 to FF.
 
@@ -87,7 +83,7 @@ color\_viewer\_background : background color of stack and permanents viewer (RGB
 
 color\_separator\_background : background color for separator bars
 
-### Values[](#Values)
+### Values
 
 value\_spacing : spacing in pixels between components
 
@@ -115,6 +111,9 @@ value\_game\_border : width of border between battlefield and other zones
 value\_popup\_opacity : opacity of HQ card popups (0-100)
 
 Stretching preserves aspect ratio and might cut off a part of the image.
+
+### Avatars
+It is possible to define custom player avatars in a theme. All avatar image files must be placed into the avatars folder inside the theme folder or zip. The images must be square, can be transparent and should preferably be 120x120. In the theme properties the avatars are then defined as avatar\_1, ..., avatar\_20 with as value the avatar image filename inside the avatars folder. There should be preferably 20 avatars and no gaps in the numbering. See moon theme for an example of custom avatars.
 
 Decks[](#Decks)
 ---------------
