@@ -55,7 +55,7 @@ The current list of ability icons can be found in the [`AbilityIcon`](https://gi
 
 where `<ability>` is the ability from the [`AbilityIcon`](https://github.com/magarena/magarena/blob/master/src/magic/ui/theme/AbilityIcon.java) class in lowercase.
 
-Currently, the list of ability icons defined in the [`AbilityIcon`](https://github.com/magarena/magarena/blob/master/src/magic/ui/theme/AbilityIcon.java) class is very small. However, in theory you could have an icon for each ability defined in [`MagicAbility`](https://github.com/magarena/magarena/blob/master/src/magic/model/MagicAbility.java). If you want to add a new ability icon simply add a new enum for the appropriate [`MagicAbility`](https://github.com/magarena/magarena/blob/master/src/magic/model/MagicAbility.java) to [`AbilityIcon`](https://github.com/magarena/magarena/blob/master/src/magic/ui/theme/AbilityIcon.java) including a brief description on the mechanics of the ability.
+Currently, the list of ability icons defined in the [`AbilityIcon`](https://github.com/magarena/magarena/blob/master/src/magic/ui/theme/AbilityIcon.java) class is very small. However, in theory you could have an icon for each ability defined in [`MagicAbility`](https://github.com/magarena/magarena/blob/master/src/magic/model/MagicAbility.java). If you want to add a new ability icon simply add a new enum for the appropriate [`MagicAbility`](https://github.com/magarena/magarena/blob/master/src/magic/model/MagicAbility.java) to [`AbilityIcon`](https://github.com/magarena/magarena/blob/master/src/magic/ui/theme/AbilityIcon.java) including a brief description on the mechanics of the ability (this will be displayed in a tooltip when the mouse cursor is moved over the icon).
 
 
 #### Colors
