@@ -25,24 +25,25 @@ The theme folder or zip file contains a file called `theme.properties` and any n
 | `texture\_player` | texture used for game screen player zone |
 | `texture\_hand` | texture used for game screen hand zone |
 
-### Icons
+#### Icons
+| property | description |
+| -------- | ----------- |
+| `icon\_life` | player life icon |
+| `icon\_prevent` | prevented damage for player icon |
+| `icon\_poison` | poison counters icon |
+| `icon\_land` | number of lands in play icon |
+| `icon\_hand` | number of cards in hand icon |
+| `icon\_library` | number of cards in library icon |
+| `icon\_graveyard` | number of cards in graveyard icon |
+| `icon\_message` | messages icon |
+| `icon\_small\_battlefield` | small battlefield icon |
+| `icon\_small\_combat` | small combat icon |
+| `icon\_small\_stack` | small stack icon |
+| `icon\_small\_hand` | small hand icon |
+| `icon\_small\_graveyard` | small graveyard icon |
+| `icon\_small\_exile` | small exile icon |
 
--   icon\_life : player life icon
--   icon\_prevent : prevented damage for player icon
--   icon\_poison : poison counters icon
--   icon\_land : number of lands in play icon
--   icon\_hand : number of cards in hand icon
--   icon\_library : number of cards in library icon
--   icon\_graveyard : number of cards in graveyard icon
--   icon\_message : messages icon
--   icon\_small\_battlefield : small battlefield icon
--   icon\_small\_combat : small combat icon
--   icon\_small\_stack : small stack icon
--   icon\_small\_hand : small hand icon
--   icon\_small\_graveyard : small graveyard icon
--   icon\_small\_exile : small exile icon
-
-### Colors
+#### Colors
 
 Colors are either R,G,B or R,G,B,A with all color components in hexadecimal with range 00 to FF.
 
