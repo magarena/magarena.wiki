@@ -79,7 +79,7 @@ Colors are either R,G,B or R,G,B,A with all color components in hexadecimal with
 | `color_combat_choice` | overlay color to mark combat choices (RGBA) |
 | `color_choice_border` | border color to mark regular choices (RGBA) |
 | `color_combat_choice_border` | border color to mark combat choices (RGBA) |
-| `color_selected_player` | color of border around player avatar |
+| ~~`color_selected_player`~~ | ~~color of border around player avatar~~ |
 | `color_game_border` | color of border between battlefield and other zones (RGBA) |
 | `color_viewer_background` | background color of stack and permanents viewer (RGBA) |
 | `color_separator_background` | background color for separator bars |
