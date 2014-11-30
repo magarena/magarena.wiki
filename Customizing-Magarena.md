@@ -12,7 +12,7 @@ Themes are located in the `<install>/Magarena/mods` folder. There are two ways t
 -   a theme folder with a name ending with **`_`theme**
 -   a theme zip file with a filename ending with **`_`theme.zip**
 
-The theme folder or zip file contains a file called `theme.properties` and any number of image files. The properties file contains all information about the theme. Check out one of the existing theme's contents to see an example.
+The theme folder or zip file contains a file called `theme.properties` and any number of image files. The properties file contains all information about the theme. Check out one of the [existing themes](https://github.com/magarena/magarena/wiki/Themes#more-themes) to see an example.
 
 ### Configuration file
 A theme is defined by its `theme.properties` file. All properties can be left out or have an empty value.
