@@ -45,7 +45,7 @@ A theme is defined by its `theme.properties` file. All properties can be left ou
 | `icon\_small\_exile` | small exile icon |
 
 #### Ability Icons
-![](http://www.slightlymagic.net/forum/download/file.php?id=20727&t=1&sid=32b06226f20f8e89ca25bb6a1cfdcd24)
+<p><a href="url"><img src="http://www.slightlymagic.net/forum/download/file.php?id=20727&sid=dd1410f4c2a19c6eca06f39256ec635d&mode=view" height="162" width="123" ></a></p>
 
 Ability icons are overlayed on card images during a game to indicate the abilities of the card. You can change the default icons displayed by specifying new icons via the `theme.properties` file. The maximum size of an ability icon is 26 x 26 pixels.
 
