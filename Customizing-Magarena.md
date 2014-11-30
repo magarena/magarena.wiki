@@ -93,7 +93,6 @@ Colors are either R,G,B or R,G,B,A with all color components in hexadecimal with
 | `value_game_stretch` | bit flags<br>_+1_ : stretch battlefield zone texture instead of tile<br>_+2_ : stretch player zone texture instead of tile<br>_+4_ : stretch hand zone texture instead of tile |
 | `value_game_offset` | offset in pixels between 3 zones |
 | `value_game_border` | width of border between battlefield and other zones |
-| `value_popup_opacity` | opacity of HQ card popups (0-100) |
 
 Stretching preserves aspect ratio and might cut off a part of the image.
 
