@@ -45,6 +45,8 @@ A theme is defined by its `theme.properties` file. All properties can be left ou
 | `icon\_small\_exile` | small exile icon |
 
 #### Ability Icons
+![](http://www.slightlymagic.net/forum/download/file.php?id=20727&t=1&sid=32b06226f20f8e89ca25bb6a1cfdcd24)
+
 Ability icons are overlayed on card images during a game to indicate the abilities of the card. You can change the default icons displayed by specifying new icons via the `theme.properties` file.
 
 The current list of ability icons can be found in the [`AbilityIcon`](https://github.com/magarena/magarena/blob/master/src/magic/ui/theme/AbilityIcon.java) class. To override the default icon, add a property to `theme.properties`...
