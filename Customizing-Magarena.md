@@ -45,47 +45,28 @@ A theme is defined by its `theme.properties` file. All properties can be left ou
 | `icon\_small\_exile` | small exile icon |
 
 #### Colors
-
 Colors are either R,G,B or R,G,B,A with all color components in hexadecimal with range 00 to FF.
 
-color\_title\_foreground : foreground color for title bars
-
-color\_title\_background : background color for title bars
-
-color\_icon\_background : background color for battlefield and combat icons (RGBA)
-
-color\_text\_foreground : color for text
-
-color\_name\_foreground : color for names
-
-color\_choice\_foreground : color for choices
-
-color\_common\_foreground : color for common cards
-
-color\_uncommon\_foreground : color for uncommon cards
-
-color\_rare\_foreground : color for rare cards
-
-option\_use\_overlay : the default type of highlighting for the theme
-
--   true : use overlay to highlight usable cards
--   false: use colored border to highlight usable cards
-
-color\_choice : overlay color to mark regular choices (RGBA)
-
-color\_combat\_choice : overlay color to mark combat choices (RGBA)
-
-color\_choice\_border : border color to mark regular choices (RGBA)
-
-color\_combat\_choice\_border : border color to mark combat choices (RGBA)
-
-color\_selected\_player : color of border around player avatar
-
-color\_game\_border : color of border between battlefield and other zones (RGBA)
-
-color\_viewer\_background : background color of stack and permanents viewer (RGBA)
-
-color\_separator\_background : background color for separator bars
+| property | description |
+| -------- | ----------- |
+| `color\_title\_foreground` | foreground color for title bars |
+| `color\_title\_background` | background color for title bars |
+| `color\_icon\_background` | background color for battlefield and combat icons (RGBA) |
+| `color\_text\_foreground` | color for text |
+| `color\_name\_foreground` | color for names |
+| `color\_choice\_foreground` | color for choices |
+| `color\_common\_foreground` | color for common cards |
+| `color\_uncommon\_foreground` | color for uncommon cards |
+| `color\_rare\_foreground` | color for rare cards |
+| `option\_use\_overlay` | the default type of highlighting for the theme<br>_true_ : use overlay to highlight usable cards<br>_false_: use colored border to highlight usable cards |
+| `color\_choice` | overlay color to mark regular choices (RGBA) |
+| `color\_combat\_choice` | overlay color to mark combat choices (RGBA) |
+| `color\_choice\_border` | border color to mark regular choices (RGBA) |
+| `color\_combat\_choice\_border` | border color to mark combat choices (RGBA) |
+| `color\_selected\_player` | color of border around player avatar |
+| `color\_game\_border` | color of border between battlefield and other zones (RGBA) |
+| `color\_viewer\_background` | background color of stack and permanents viewer (RGBA) |
+| `color\_separator\_background` | background color for separator bars |
 
 ### Values
 
