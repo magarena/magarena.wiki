@@ -12,6 +12,7 @@ Borderland Behemoth
 Brass-Talon Chimera
 Breaking Point
 Cabal Inquisitor
+Cackling Flames
 Caress of Phyrexia
 Counterbalance
 Daily Regimen
@@ -51,6 +52,7 @@ Misfortune
 Mobile Fort
 Nakaya Shade
 Nantuko Mentor
+Noetic Scales
 Omen of Fire
 Oona's Blackguard
 Orchard Warden
@@ -85,6 +87,7 @@ Tainted Wood
 Taste for Mayhem
 Taste of Paradise
 Thermal Blast
+Thunderbolt
 Tin-Wing Chimera
 Tormentor Exarch
 Tornado
