@@ -68,32 +68,16 @@ Colors are either R,G,B or R,G,B,A with all color components in hexadecimal with
 | `color\_viewer\_background` | background color of stack and permanents viewer (RGBA) |
 | `color\_separator\_background` | background color for separator bars |
 
-### Values
-
-value\_spacing : spacing in pixels between components
-
-value\_background\_stretch :
-
--   0 : tile background texture
--   1 : stretch background texture
-
-value\_game\_layout :
-
--   1 : one texture for entire game screen
--   2 : one shared texture for player and hand zone and one texture for battlefield zone
--   3 : different texture for each zone
-
-value\_game\_stretch : bit flags
-
--   +1 : stretch battlefield zone texture instead of tile
--   +2 : stretch player zone texture instead of tile
--   +4 : stretch hand zone texture instead of tile
-
-value\_game\_offset : offset in pixels between 3 zones
-
-value\_game\_border : width of border between battlefield and other zones
-
-value\_popup\_opacity : opacity of HQ card popups (0-100)
+#### Values
+| property | description |
+| -------- | ----------- |
+| `value\_spacing` | spacing in pixels between components |
+| `value\_background\_stretch` | _0_ : tile background texture<br>_1_ : stretch background texture |
+| `value\_game\_layout` | _1_ : one texture for entire game screen<br>_2_ : one shared texture for player and hand zone and one texture for battlefield zone<br>_3_ : different texture for each zone |
+| `value\_game\_stretch` | bit flags<br>_+1_ : stretch battlefield zone texture instead of tile<br>_+2_ : stretch player zone texture instead of tile<br>_+4_ : stretch hand zone texture instead of tile |
+| `value\_game\_offset` | offset in pixels between 3 zones |
+| `value\_game\_border` | width of border between battlefield and other zones |
+| `value\_popup\_opacity` | opacity of HQ card popups (0-100) |
 
 Stretching preserves aspect ratio and might cut off a part of the image.
 
