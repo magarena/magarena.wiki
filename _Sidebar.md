@@ -8,7 +8,7 @@ Player Guide
 ---
 [[Keyboard shortcuts]]   
 [[Themes]]   
-[[Customizing Magarena|CustomizingMagarena]]
+[[Customizing Magarena]]
 
 **User Interface**   
 [[Main Menu Screen]]   
