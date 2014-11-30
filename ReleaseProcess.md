@@ -6,41 +6,25 @@ Magarena is released monthly, around the last weekend of the month. This page do
 Requirements[](#Requirements)
 -----------------------------
 
--   knows the special URL that triggers the build on Jenkins
--   permissions to add new downloads/update home page on google code
+-   has push access to https://github.com/magarena/magarena
+-   has push access to https://github.com/magarena/magarena.github.io
 -   permissions to post announcement on forum
 
 Procedure[](#Procedure)
 -----------------------
 
-Write release announcement in README.txt file
+1. Write release notes for the new version in README.txt file
 
-Update [SandBoxForHomePage](/magarena/magarena/wiki/SandBoxForHomePage) wiki page with release announcement (copy from README.txt)
+2. git tag <ver> <commit>
 
-Update links to download the release on [SandBoxForHomePage](/magarena/magarena/wiki/SandBoxForHomePage)
+3. git push <remote> master --tags
 
-Build release zips using "make zips"
+4. Build release zips using "make zips"
 
-Add a release tag to the github mirror
+5. Create a new release on github via https://github.com/magarena/magarena/releases/edit/<ver> and upload the zip files to the release page
 
-1.  git tag
+6. Update version field in magarena.github.io/_config.yml and create a release post in magarena.github.io/_posts
 
-        <ver>
+7. Commit the push the new version of the website
 
-        <commit>
-
-2.  git push
-
-        <remote>
-
-    master --tags
-
-Upload the zip files to the release page [https://github.com/magarena/magarena/releases/tag/](https://github.com/magarena/magarena/releases/tag/)
-
-    <ver>
-
-Copy content of [SandBoxForHomePage](/magarena/magarena/wiki/SandBoxForHomePage) to the home page (under Administer tab, click on project summary)
-
-Move the previous release announcement to [ArchivedUpdates](/magarena/magarena/wiki/ArchivedUpdates)
-
-Announce the release on forum as an announcement
+8. Announce the release on forum as an announcement
