@@ -47,7 +47,7 @@ A theme is defined by its `theme.properties` file. All properties can be left ou
 #### Ability Icons
 ![](http://www.slightlymagic.net/forum/download/file.php?id=20727&t=1&sid=32b06226f20f8e89ca25bb6a1cfdcd24)
 
-Ability icons are overlayed on card images during a game to indicate the abilities of the card. You can change the default icons displayed by specifying new icons via the `theme.properties` file.
+Ability icons are overlayed on card images during a game to indicate the abilities of the card. You can change the default icons displayed by specifying new icons via the `theme.properties` file. The maximum size of an ability icon is 26 x 26 pixels.
 
 The current list of ability icons can be found in the [`AbilityIcon`](https://github.com/magarena/magarena/blob/master/src/magic/ui/theme/AbilityIcon.java) class. To override the default icon, add a property to `theme.properties`...
 
@@ -56,6 +56,8 @@ The current list of ability icons can be found in the [`AbilityIcon`](https://gi
 where `<ability>` is the ability from the [`AbilityIcon`](https://github.com/magarena/magarena/blob/master/src/magic/ui/theme/AbilityIcon.java) class in lowercase.
 
 Currently, the list of ability icons defined in the [`AbilityIcon`](https://github.com/magarena/magarena/blob/master/src/magic/ui/theme/AbilityIcon.java) class is very small. However, in theory you could have an icon for each ability defined in [`MagicAbility`](https://github.com/magarena/magarena/blob/master/src/magic/model/MagicAbility.java). If you want to add a new ability icon simply add a new enum for the appropriate [`MagicAbility`](https://github.com/magarena/magarena/blob/master/src/magic/model/MagicAbility.java) to [`AbilityIcon`](https://github.com/magarena/magarena/blob/master/src/magic/ui/theme/AbilityIcon.java) including a brief description on the mechanics of the ability (this will be displayed in a tooltip when the mouse cursor is moved over the icon).
+
+The [Sky-blue theme](http://www.slightlymagic.net/forum/viewtopic.php?f=89&t=15039&p=157871) is an example of a theme which contains a new set of ability icons. Note how the icons have been grouped into a separate folder. 
 
 
 #### Colors
