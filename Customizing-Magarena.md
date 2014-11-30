@@ -29,20 +29,20 @@ A theme is defined by its `theme.properties` file. All properties can be left ou
 #### Icons
 | property | description |
 | -------- | ----------- |
-| `icon\_life` | player life icon |
-| `icon\_prevent` | prevented damage for player icon |
-| `icon\_poison` | poison counters icon |
-| `icon\_land` | number of lands in play icon |
-| `icon\_hand` | number of cards in hand icon |
-| `icon\_library` | number of cards in library icon |
-| `icon\_graveyard` | number of cards in graveyard icon |
-| `icon\_message` | messages icon |
-| `icon\_small\_battlefield` | small battlefield icon |
-| `icon\_small\_combat` | small combat icon |
-| `icon\_small\_stack` | small stack icon |
-| `icon\_small\_hand` | small hand icon |
-| `icon\_small\_graveyard` | small graveyard icon |
-| `icon\_small\_exile` | small exile icon |
+| `icon_life` | player life icon |
+| `icon_prevent` | prevented damage for player icon |
+| `icon_poison` | poison counters icon |
+| `icon_land` | number of lands in play icon |
+| `icon_hand` | number of cards in hand icon |
+| `icon_library` | number of cards in library icon |
+| `icon_graveyard` | number of cards in graveyard icon |
+| `icon_message` | messages icon |
+| `icon_small_battlefield` | small battlefield icon |
+| `icon_small_combat` | small combat icon |
+| `icon_small_stack` | small stack icon |
+| `icon_small_hand` | small hand icon |
+| `icon_small_graveyard` | small graveyard icon |
+| `icon_small_exile` | small exile icon |
 
 #### Ability Icons
 <a href="http://www.slightlymagic.net/forum/download/file.php?id=20727&sid=dd1410f4c2a19c6eca06f39256ec635d&mode=view"><img border="0" alt="W3Schools" src="http://www.slightlymagic.net/forum/download/file.php?id=20727&sid=dd1410f4c2a19c6eca06f39256ec635d&mode=view" width="123" height="162"></a>
@@ -65,35 +65,35 @@ Colors are either R,G,B or R,G,B,A with all color components in hexadecimal with
 
 | property | description |
 | -------- | ----------- |
-| `color\_title\_foreground` | foreground color for title bars |
-| `color\_title\_background` | background color for title bars |
-| `color\_icon\_background` | background color for battlefield and combat icons (RGBA) |
-| `color\_text\_foreground` | color for text |
-| `color\_name\_foreground` | color for names |
-| `color\_choice\_foreground` | color for choices |
-| `color\_common\_foreground` | color for common cards |
-| `color\_uncommon\_foreground` | color for uncommon cards |
-| `color\_rare\_foreground` | color for rare cards |
-| `option\_use\_overlay` | the default type of highlighting for the theme<br>_true_ : use overlay to highlight usable cards<br>_false_: use colored border to highlight usable cards |
-| `color\_choice` | overlay color to mark regular choices (RGBA) |
-| `color\_combat\_choice` | overlay color to mark combat choices (RGBA) |
-| `color\_choice\_border` | border color to mark regular choices (RGBA) |
-| `color\_combat\_choice\_border` | border color to mark combat choices (RGBA) |
-| `color\_selected\_player` | color of border around player avatar |
-| `color\_game\_border` | color of border between battlefield and other zones (RGBA) |
-| `color\_viewer\_background` | background color of stack and permanents viewer (RGBA) |
-| `color\_separator\_background` | background color for separator bars |
+| `color_title_foreground` | foreground color for title bars |
+| `color_title_background` | background color for title bars |
+| `color_icon_background` | background color for battlefield and combat icons (RGBA) |
+| `color_text_foreground` | color for text |
+| `color_name_foreground` | color for names |
+| `color_choice_foreground` | color for choices |
+| `color_common_foreground` | color for common cards |
+| `color_uncommon_foreground` | color for uncommon cards |
+| `color_rare_foreground` | color for rare cards |
+| `option_use_overlay` | the default type of highlighting for the theme<br>_true_ : use overlay to highlight usable cards<br>_false_: use colored border to highlight usable cards |
+| `color_choice` | overlay color to mark regular choices (RGBA) |
+| `color_combat_choice` | overlay color to mark combat choices (RGBA) |
+| `color_choice_border` | border color to mark regular choices (RGBA) |
+| `color_combat_choice_border` | border color to mark combat choices (RGBA) |
+| `color_selected_player` | color of border around player avatar |
+| `color_game_border` | color of border between battlefield and other zones (RGBA) |
+| `color_viewer_background` | background color of stack and permanents viewer (RGBA) |
+| `color_separator_background` | background color for separator bars |
 
 #### Values
 | property | description |
 | -------- | ----------- |
-| `value\_spacing` | spacing in pixels between components |
-| `value\_background\_stretch` | _0_ : tile background texture<br>_1_ : stretch background texture |
-| `value\_game\_layout` | _1_ : one texture for entire game screen<br>_2_ : one shared texture for player and hand zone and one texture for battlefield zone<br>_3_ : different texture for each zone |
-| `value\_game\_stretch` | bit flags<br>_+1_ : stretch battlefield zone texture instead of tile<br>_+2_ : stretch player zone texture instead of tile<br>_+4_ : stretch hand zone texture instead of tile |
-| `value\_game\_offset` | offset in pixels between 3 zones |
-| `value\_game\_border` | width of border between battlefield and other zones |
-| `value\_popup\_opacity` | opacity of HQ card popups (0-100) |
+| `value_spacing` | spacing in pixels between components |
+| `value_background_stretch` | _0_ : tile background texture<br>_1_ : stretch background texture |
+| `value_game_layout` | _1_ : one texture for entire game screen<br>_2_ : one shared texture for player and hand zone and one texture for battlefield zone<br>_3_ : different texture for each zone |
+| `value_game_stretch` | bit flags<br>_+1_ : stretch battlefield zone texture instead of tile<br>_+2_ : stretch player zone texture instead of tile<br>_+4_ : stretch hand zone texture instead of tile |
+| `value_game_offset` | offset in pixels between 3 zones |
+| `value_game_border` | width of border between battlefield and other zones |
+| `value_popup_opacity` | opacity of HQ card popups (0-100) |
 
 Stretching preserves aspect ratio and might cut off a part of the image.
 
