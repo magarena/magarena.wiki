@@ -5,18 +5,14 @@ You can customize the following aspects of Magarena -
 * [[Cubes|Customizing-Magarena#cubes]]
 
 ## Themes
-Magarena provides the following default themes :
+Themes let you change the look and feel of Magarena. This section describes the technical details of creating your own custom theme. For instructions on installing one of the many existing themes please see the [[Themes]] page.
 
--   wood
--   granite
--   opal
-
-It is however possible to create downloadable user themes. All themes can be found on the [download page](http://code.google.com/magarena/magarena/downloads/list). An overview of how they look can be found [here](/p/magarena/wiki/ThemesScreenshots). There are two ways to place a theme in the mods folder :
+Themes are located in the `<install>/Magarena/mods` folder. There are two ways to place a theme in the `mods` folder...
 
 -   a theme folder with a name ending with **`_`theme**
 -   a theme zip file with a filename ending with **`_`theme.zip**
 
-The theme folder or zip file contain a file called **theme.properties** and any number of image files. The properties file contains all information about the theme. Check out one of the existing theme's contents to see an example. All properties can be left out or have an empty value.
+The theme folder or zip file contains a file called `theme.properties` and any number of image files. The properties file contains all information about the theme. Check out one of the existing theme's contents to see an example. All properties can be left out or have an empty value.
 
 ### Avatars[](#Avatars)
 
