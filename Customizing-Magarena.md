@@ -47,9 +47,13 @@ A theme is defined by its `theme.properties` file. All properties can be left ou
 #### Ability Icons
 Ability icons are overlayed on card images during a game to indicate the abilities of the card. You can change the default icons displayed by specifying new icons via the `theme.properties` file.
 
-The current list of ability icons can be found in the [`AbilityIcon`](https://github.com/magarena/magarena/blob/master/src/magic/ui/theme/AbilityIcon.java) class. To override the default icon, add a property to `theme.properties` named `icon_<ability>=<path to icon file>` where `<ability>` is the ability from the AbilityIcon class in lowercase.
+The current list of ability icons can be found in the [`AbilityIcon`](https://github.com/magarena/magarena/blob/master/src/magic/ui/theme/AbilityIcon.java) class. To override the default icon, add a property to `theme.properties`...
 
-Currently, the list of ability icons defined in the [`AbilityIcon`](https://github.com/magarena/magarena/blob/master/src/magic/ui/theme/AbilityIcon.java) class is very small. However, in theory you could have an icon for each ability defined in [`MagicAbility`](https://github.com/magarena/magarena/blob/master/src/magic/model/MagicAbility.java). If you want to add a new ability icon simply add a new enum for the appropriate `MagicAbility` including a brief description on the mechanics of the ability to [`AbilityIcon`](https://github.com/magarena/magarena/blob/master/src/magic/ui/theme/AbilityIcon.java).
+    icon_<ability>=<path to icon file>
+
+where `<ability>` is the ability from the [`AbilityIcon`](https://github.com/magarena/magarena/blob/master/src/magic/ui/theme/AbilityIcon.java) class in lowercase.
+
+Currently, the list of ability icons defined in the [`AbilityIcon`](https://github.com/magarena/magarena/blob/master/src/magic/ui/theme/AbilityIcon.java) class is very small. However, in theory you could have an icon for each ability defined in [`MagicAbility`](https://github.com/magarena/magarena/blob/master/src/magic/model/MagicAbility.java). If you want to add a new ability icon simply add a new enum for the appropriate [`MagicAbility`](https://github.com/magarena/magarena/blob/master/src/magic/model/MagicAbility.java) including a brief description on the mechanics of the ability to [`AbilityIcon`](https://github.com/magarena/magarena/blob/master/src/magic/ui/theme/AbilityIcon.java).
 
 
 #### Colors
