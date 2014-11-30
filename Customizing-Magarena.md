@@ -1,3 +1,9 @@
+You can customize the following aspects of Magarena -
+* [[Themes|Customizing-Magarena#themes]]
+* [[Player avatars|Customizing-Magarena#avatars]]
+* [[Decks|Customizing-Magarena#decks]]
+* [[Cubes|Customizing-Magarena#cubes]]
+
 Images[](#Images)
 -----------------
 
