@@ -36,10 +36,10 @@ A theme is defined by its `theme.properties` file. All properties can be left ou
 | `icon_hand` | number of cards in hand icon |
 | `icon_library` | number of cards in library icon |
 | `icon_graveyard` | number of cards in graveyard icon |
-| `icon_message` | messages icon |
+| ~~`icon_message`~~ | ~~messages icon~~ |
 | `icon_small_battlefield` | small battlefield icon |
 | `icon_small_combat` | small combat icon |
-| `icon_small_stack` | small stack icon |
+| ~~`icon_small_stack`~~ | ~~small stack icon~~ |
 | `icon_small_hand` | small hand icon |
 | `icon_small_graveyard` | small graveyard icon |
 | `icon_small_exile` | small exile icon |
