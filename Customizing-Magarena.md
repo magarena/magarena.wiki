@@ -4,17 +4,6 @@ You can customize the following aspects of Magarena -
 * [[Decks|Customizing-Magarena#decks]]
 * [[Cubes|Customizing-Magarena#cubes]]
 
-Images[](#Images)
------------------
-
-It is possible to modify some of the game images in the following image folders :
-
--   avatars : player avatars, must be 120x120
--   hqcards : high quality card images, preferably 312x445
--   tokens : token card images
--   images : you can either empty this folder or put your photo collection in here, which is shown in the game photo gadget during playing
--   symbols : mana and tap symbols
-
 Decks[](#Decks)
 ---------------
 
