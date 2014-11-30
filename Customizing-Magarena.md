@@ -1,5 +1,3 @@
-There are a number of customization options available for Magarena. All folders on this page are located in the main game folder (the folder you installed the game in to).
-
 Images[](#Images)
 -----------------
 
