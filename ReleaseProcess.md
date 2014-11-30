@@ -15,16 +15,12 @@ Procedure[](#Procedure)
 
 1. Write release notes for the new version in README.txt file
 
-2. git tag <ver> <commit>
+2. git tag <ver> <commit>; git push <remote> master --tags
 
-3. git push <remote> master --tags
+3. Build release zips using "make zips"
 
-4. Build release zips using "make zips"
+4. Create a new release on github via https://github.com/magarena/magarena/releases/edit/<ver> and upload the zip files to the release page
 
-5. Create a new release on github via https://github.com/magarena/magarena/releases/edit/<ver> and upload the zip files to the release page
+5. Update version field in magarena.github.io/_config.yml, create a release post in magarena.github.io/_posts, commit and push the changes
 
-6. Update version field in magarena.github.io/_config.yml and create a release post in magarena.github.io/_posts
-
-7. Commit the push the new version of the website
-
-8. Announce the release on forum as an announcement
+6. Announce the release on forum as an announcement
