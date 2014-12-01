@@ -3,9 +3,6 @@ A new version of Magarena is released around the end of each month. If you would
 ###Updating from an earlier version
 **Please do not extract the zip file into the existing folder**. Instead, unzip the file to a brand new folder and use the Import function to migrate existing data to the new version.
 
-###What's New
-Please refer to the new version forum announcement or click on *Help -\> README* from Magarena's Main Menu to see what has changed since the last release.
-
 ### Importing previous settings and preferences
 If you have already installed a previous version of Magarena then you will want to retain your settings and preferences in a new version. This can be done using the Import dialog.
 
