@@ -1,4 +1,4 @@
-A new version of Magarena is released around the end of each month. If you would prefer to stay up-to-date on a more regular basis then daily builds can be downloaded from the [build server](https://buildhive.cloudbees.com/job/magarena/job/magarena/). The [[installation procedure|Getting-Started]] is the same as for the main release.
+A new version of Magarena is released around the end of each month with an announcement and download links on the [main web-page](https://magarena.github.io/). If you would prefer to stay up-to-date on a more regular basis then daily builds can be downloaded from the [build server](https://buildhive.cloudbees.com/job/magarena/job/magarena/). The [[installation procedure|Getting-Started]] is the same as for the main release.
 
 ###Updating from an earlier version
 **Please do not extract the zip file into the existing folder**. Instead, unzip the file to a brand new folder and use the Import function to migrate existing data to the new version.
