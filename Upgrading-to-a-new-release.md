@@ -5,7 +5,7 @@ If you have already installed a previous version of Magarena then you will want 
 
 The import dialog is automatically displayed when you run a new version of Magarena the first time. You can also run it at any time from the Main Menu screen via the _Settings -> Import_ option.
 
-When you click _Import_, you will be asked to select an existing Magarena folder and the import process will begin.
+When you click _Import_ you will be asked to select an existing Magarena folder and the import process will begin.
 
 #### Card Images
 You won't want to be downloading the cards images each time you upgrade Magarena so your collection of card images is also migrated when using import. Where you store these images can __add a few seconds or a few minutes__ to the import process. By default, card images are stored in the `<install>/Magararena` folder. In this case when you run import the images will be __copied__ to the new installation of Magarena. Not only can this take a while you will also need an appropriate amount of free space on your hard drive, although once complete you can remove the existing installation to free up space.
