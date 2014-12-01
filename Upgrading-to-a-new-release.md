@@ -16,4 +16,4 @@ The import dialog is automatically displayed when you run a new version of Magar
 When you click _Import_, you will be asked to select an existing Magarena folder and the import process will begin. 
 
 As part of the import process you can optionally decide to check your existing collection of card images for low quality images and to download better quality images if available.  
-:warning: __This can take a few minutes.__
+:warning: __This can take a few minutes to run.__
