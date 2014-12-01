@@ -17,4 +17,4 @@ When you click _Import_, you will be asked to select an existing Magarena folder
 
 As part of the import process you can optionally decide to check your existing collection of card images for low quality images and to download better quality images if available. __This can take a few minutes to run.__
 
-Your collection of card images is also migrated when using import. Where you store these images can __add a few seconds or a few minutes__ to the import process.
+Your collection of card images is also migrated when using import. Where you store these images can __add a few seconds or a few minutes__ to the import process. By default, card images are stored in the `<install>/Magararena` folder. In this case, when you run import the images will be __copied__ to the new installation of Magarena - not only can this take a while, but you will need an appropriate amount of free space on your hard drive. Although once complete, you can remove the existing installation to free up space.
