@@ -9,8 +9,8 @@ If you have not done so already, please [download the latest version of Magarena
 -   **Mac OSX**: double-click the Magarena icon
 
 
-###Updating from an earlier version
-**Please do not extract the zip file into the existing folder**. Instead, unzip the file to a brand new folder and use the Import function to migrate existing data to the new version.
+### Upgrading
+:warning: **Please do not extract the zip file into the existing folder**. Instead, unzip the file to a brand new folder and use the [[import dialog|Upgrading to a new release]] to migrate existing data to the new version.
 
 ##First use
 ###Download new card images
