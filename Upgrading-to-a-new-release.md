@@ -13,6 +13,4 @@ If you have already installed a previous version of Magarena then you will want 
 
 The import dialog is automatically displayed when you run a new version of Magarena the first time. You can also run it at any time from the Main Menu screen via the _Settings -> Import_ option.
 
-
-
-If you are upgrading from a previous version then it's far more convenient to let the application import your data from that version, including any images you have previously downloaded. To do this select the *Main Menu -\> Settings -\> Import* option to open the Import dialog. Simply click on the import button and select the existing Magarena folder to begin the import process.
+~~If you are upgrading from a previous version then it's far more convenient to let the application import your data from that version, including any images you have previously downloaded. To do this select the *Main Menu -\> Settings -\> Import* option to open the Import dialog. Simply click on the import button and select the existing Magarena folder to begin the import process.~~
