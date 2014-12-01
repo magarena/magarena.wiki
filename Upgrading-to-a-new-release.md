@@ -8,7 +8,7 @@ If you would prefer to stay up-to-date on a more regular basis then daily builds
 ###What's New
 Please refer to the new version forum announcement or click on *Help -\> README* from Magarena's Main Menu to see what has changed since the last release.
 
-###Import existing data (including card images)
+### Import previous settings and preferences
 If you have already installed a previous version of Magarena then you will want to retain your settings and preferences in a new version. This can be done using the Import dialog.
 
 The import dialog is automatically displayed when you run a new version of Magarena the first time. You can also run it at any time from the Main Menu screen via the _Settings -> Import_ option.
