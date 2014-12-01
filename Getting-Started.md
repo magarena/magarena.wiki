@@ -12,7 +12,6 @@ If you have not done so already, please [download the latest version of Magarena
 ### Upgrading
 :warning: **Please do not extract the zip file into the existing folder**. Instead, unzip the file to a brand new folder and use the [[import dialog|Upgrading to a new release]] to migrate existing data to the new version.
 
-##First use
 ###Download new card images
 For obvious reasons the downloaded zip file does not contain any card images - at the time of writing there are over 14,000 cards which can be viewed in the [Card Explorer](/magarena/magarena/wiki/UICardExplorer) which requires approximately one and a half gigabytes of disk space for the images.
 
