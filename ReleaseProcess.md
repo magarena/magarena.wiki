@@ -21,6 +21,8 @@ Procedure[](#Procedure)
 
 4. Create a new release on github via https://github.com/magarena/magarena/releases/edit/[ver] and upload the zip files to the release page
 
-5. Update version field in magarena.github.io/_config.yml, create a release post in magarena.github.io/_posts, commit and push the changes
+5. Fix the labels using the correct-release-label rule from the Makefile
 
-6. Announce the release on forum as an announcement
+6. Update version field in magarena.github.io/_config.yml, create a release post in magarena.github.io/_posts, commit and push the changes
+
+7. Announce the release on forum as an announcement
