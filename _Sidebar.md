@@ -52,6 +52,7 @@ Scripting Guide
 - [Solution to common issues](/magarena/magarena/wiki/CommonIssues)
 
 [New cards for next release](/magarena/magarena/wiki/UpcomingCards)
+[Adding a new set to Magarena](/magarena/magarena/wiki/NewSetProcess)
 
 [Artificial Intelligence](/magarena/magarena/wiki/AIOverview)
 - [MiniMax](/magarena/magarena/wiki/AIMinimax)
