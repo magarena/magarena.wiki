@@ -50,9 +50,9 @@ Scripting Guide
 - [Testing and debugging](/magarena/magarena/wiki/TestingAndDebugging)
 - [Release process](/magarena/magarena/wiki/ReleaseProcess)
 - [Solution to common issues](/magarena/magarena/wiki/CommonIssues)
+- [Adding a new set to Magarena](/magarena/magarena/wiki/NewSetProcess)
 
-[New cards for next release](/magarena/magarena/wiki/UpcomingCards)
-[Adding a new set to Magarena](/magarena/magarena/wiki/NewSetProcess)
+[New cards for next release](/magarena/magarena/wiki/UpcomingCards)  
 
 [Artificial Intelligence](/magarena/magarena/wiki/AIOverview)
 - [MiniMax](/magarena/magarena/wiki/AIMinimax)
