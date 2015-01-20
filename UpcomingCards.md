@@ -9,6 +9,7 @@ Cached Defenses
 Destructor Dragon
 Dragon Bell Monk
 Enhanced Awareness
+Ethereal Ambush
 Feral Krushok
 Frost Walker
 Goblin Heelcutter
@@ -26,10 +27,13 @@ Neutralizing Blast
 Noxious Dragon
 Orc Sureshot
 Pressure Point
+Qarsi High Priest
 Refocus
 Sandblast
 Sandsteppe Mastodon
 Shu Yun, the Silent Tempest
+Soul Summons
+Sultai Emissary
 Sultai Skullkeeper
 Whisk Away
 ~~~~
