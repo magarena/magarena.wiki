@@ -17,7 +17,7 @@ Procedure[](#Procedure)
 
 2. git tag [ver] [commit]; git push [remote] master --tags
 
-3. Update format lists and cubes, build release zips using "make zips"
+3. Update card values, format lists and cubes, build release zips using "make zips"
 
 4. Create a new release on github via https://github.com/magarena/magarena/releases/edit/[ver] and upload the zip files to the release page
 
