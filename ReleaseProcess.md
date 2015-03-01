@@ -15,9 +15,9 @@ Procedure[](#Procedure)
 
 1. Write release notes for the new version in README.txt file
 
-2. git tag [ver] [commit]; git push [remote] master --tags
+2. Update card values, format lists and cubes, build release zips using "make zips"
 
-3. Update card values, format lists and cubes, build release zips using "make zips"
+3. git tag [ver] [commit]; git push [remote] master --tags
 
 4. Create a new release on github via https://github.com/magarena/magarena/releases/edit/[ver] and upload the zip files to the release page
 
