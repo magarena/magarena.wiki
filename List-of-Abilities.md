@@ -195,7 +195,7 @@ Ability Words are not used in Magarena (eg, Chroma, Morbid, Heroic). They only s
 -   Whenever SN deals combat damage to a creature, put a +1/+1 counter on SN.
 -   Whenever SN deals combat damage to a player `<effect>`
 -   Whenever SN deals combat damage to a player, that player discards `<amount>` card(s) (at random).
--   Whenever SN deals damage to `[a player|an opponent]`, that [player|opponent] discards `<amount>` card`(s)`.
+-   Whenever SN deals damage to `[a player|an opponent]`, that `[player|opponent]` discards `<amount>` card`(s)`.
 -   Whenever SN deals damage to a creature, put a +1/+1 counter on SN.
 -   Whenever SN deals damage to an `[opponent|player]`, `<effect>`
 -   Whenever SN or another `<choice>` dies, `<effect>`
