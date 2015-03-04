@@ -147,7 +147,7 @@ Ability Words are not used in Magarena (eg, Chroma, Morbid, Heroic). They only s
 -   At the beginning of your upkeep, `<effect>`
 -   can't activate abilities
 -   Cast SN only `<condition>`
--   Cast SN with AI only `<condition>` \# Mainly for effects that target a player but effect a permanent/battlefield.
+-   Cast SN with AI only `<condition>` \# Mainly for effects that target a player but effect a permanent/battlefield. \# _MUST_ be the first ability listed for correct function.
 -   enters with counter +/+1 for each kick `<mana cost>` \# Multikicker \<mana cost\> with separate enters effect.
 -   `[Equipped|Enchanted]` creature `(has)` `<ability>`.
 -   `[Equipped|Enchanted]` creature gets `<pt change>` `(and (has) `<ability>` (and `<ability>`...))`.
