@@ -18,7 +18,9 @@ Dark Deal
 Desolation Angel
 Desolation Giant
 Drekavac
+Dromoka, the Eternal
 Dystopia
+Elite Scaleguard
 Fleshwrither
 Foil
 Foresight
@@ -36,6 +38,7 @@ Humble Defector
 Inner Sanctum
 Jeskai Barricade
 Jeskai Runemark
+Kolaghan, the Storm's Fury
 Korlash, Heir to Blackblade
 Lost Auramancers
 Lyzolda, the Blood Witch
@@ -59,11 +62,13 @@ Shaman of the Great Hunt
 Shipwreck Singer
 Shockmaw Dragon
 Silumgar, the Drifting Death
+Spiritual Asylum
 Spiritual Sanctuary
 Staggershock
 Sultai Runemark
 Tarox Bladewing
 Temur Runemark
+Temur Sabertooth
 Thawing Glaciers
 Thought Lash
 Undergrowth
@@ -73,4 +78,5 @@ Vexing Sphinx
 Virulent Swipe
 Wakestone Gargoyle
 Wall of Shards
+War Flare
 ~~~~
