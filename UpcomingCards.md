@@ -1,5 +1,6 @@
 ~~~~
 Aboroth
+Abuna's Chant
 Abzan Advantage
 Abzan Kin-Guard
 Abzan Runemark
@@ -52,6 +53,7 @@ Jeskai Barricade
 Jeskai Runemark
 Jolrael, Empress of Beasts
 Jovial Evil
+Khalni Hydra
 Kolaghan, the Storm's Fury
 Korlash, Heir to Blackblade
 Land Equilibrium
@@ -72,6 +74,7 @@ Nature's Wrath
 Nettling Curse
 Nightcreep
 Ojutai, Soul of Winter
+One Dozen Eyes
 Oxidda Golem
 Phyrexian Soulgorger
 Polar Kraken
@@ -82,18 +85,22 @@ Qumulox
 Rakdos the Defiler
 Rakshasa's Disdain
 Razor Golem
+Reap and Sow
+Roar of the Kha
 Scale of Chiss-Goria
 Shaman of the Great Hunt
 Shipwreck Singer
 Shockmaw Dragon
 Silumgar, the Drifting Death
 Skaab Goliath
+Solar Tide
 Somber Hoverguard
 Spire Golem
 Spiritual Asylum
 Spiritual Sanctuary
 Staggershock
 Stoic Rebuttal
+Stone Idol Trap
 Stratadon
 Sultai Runemark
 Tangle Golem
@@ -109,6 +116,7 @@ Varchild's Crusader
 Varchild's War-Riders
 Vexing Sphinx
 Virulent Swipe
+Wail of the Nim
 Wakestone Gargoyle
 Wall of Shards
 War Flare
