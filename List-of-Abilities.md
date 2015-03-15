@@ -153,10 +153,11 @@ Ability Words are not used in Magarena (eg, Chroma, Morbid, Heroic). They only s
 -   `[Equipped|Enchanted]` creature gets `<pt change>` `(and (has) `<ability>` (and `<ability>`...))`.
 -   If a spell or ability an opponent controls causes you to discard SN, put it onto the battlefield instead of putting it into your graveyard.
 -   If SN would be put into a graveyard from anywhere, reveal SN and shuffle it into its owner's library instead.
--   Lord `(other)` `<chosen>` get`(s)` `<pt change>`
--   Lord `(other)` `<chosen>` have `<ability>`
 -   Loyalty `<n>`
 -   Monstrosity `<n>` `<mana cost>`
+-   `(other)` `<chosen>` get`(s)` `<pt change>`
+-   `(other)` `<chosen>` `(have|has)` `<ability>`
+-   `(other)` `<chosen>` can't `<ability>` #The ability here must begin with `can't`
 -   Sacrifice SN: Add `<mana>` to your mana pool.
 -   SN enters the battlefield tapped unless you control a`(n)` `<subtype>` or a`(n)` `<subtype>`.
 -   SN enters the battlefield tapped unless you control two or fewer other lands.
