@@ -156,7 +156,7 @@ Ability Words are not used in Magarena (eg, Chroma, Morbid, Heroic). They only s
 -   Loyalty `<n>`
 -   Monstrosity `<n>` `<mana cost>`
 -   `(other)` `<chosen>` get`(s)` `<pt change>`
--   `(other)` `<chosen>` `(have|has)` `<ability>`
+-   `(other)` `<chosen>` `[have|has]` `<ability>`
 -   `(other)` `<chosen>` can't `<ability>` #The ability here must begin with `can't`
 -   Sacrifice SN: Add `<mana>` to your mana pool.
 -   SN enters the battlefield tapped unless you control a`(n)` `<subtype>` or a`(n)` `<subtype>`.
