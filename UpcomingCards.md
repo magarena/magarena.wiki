@@ -4,33 +4,65 @@ Abuna's Chant
 Abzan Advantage
 Abzan Kin-Guard
 Abzan Runemark
+Aerie Bowmasters
+Ainok Artillerist
+Ainok Survivalist
 Alesha, Who Smiles at Death
 Ambush Krotiq
+Anafenza, Kin-Tree Spirit
+Ancestral Statue
 Ancestral Vengeance
+Ancient Carp
+Artful Maneuver
 Assert Authority
+Atarka Beastbreaker
 Atarka, World Render
+Aven Sunstriker
+Aven Tactician
 Baru, Fist of Krosa
 Battle Brawler
+Berserkers' Onslaught
 Blasphemous Act
 Blessing of the Nephilim
 Blinkmoth Infusion
 Bogardan Phoenix
+Boltwing Marauder
 Break Through the Line
 Broodstar
 Bullwhip
 Butcher of the Horde
+Champion of Arashin
 Chromescale Drake
+Coat with Venom
 Collateral Damage
+Colossodon Yearling
+Conifer Strider
+Contradict
+Cunning Breezedancer
+Custodian of the Trove
 Cyclopean Mummy
 Dark Deal
+Defeat
 Desolation Angel
 Desolation Giant
+Dirgur Nemesis
+Dragonloft Idol
+Dragon-Scarred Bear
+Dragon's Eye Sentry
 Drekavac
+Dromoka Captain
+Dromoka Dunecaster
+Dromoka's Gift
 Dromoka, the Eternal
+Dromoka Warrior
 Dross Golem
 Dystopia
+Echoes of the Kin Tree
 Elite Scaleguard
+Elusive Spellfist
+Fate Forgotten
 Feldon's Cane
+Flatten
 Fleshwrither
 Foil
 Foresight
@@ -40,13 +72,22 @@ Fruit of the First Tree
 Gallowbraid
 Ghoultree
 Glacial Chasm
+Glint
 Goblin Boom Keg
 Goblin Diplomats
 Grave Strength
+Grazing Kelpie
+Great Teacher's Decree
+Gudul Lurker
+Hand of Silumgar
 Harsh Sustenance
+Herald of Dromoka
 Hero's Blade
 Hidden Horror
 Humble Defector
+Hydroblast
+Impact Tremors
+Incite War
 Inner Sanctum
 Into Thin Air
 Jeskai Barricade
@@ -54,43 +95,88 @@ Jeskai Runemark
 Jolrael, Empress of Beasts
 Jovial Evil
 Khalni Hydra
+Kolaghan Forerunners
+Kolaghan Skirmisher
+Kolaghan Stormsinger
 Kolaghan, the Storm's Fury
 Korlash, Heir to Blackblade
 Land Equilibrium
 Land Tax
+Lightning Berserker
+Lightwalker
 Liquify
 Lost Auramancers
 Lyzolda, the Blood Witch
 Maelstrom Djinn
+Magmatic Chasm
+Marang River Skeleton
 Mardu Runemark
+Marsh Hulk
 Marshmist Titan
 Might of the Nephilim
 Mindscour Dragon
+Minister of Pain
+Misthoof Kirin
 Momir Vig, Simic Visionary
+Monastery Loremaster
 Morinfen
 Myr Enforcer
+Nantuko Tracer
 Natural Affinity
 Nature's Wrath
 Nettling Curse
 Nightcreep
+Oblivion Stone
+Ojutai Interceptor
+Ojutai's Breath
 Ojutai, Soul of Winter
 One Dozen Eyes
 Oxidda Golem
+Palace Familiar
 Phyrexian Soulgorger
+Pilgrim of the Fires
+Pitiless Horde
 Polar Kraken
 Prey's Vengeance
+Profound Journey
+Promise of Power
 Psychic Vortex
+Pyroblast
+Qarsi Sadist
 Quicksilver Behemoth
 Qumulox
 Rakdos the Defiler
+Rakshasa Gravecaller
 Rakshasa's Disdain
 Razor Golem
 Reap and Sow
+Reckless Imp
+Resupply
 Roar of the Kha
+Roast
+Rude Awakening
+Safe Haven
+Salt Road Quartermasters
+Sandcrafter Mage
+Sandsteppe Scavenger
+Sandstorm Charger
+Sarkhan's Triumph
 Scale of Chiss-Goria
+Scion of Ugin
+Screamreach Brawler
+Segmented Krotiq
+Seismic Rupture
 Shaman of the Great Hunt
+Shambling Goblin
+Shape the Sands
 Shipwreck Singer
 Shockmaw Dragon
+Sibsig Icebreakers
+Sidisi's Faithful
+Sidisi, Undead Vizier
+Silumgar Butcher
+Silumgar Sorcerer
+Silumgar Spell-Eater
 Silumgar, the Drifting Death
 Skaab Goliath
 Solar Tide
@@ -98,26 +184,49 @@ Somber Hoverguard
 Spire Golem
 Spiritual Asylum
 Spiritual Sanctuary
+Sprinting Warbrute
 Staggershock
+Stampeding Elk Herd
 Stoic Rebuttal
 Stone Idol Trap
+Stormcrag Elemental
 Stratadon
+Stratus Dancer
+Strongarm Monk
+Student of Ojutai
 Sultai Runemark
+Synod Sanctum
 Tangle Golem
 Tarox Bladewing
+Temporal Cascade
 Temur Runemark
 Temur Sabertooth
+Territorial Roc
 Thawing Glaciers
 Thoughtcast
 Thought Lash
+Tooth and Nail
 Tooth of Chiss-Goria
+Tread Upon
+Ukud Cobra
 Undergrowth
+Updraft Elemental
 Varchild's Crusader
 Varchild's War-Riders
 Vexing Sphinx
+Vial of Dragonfire
+Virulent Plague
 Virulent Swipe
+Void Squall
+Volcanic Rush
+Vulturous Aven
 Wail of the Nim
 Wakestone Gargoyle
 Wall of Shards
+Wandering Tombshell
 War Flare
+Worldgorger Dragon
+Wormfang Behemoth
+Youthful Scholar
+Zephyr Scribe
 ~~~~
