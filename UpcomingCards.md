@@ -70,6 +70,8 @@ Frogmite
 Frontier Mastodon
 Fruit of the First Tree
 Gallowbraid
+Garruk Relentless
+Garruk, the Veil-Cursed
 Ghoultree
 Glacial Chasm
 Glint
