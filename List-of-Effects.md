@@ -31,8 +31,9 @@ Effects[](#Effects)
 -   `<choice>` discard`(s)` `<amount>` card`(s)` `(at random)`.
 -   `<choice>` doesn't untap during your next untap step.
 -   `<choice>` gains `<n>` life.
--   `<choice>` get(s) `<pt change>` and `[gain(s)|is]` `<ability>` until end of turn.
--   `<choice>` lose(s) `<n>` life `(and you gain <n> life)`.
+-   `<choice>` gain`(s)` protection from the color of your choice until end of turn.
+-   `<choice>` get`(s)` `<pt change>` and `[gain(s)|is]` `<ability>` until end of turn.
+-   `<choice>` lose`(s)` `<n>` life `(and you gain <n> life)`.
 -   `<choice>` puts the top `<amount>` card`(s)` of his or her library into his or her graveyard.
 -   counter `<choice>` unless its controller pays `<cost>`.
 -   counter `<choice>`.
