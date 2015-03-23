@@ -13,14 +13,20 @@ Anafenza, Kin-Tree Spirit
 Ancestral Statue
 Ancestral Vengeance
 Ancient Carp
+Apostle's Blessing
+Armored Guardian
 Artful Maneuver
 Assert Authority
 Atarka Beastbreaker
+Atarka Efreet
 Atarka, World Render
+Aven Liberator
 Aven Sunstriker
 Aven Tactician
 Baru, Fist of Krosa
+Bathe in Light
 Battle Brawler
+Benevolent Bodyguard
 Berserkers' Onslaught
 Blasphemous Act
 Blessing of the Nephilim
@@ -29,8 +35,10 @@ Bogardan Phoenix
 Boltwing Marauder
 Break Through the Line
 Broodstar
+Browbeat
 Bullwhip
 Butcher of the Horde
+Center Soul
 Champion of Arashin
 Chromescale Drake
 Coat with Venom
@@ -57,10 +65,14 @@ Dromoka, the Eternal
 Dromoka Warrior
 Dross Golem
 Dystopia
+Earnest Fellowship
 Echoes of the Kin Tree
 Elite Scaleguard
 Elusive Spellfist
+Emerge Unscathed
+Empty-Shrine Kannushi
 Fate Forgotten
+Feat of Resistance
 Feldon's Cane
 Flatten
 Fleshwrither
@@ -77,6 +89,7 @@ Glacial Chasm
 Glint
 Goblin Boom Keg
 Goblin Diplomats
+Gods Willing
 Grave Strength
 Grazing Kelpie
 Great Teacher's Decree
@@ -92,10 +105,12 @@ Impact Tremors
 Incite War
 Inner Sanctum
 Into Thin Air
+Jace, the Mind Sculptor
 Jeskai Barricade
 Jeskai Runemark
 Jolrael, Empress of Beasts
 Jovial Evil
+Kami of the Painted Road
 Khalni Hydra
 Kolaghan Forerunners
 Kolaghan Skirmisher
@@ -115,13 +130,16 @@ Marang River Skeleton
 Mardu Runemark
 Marsh Hulk
 Marshmist Titan
+Midvast Protector
 Might of the Nephilim
 Mindscour Dragon
 Minister of Pain
 Misthoof Kirin
 Momir Vig, Simic Visionary
 Monastery Loremaster
+Moonlit Strider
 Morinfen
+Mother of Runes
 Myr Enforcer
 Nantuko Tracer
 Natural Affinity
@@ -135,6 +153,7 @@ Ojutai, Soul of Winter
 One Dozen Eyes
 Oxidda Golem
 Palace Familiar
+Pale Wayfarer
 Phyrexian Soulgorger
 Pilgrim of the Fires
 Pitiless Horde
@@ -150,6 +169,7 @@ Qumulox
 Rakdos the Defiler
 Rakshasa Gravecaller
 Rakshasa's Disdain
+Razor Barrier
 Razor Golem
 Reap and Sow
 Reckless Imp
@@ -168,9 +188,12 @@ Scion of Ugin
 Screamreach Brawler
 Segmented Krotiq
 Seismic Rupture
+Sejiri Steppe
+Serendib Djinn
 Shaman of the Great Hunt
 Shambling Goblin
 Shape the Sands
+Shelter
 Shipwreck Singer
 Shockmaw Dragon
 Sibsig Icebreakers
@@ -181,6 +204,7 @@ Silumgar Sorcerer
 Silumgar Spell-Eater
 Silumgar, the Drifting Death
 Skaab Goliath
+Smoldering Efreet
 Solar Tide
 Somber Hoverguard
 Spire Golem
@@ -189,14 +213,17 @@ Spiritual Sanctuary
 Sprinting Warbrute
 Staggershock
 Stampeding Elk Herd
+Stave Off
 Stoic Rebuttal
 Stone Idol Trap
 Stormcrag Elemental
+Stormscape Master
 Stratadon
 Stratus Dancer
 Strongarm Monk
 Student of Ojutai
 Sultai Runemark
+Sygg, River Guide
 Synod Sanctum
 Tangle Golem
 Tarox Bladewing
@@ -205,6 +232,7 @@ Temur Runemark
 Temur Sabertooth
 Territorial Roc
 Thawing Glaciers
+Thornscape Master
 Thoughtcast
 Thought Lash
 Tooth and Nail
