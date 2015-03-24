@@ -23,6 +23,7 @@ Atarka, World Render
 Aven Liberator
 Aven Sunstriker
 Aven Tactician
+Barbarian Bully
 Baru, Fist of Krosa
 Bathe in Light
 Battle Brawler
@@ -33,6 +34,10 @@ Blessing of the Nephilim
 Blinkmoth Infusion
 Bogardan Phoenix
 Boltwing Marauder
+Book Burning
+Bottled Cloister
+Bower Passage
+Brassclaw Orcs
 Break Through the Line
 Broodstar
 Browbeat
@@ -42,6 +47,8 @@ Center Soul
 Champion of Arashin
 Chromescale Drake
 Coat with Venom
+Cold Storage
+Colfenor's Urn
 Collateral Damage
 Colossodon Yearling
 Conifer Strider
@@ -49,6 +56,7 @@ Contradict
 Cunning Breezedancer
 Custodian of the Trove
 Cyclopean Mummy
+Cyclops Tyrant
 Dark Deal
 Defeat
 Desolation Angel
@@ -64,6 +72,7 @@ Dromoka's Gift
 Dromoka, the Eternal
 Dromoka Warrior
 Dross Golem
+Dwarven Scorcher
 Dystopia
 Earnest Fellowship
 Echoes of the Kin Tree
@@ -85,6 +94,7 @@ Gallowbraid
 Garruk Relentless
 Garruk, the Veil-Cursed
 Ghoultree
+Gibbering Hyenas
 Glacial Chasm
 Glint
 Goblin Boom Keg
@@ -93,6 +103,7 @@ Gods Willing
 Grave Strength
 Grazing Kelpie
 Great Teacher's Decree
+Grip of Amnesia
 Gudul Lurker
 Hand of Silumgar
 Harsh Sustenance
@@ -100,11 +111,13 @@ Herald of Dromoka
 Hero's Blade
 Hidden Horror
 Humble Defector
+Hunted Ghoul
 Hydroblast
 Impact Tremors
 Incite War
 Inner Sanctum
 Into Thin Air
+Ironclaw Buzzardiers
 Jace, the Mind Sculptor
 Jeskai Barricade
 Jeskai Runemark
@@ -179,6 +192,7 @@ Roast
 Rude Awakening
 Safe Haven
 Salt Road Quartermasters
+Samite Elder
 Sandcrafter Mage
 Sandsteppe Scavenger
 Sandstorm Charger
@@ -204,7 +218,9 @@ Silumgar Sorcerer
 Silumgar Spell-Eater
 Silumgar, the Drifting Death
 Skaab Goliath
+Skullscorch
 Smoldering Efreet
+Sneaky Homunculus
 Solar Tide
 Somber Hoverguard
 Spire Golem
@@ -223,10 +239,12 @@ Stratus Dancer
 Strongarm Monk
 Student of Ojutai
 Sultai Runemark
+Sunweb
 Sygg, River Guide
 Synod Sanctum
 Tangle Golem
 Tarox Bladewing
+Tectonic Instability
 Temporal Cascade
 Temur Runemark
 Temur Sabertooth
@@ -259,4 +277,5 @@ Worldgorger Dragon
 Wormfang Behemoth
 Youthful Scholar
 Zephyr Scribe
+Zurgo Bellstriker
 ~~~~
