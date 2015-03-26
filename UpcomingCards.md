@@ -7,6 +7,7 @@ Abzan Runemark
 Aerie Bowmasters
 Ainok Artillerist
 Ainok Survivalist
+Alabaster Potion
 Alesha, Who Smiles at Death
 Ambush Krotiq
 Anafenza, Kin-Tree Spirit
@@ -80,10 +81,13 @@ Elite Scaleguard
 Elusive Spellfist
 Emerge Unscathed
 Empty-Shrine Kannushi
+Energy Bolt
+Fascination
 Fate Forgotten
 Feat of Resistance
 Feldon's Cane
 Flatten
+Fleet-Footed Monk
 Fleshwrither
 Foil
 Foresight
@@ -99,6 +103,7 @@ Glacial Chasm
 Glint
 Goblin Boom Keg
 Goblin Diplomats
+Goblin Mutant
 Gods Willing
 Grave Strength
 Grazing Kelpie
@@ -115,8 +120,10 @@ Hunted Ghoul
 Hydroblast
 Impact Tremors
 Incite War
+Ink Dissolver
 Inner Sanctum
 Into Thin Air
+Invoke the Firemind
 Ironclaw Buzzardiers
 Jace, the Mind Sculptor
 Jeskai Barricade
@@ -125,6 +132,7 @@ Jolrael, Empress of Beasts
 Jovial Evil
 Kami of the Painted Road
 Khalni Hydra
+Kithkin Zephyrnaut
 Kolaghan Forerunners
 Kolaghan Skirmisher
 Kolaghan Stormsinger
@@ -132,6 +140,7 @@ Kolaghan, the Storm's Fury
 Korlash, Heir to Blackblade
 Land Equilibrium
 Land Tax
+Leaf-Crowned Elder
 Lightning Berserker
 Lightwalker
 Liquify
@@ -153,20 +162,24 @@ Monastery Loremaster
 Moonlit Strider
 Morinfen
 Mother of Runes
+Mudbutton Clanger
 Myr Enforcer
 Nantuko Tracer
 Natural Affinity
 Nature's Wrath
 Nettling Curse
 Nightcreep
+Nightshade Schemers
 Oblivion Stone
 Ojutai Interceptor
 Ojutai's Breath
 Ojutai, Soul of Winter
 One Dozen Eyes
+Orgg
 Oxidda Golem
 Palace Familiar
 Pale Wayfarer
+Pharagax Giant
 Phyrexian Soulgorger
 Pilgrim of the Fires
 Pitiless Horde
@@ -176,9 +189,11 @@ Profound Journey
 Promise of Power
 Psychic Vortex
 Pyroblast
+Pyroclast Consul
 Qarsi Sadist
 Quicksilver Behemoth
 Qumulox
+Rakdos Charm
 Rakdos the Defiler
 Rakshasa Gravecaller
 Rakshasa's Disdain
@@ -203,6 +218,7 @@ Screamreach Brawler
 Segmented Krotiq
 Seismic Rupture
 Sejiri Steppe
+Sensation Gorger
 Serendib Djinn
 Shaman of the Great Hunt
 Shambling Goblin
@@ -210,6 +226,7 @@ Shape the Sands
 Shelter
 Shipwreck Singer
 Shockmaw Dragon
+Shrike Harpy
 Sibsig Icebreakers
 Sidisi's Faithful
 Sidisi, Undead Vizier
@@ -227,7 +244,9 @@ Spire Golem
 Spiritual Asylum
 Spiritual Sanctuary
 Sprinting Warbrute
+Squeaking Pie Grubfellows
 Staggershock
+Stalwart Shield-Bearers
 Stampeding Elk Herd
 Stave Off
 Stoic Rebuttal
@@ -271,8 +290,12 @@ Vulturous Aven
 Wail of the Nim
 Wakestone Gargoyle
 Wall of Shards
+Wandering Graybeard
 Wandering Tombshell
 War Flare
+Waterspout Weavers
+Winnower Patrol
+Wolf-Skull Shaman
 Worldgorger Dragon
 Wormfang Behemoth
 Youthful Scholar
