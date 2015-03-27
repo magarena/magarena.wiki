@@ -45,6 +45,7 @@ Browbeat
 Bullwhip
 Butcher of the Horde
 Center Soul
+Chain Lightning
 Champion of Arashin
 Chromescale Drake
 Coat with Venom
@@ -79,6 +80,8 @@ Earnest Fellowship
 Echoes of the Kin Tree
 Elite Scaleguard
 Elusive Spellfist
+Emberwilde Caliph
+Emberwilde Djinn
 Emerge Unscathed
 Empty-Shrine Kannushi
 Energy Bolt
@@ -91,6 +94,7 @@ Fleet-Footed Monk
 Fleshwrither
 Foil
 Foresight
+Forsaken Wastes
 Frogmite
 Frontier Mastodon
 Fruit of the First Tree
@@ -104,6 +108,7 @@ Glint
 Goblin Boom Keg
 Goblin Diplomats
 Goblin Mutant
+Goblin Tinkerer
 Gods Willing
 Grave Strength
 Grazing Kelpie
@@ -120,6 +125,7 @@ Hunted Ghoul
 Hydroblast
 Impact Tremors
 Incite War
+Infernal Contract
 Ink Dissolver
 Inner Sanctum
 Into Thin Air
@@ -137,6 +143,7 @@ Kolaghan Forerunners
 Kolaghan Skirmisher
 Kolaghan Stormsinger
 Kolaghan, the Storm's Fury
+Kookus
 Korlash, Heir to Blackblade
 Land Equilibrium
 Land Tax
@@ -184,6 +191,7 @@ Phyrexian Soulgorger
 Pilgrim of the Fires
 Pitiless Horde
 Polar Kraken
+Powder Keg
 Prey's Vengeance
 Profound Journey
 Promise of Power
