@@ -47,6 +47,7 @@ Butcher of the Horde
 Center Soul
 Chain Lightning
 Champion of Arashin
+Chaosphere
 Chromescale Drake
 Coat with Venom
 Cold Storage
@@ -61,9 +62,11 @@ Cyclopean Mummy
 Cyclops Tyrant
 Dark Deal
 Defeat
+Dense Canopy
 Desolation Angel
 Desolation Giant
 Dirgur Nemesis
+Distortion Strike
 Dragonloft Idol
 Dragon-Scarred Bear
 Dragon's Eye Sentry
@@ -131,6 +134,7 @@ Inner Sanctum
 Into Thin Air
 Invoke the Firemind
 Ironclaw Buzzardiers
+Ironclaw Orcs
 Jace, the Mind Sculptor
 Jeskai Barricade
 Jeskai Runemark
@@ -269,7 +273,9 @@ Sultai Runemark
 Sunweb
 Sygg, River Guide
 Synod Sanctum
+Taigam's Strike
 Tangle Golem
+Tangle Wire
 Tarox Bladewing
 Tectonic Instability
 Temporal Cascade
