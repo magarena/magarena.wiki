@@ -67,6 +67,7 @@ Desolation Angel
 Desolation Giant
 Dirgur Nemesis
 Distortion Strike
+Draco
 Dragonloft Idol
 Dragon-Scarred Bear
 Dragon's Eye Sentry
@@ -182,6 +183,7 @@ Nettling Curse
 Nightcreep
 Nightshade Schemers
 Oblivion Stone
+Ogre Jailbreaker
 Ojutai Interceptor
 Ojutai's Breath
 Ojutai, Soul of Winter
