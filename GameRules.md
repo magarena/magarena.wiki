@@ -10,8 +10,9 @@ The rules of the game follow the ones from [here](http://www.wizards.com/Magic/T
 
 * most choices are made when a spell or ability is put on the stack
 
+* defending player determines order of blockers while declaring blockers
+
 * combat damage is automatically assigned :
-  - defending player determines order of blockers while declaring blockers
   - attacker deals lethal combat damage in order of blockers
   - all remaining damage is dealt to first blocker
   - trample : all remaining damage is dealt to defending player
