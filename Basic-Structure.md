@@ -147,35 +147,38 @@ When this property is present, the engine will look for a file with the canonica
 
 The canonical name for a card is obtained by taking it's name and changing non alphabets into underscores.
 
-For example, Spirit of the Night can be written using Groovy. Its card script is
+For example, Angry Mob can be written using Groovy. Its card script is
 
-`Magarena/Spirit_of_the_Night.txt`
+`Magarena/Angry_Mob.txt`
 
 ```
-name=Spirit of the Night
-image=http://magiccards.info/scans/en/mr/44.jpg
-value=4.105
-rarity=R
-type=Legendary,Creature
-subtype=Demon,Spirit
-cost={6}{B}{B}{B}
-pt=6/5
-ability=flying;trample;haste;protection from black;\
-        SN has first strike as long as it's attacking.
+name=Angry Mob
+image=http://magiccards.info/scans/en/med/1.jpg
+value=2.906
+rarity=U
+type=Creature
+subtype=Human
+cost={2}{W}{W}
+pt=2+*/2+*
+ability=Trample
 timing=main
-oracle=Flying, trample, haste, protection from black. Spirit of the Night has first strike as long as it's attacking.
+requires_groovy_code
+oracle=Trample. As long as it's your turn, Angry Mob's power and toughness are each equal to 2 plus the number of Swamps your opponents control. As long as it's not your turn, Angry Mob's power and toughness are each 2.
 ```
 
-The corresponding Groovy script is `Magarena/Spirit_of_the_Night.groovy`
+The corresponding Groovy script is `Magarena/Angry_Mob.groovy`
 
 ```Groovy
 [
-    new MagicStatic(MagicLayer.Ability) {
+    new MagicStatic(MagicLayer.SetPT) {
         @Override
-        public long getAbilityFlags(final MagicPermanent source,final MagicPermanent permanent,final long flags) {
-            return permanent.isAttacking() ?
-                flags | MagicAbility.FirstStrike.getMask() :
-                flags;
+        public void modPowerToughness(final MagicPermanent source,final MagicPermanent permanent,final MagicPowerToughness pt) {
+            if (MagicCondition.YOUR_TURN_CONDITION.accept(source)) {
+                final int amount = source.getOpponent().getNrOfPermanents(MagicSubType.Swamp) + 2;
+                pt.set(amount,amount);
+            } else {
+                pt.set(2,2);
+            }
         }
     }
 ]
