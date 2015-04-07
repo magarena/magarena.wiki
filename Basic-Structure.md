@@ -9,7 +9,7 @@ Below is an example of a card script:
 
 ```
 name=Abbey Griffin
-image=http://mtgimage.com/card/abbey%20griffin.jpg
+image=http://magiccards.info/scans/en/isd/1.jpg
 value=2.165
 rarity=C
 type=Creature
@@ -18,6 +18,7 @@ cost={3}{W}
 pt=2/2
 ability=flying;vigilance
 timing=main
+oracle=Flying, vigilance
 ```
 
 A card script is a series of name, value pairs separated by the equals sign. Each name can only appear once.
@@ -48,25 +49,26 @@ Supported abilities: [[List of Abilities]] has a list of available abilities.
 * **given\_subtype** - Grants additional subtypes to the "attached" card  
 * **given\_color** - Grants additional color to the "attached" card  
 For example Angelic Armaments has "`given_color=w`"
-* **timing** - Used by the AI.  
+* **timing** - Used by the AI.
+* **oracle** - The oracle text for the card as per Gatherer. Is used to display the card text in the Card Explorer
 Possible values are found here [[Table of Timings]] (mandatory)
 
 Another example of a card script:
 
 ```
 name=Higure, the Still Wind
-url=http://magiccards.info/query?q=!higure,%20the%20still%20wind
-image=http://mtgimage.com/card/higure,%20the%20still%20wind.jpg
+image=http://magiccards.info/scans/en/pc2/18.jpg
 value=3.900
 rarity=R
 type=Legendary,Creature
 subtype=Human,Ninja
 cost={3}{U}{U}
 pt=3/4
-ability=Ninjutsu {2}{U}{U};\
+ability=ninjutsu {2}{U}{U};\
         Whenever SN deals combat damage to a player, you may search your library for a Ninja card, reveal it, and put it into your hand. If you do, shuffle your library.;\
         {2}: Target Ninja creature can't be blocked this turn.
 timing=main
+oracle=Ninjutsu {2}{U}{U}. Whenever Higure, the Still Wind deals combat damage to a player, you may search your library for a Ninja card, reveal it, and put it into your hand. If you do, shuffle your library. {2}: Target Ninja creature can't be blocked this turn.
 ```
 
 Enchantments[](#Enchantments)
@@ -119,17 +121,17 @@ An example of an enchantment card script:
 
 ```
 name=Boar Umbra
-url=http://magiccards.info/roe/en/179.html
-image=http://magiccards.info/scans/en/roe/179.jpg
-value=3.900
+image=http://magiccards.info/scans/en/pc2/58.jpg
+value=3.042
 rarity=U
 type=Enchantment
 subtype=Aura
 cost={2}{G}
-given_pt=3/3
-ability=totem armor
+ability=Enchanted creature gets +3/+3.;\
+        totem armor
 timing=aura
 enchant=pump,pos creature
+oracle=Enchant creature. Enchanted creature gets +3/+3. Totem armor
 ```
 
 Cards that require Groovy code[](#Cards_that_require_Groovy_code)
@@ -151,17 +153,17 @@ For example, Spirit of the Night can be written using Groovy. Its card script is
 
 ```
 name=Spirit of the Night
-url=http://magiccards.info/mr/en/44.html
 image=http://magiccards.info/scans/en/mr/44.jpg
-value=4.437
+value=4.105
 rarity=R
 type=Legendary,Creature
 subtype=Demon,Spirit
 cost={6}{B}{B}{B}
 pt=6/5
-ability=flying;trample;haste;protection from black
+ability=flying;trample;haste;protection from black;\
+        SN has first strike as long as it's attacking.
 timing=main
-requires_groovy_code
+oracle=Flying, trample, haste, protection from black. Spirit of the Night has first strike as long as it's attacking.
 ```
 
 The corresponding Groovy script is `Magarena/Spirit_of_the_Night.groovy`
