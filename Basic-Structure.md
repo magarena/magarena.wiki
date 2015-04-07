@@ -27,7 +27,7 @@ A card script is a series of name, value pairs separated by the equals sign. Eac
 * **value** Community rating of the card from Gatherer. Needed by the AI. (mandatory)  
 * **removal** - Bonus to value for removal/direct damage effect, ranges from 1 to 5.  
 For example, Vindicate (Destroy target permanent) has removal=5, while Lightning Bolt has removal=3.  
-* **rarity** - If a card has different rarities for some prints just choose the most recent. It will only affect the generated decks. Rarity can be Common, Uncommon, Rare or Mythic. (mandatory)  
+* **rarity** - If a card has different rarities for some prints just choose the most recent. It will only affect the generated decks. Rarity can be Basic (B), Common (C), Uncommon (U), Rare (R) or Mythic (M). (mandatory)  
 * **type** Type(s) of card (Artifact/Creature/Instant/etc.). Also used for Supertype. (e.g. Legendary cards.) (mandatory)  
 * **subtype** - Subtype(s) of this card.  
 * **cost** - Mana cost. (mandatory)  
