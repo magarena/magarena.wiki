@@ -145,7 +145,7 @@ Using Groovy script allows us to load the script at runtime, without changing th
 
 When this property is present, the engine will look for a file with the canonical name of the card and the extension .groovy in the scripts folder.
 
-The canonical name for a card is obtained by taking it's name and changing non alphabets into underscores.
+The canonical name for a card is obtained by taking it's name and changing non alphabet characters into underscores.
 
 For example, Angry Mob can be written using Groovy. Its card script is
 
