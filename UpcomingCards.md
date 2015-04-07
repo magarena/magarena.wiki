@@ -21,6 +21,7 @@ Herdchaser Dragon
 Kolaghan Aspirant
 Kolaghan Monument
 Mighty Emergence
+Noble Stand
 Ojutai Monument
 Opportunist
 Orim's Chant
@@ -32,6 +33,7 @@ Quagmire Lamprey
 Rewind
 Shieldhide Dragon
 Silumgar Monument
+Slavering Nulls
 Snap
 Stormwing Dragon
 Sulfuric Vortex
