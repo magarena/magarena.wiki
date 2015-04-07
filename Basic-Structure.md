@@ -172,12 +172,12 @@ The corresponding Groovy script is `Magarena/Angry_Mob.groovy`
 [
     new MagicStatic(MagicLayer.SetPT) {
         @Override
-        public void modPowerToughness(final MagicPermanent source,final MagicPermanent permanent,final MagicPowerToughness pt) {
+        public void modPowerToughness(final MagicPermanent source, final MagicPermanent permanent, final MagicPowerToughness pt) {
             if (MagicCondition.YOUR_TURN_CONDITION.accept(source)) {
                 final int amount = source.getOpponent().getNrOfPermanents(MagicSubType.Swamp) + 2;
-                pt.set(amount,amount);
+                pt.set(amount, amount);
             } else {
-                pt.set(2,2);
+                pt.set(2, 2);
             }
         }
     }
