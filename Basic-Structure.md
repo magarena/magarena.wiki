@@ -1,4 +1,4 @@
-Some of the information on this page is likely to change as we are in the process of adding more functionality to the card scripts. We'll try our best to keep this page updated (*last updated to natural language scripts in Magarena 1.49*).
+Some of the information on this page is likely to change as we are in the process of adding more functionality to the card scripts. We'll try our best to keep this page updated.
 
 Basic structure of a card script[](#Basic_structure_of_a_card_script)
 ===================================================================
