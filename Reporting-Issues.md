@@ -1,6 +1,3 @@
-Reporting issues[](#Reporting_issues)
-=====================================
-
 We really appreciate any feedback on the game including bugs and suggestions for future enhancements.
 
 If you just want to comment on something you like (or dislike) about Magarena then [the forum](http://www.slightlymagic.net/forum/viewforum.php?f=82) is the best place for that. If on the other hand you think you found a bug or have some great idea to improve Magarena then do not hesitate to submit a new issue on our [issues list](https://github.com/magarena/magarena/issues).
