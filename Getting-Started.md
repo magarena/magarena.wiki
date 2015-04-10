@@ -4,6 +4,7 @@ Magarena is a java application that runs on Windows, Linux and Mac OSX. It requi
 #### Internet Connection
 Magarena attempts to connect directly to the internet for the following reasons -
 * Automatically checking to see whether a new version is available at startup.
+* Downloading card images.
 * Downloading the latest top decks from [Project Firemind](https://www.firemind.ch/).
 * Running a Project Firemind worker.
 
