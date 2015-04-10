@@ -17,7 +17,7 @@ Hardware: Intel(R) Core(TM) i5-2400 CPU @ 3.10GHz, 8gb of RAM
 ### Honest[](#Honest)
 
   **AI** | **Strength** | **Zermelo score**
-  ------ | ------------ | -----------------
+  ------ | :----------: | -----------------
   MCTS   | 4            | 1.3712096872986725
   MCTS   | 8            | 1.3690274659373665
   MMAB   | 8            | 0.8614142818944972
@@ -31,7 +31,7 @@ Hardware: Intel(R) Core(TM) i5-2400 CPU @ 3.10GHz, 8gb of RAM
 ### Cheating[](#Cheating)
 
   **AI**  | **Strength**  | **Zermelo score**
-  ------- | ------------- | -----------------
+  ------- | :-----------: | -----------------
   MCTS    | 4             | 2.078236518408977
   MCTS    | 8             | 2.037313127582372
   MMAB    | 4             | 1.3583676480049034
@@ -48,7 +48,7 @@ Zermelo scores of each AI (strongest to weakest) for Magarena 1.37[](#Zermelo_sc
 ![](http://chart.googleapis.com/chart?chxl=0:%7CMCTS-H-1%7CMMAB-H-8%7CVEGAS-H-1%7CMMAB-H-1%7CVEGAS-H-8%7CVEGAS-C-8%7CVEGAS-C-1%7CMCTS-C-1%7CMMAB-C-1%7CMMAB-C-8%7CMCTS-H-8%7CMCTS-C-8%7C&chxt=y&chbh=a&chs=440x220&cht=bhs&chco=4D89F9&chds=0,3.2&chd=t:3.119,1.618,1.235,1.124,1.028,0.975,0.934,0.921,0.816,0.645,0.639,0.535&chtt=Zermelo+score&file=file.png)
 
   **AI**  | **Honest or Cheating**  | **Strength**  | **Zermelo score**
-  ------- | ----------------------- | ------------- |------------------
+  ------- | :---------------------: | :-----------: |------------------
   MCTS    | C                       | 8             | 3.1187415091828123
   MCTS    | H                       | 8             | 1.617718151382095
   MMAB    | C                       | 8             | 1.2353221501412641
