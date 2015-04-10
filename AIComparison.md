@@ -1,7 +1,7 @@
 AI Comparison[](#AI_Comparison)
 ===============================
 
-To get a sense of the strength of the different AIs in the game, we can play the AIs against each other and compute its Zermelo score. The Zermelo score is base on the Zermelo-Bradley-Terry model which states that given two players P and Q with Zermelo score z~P~ and z~Q~, the probability that P wins Q is z~P~ / (z~P~ + z~Q~) or equivalently the odds that P win Q is z~P~/z~Q~.
+To get a sense of the strength of the different AIs in the game, we can play the AIs against each other and compute its Zermelo score. The Zermelo score is base on the Zermelo-Bradley-Terry model which states that given two players P and Q with Zermelo score z<sub>P</sub> and z<sub>Q</sub>, the probability that P wins Q is z<sub>P</sub> / (z<sub>P</sub> + z<sub>Q</sub>) or equivalently the odds that P win Q is z<sub>P</sub>/z<sub>Q</sub>.
 
 The experiment is conducted by selecting two AIs at random and playing ten games between them. The decks used in each game are randomly generated two colors decks. A total of 3250 games were played. The Zermelo scores were computed using Whole History Rating via [https://gist.github.com/melvinzhang/8664214](https://gist.github.com/melvinzhang/8664214)
 
