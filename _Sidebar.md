@@ -46,7 +46,7 @@ Groovy Guide
 
 Developer Guide
 ---
-- [Developer Info](/magarena/magarena/wiki/Developer-Guide)
+- [Developer Info](/magarena/magarena/wiki/Developer Info)
 - [Design principles](/magarena/magarena/wiki/GameDesign)
 - [Cloning the repository](/magarena/magarena/wiki/CloningRepository)
 - [Building the application](/magarena/magarena/wiki/BuildRunningApplication)
