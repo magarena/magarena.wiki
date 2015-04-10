@@ -1,6 +1,3 @@
-Artificial Intelligence[](#Artificial_Intelligence)
-===================================================
-
 There are multiple AI implementations available in Magarena. The Random AI
 always picks a completely random move. The Monte Carlo and Vegas AI depend on
 random game simulations to find the best move and are thus non deterministic.
