@@ -57,7 +57,9 @@ Developer Guide
 
 [New cards for next release](/magarena/magarena/wiki/UpcomingCards)  
 
-[Artificial Intelligence](/magarena/magarena/wiki/AIOverview)
+Artificial Intelligence
+---
+- [AI Overview](/magarena/magarena/wiki/AIOverview)
 - [MiniMax](/magarena/magarena/wiki/AIMinimax)
 - [Monte-Carlo Tree Search](/magarena/magarena/wiki/AIMonteCarloTreeSearch)
 - [AI comparison](/magarena/magarena/wiki/AIComparison)
