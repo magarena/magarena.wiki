@@ -6,9 +6,14 @@ To get a sense of the strength of the different AIs in the game, we can play the
 The experiment is conducted by selecting two AIs at random and playing ten games between them. The decks used in each game are randomly generated two colors decks. A total of 3250 games were played. The Zermelo scores were computed using Whole History Rating via [https://gist.github.com/melvinzhang/8664214](https://gist.github.com/melvinzhang/8664214)
 
 Zermelo scores of each AI (strongest to weakest) for Magarena 1.49[](#Zermelo_scores_of_each_AI_(strongest_to_weakest)_for_Magarena_1.)
----------------------------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------
 
 Hardware: Intel(R) Core(TM) i5-2400 CPU @ 3.10GHz, 8gb of RAM
+
+Key:
+ * MCTS = Monty Carlo Tree Structure
+ * MMAB = MiniMax
+ * VEGAS = Vegas
 
 ### Honest[](#Honest)
 
