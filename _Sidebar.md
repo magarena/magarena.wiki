@@ -31,16 +31,18 @@ Scripting Guide
 - [[List of Effects]]
 - [[List of Conditions]]
 - [[Table of Timings]]
-- Groovy Code
-  - [[Groovy File Setup]]
-  - [[Groovy Basics]]
-  - [Groovy Triggers](/magarena/magarena/wiki/GroovyTriggers)
-    - [[List of Groovy Triggers]]
-  - [Groovy Activations](/magarena/magarena/wiki/GroovyActivations)
-  - [Groovy Events and Actions](/magarena/magarena/wiki/GroovyEvents)
-    - [List of Groovy Events](/magarena/magarena/wiki/ListGroovyEvents)
-    - [List of Groovy Actions](/magarena/magarena/wiki/ListGroovyActions)
-  - [Groovy Statics](/magarena/magarena/wiki/GroovyStatics)
+
+Groovy Guide
+---
+ - [[Groovy File Setup]]
+ - [[Groovy Basics]]
+ - [Groovy Triggers](/magarena/magarena/wiki/GroovyTriggers)
+   - [[List of Groovy Triggers]]
+ - [Groovy Activations](/magarena/magarena/wiki/GroovyActivations)
+ - [Groovy Events and Actions](/magarena/magarena/wiki/GroovyEvents)
+   - [List of Groovy Events](/magarena/magarena/wiki/ListGroovyEvents)
+   - [List of Groovy Actions](/magarena/magarena/wiki/ListGroovyActions)
+ - [Groovy Statics](/magarena/magarena/wiki/GroovyStatics)
 
 Developer Guide
 ---
