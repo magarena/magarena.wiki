@@ -1,7 +1,7 @@
 ##Minium Requirements
 Magarena is a java application that runs on Windows, Linux and Mac OSX. It requires the latest version of [Java runtime 7](http://www.java.com/getjava/). If you are using the Mac it is recommended that you install the JDK edition of java instead of just the JRE. You will also need approximately one gigabyte of free space on a hard drive to store all the _playable_ card images and two gigabytes if you want to store images for all possible cards. The minimum screen resolution is 1024 x 600.
 
-### Internet Connection
+#### Internet Connection
 Magarena attempts to connect directly to the internet for the following reasons -
 * Automatically checking to see whether a new version is available at startup.
 * Downloading the latest top decks from [Project Firemind](https://www.firemind.ch/).
