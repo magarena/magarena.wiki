@@ -11,7 +11,7 @@ Zermelo scores of each AI (strongest to weakest) for Magarena 1.49[](#Zermelo_sc
 Hardware: Intel(R) Core(TM) i5-2400 CPU @ 3.10GHz, 8gb of RAM
 
  * MCTS = Monty Carlo Tree Search
- * MMAB = MiniMax
+ * MMAB = Minimax
  * VEGAS = Vegas
 
 ### Honest[](#Honest)
