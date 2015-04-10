@@ -1,6 +1,3 @@
-Developer Info[](#Developer_Info)
-=================================
-
 Magarena is a GPLv3 Open Source project. To start contributing, create a server side clone and push your changes there. Then send a pull request or post on magarena@googlegroups.com when your changes are ready to be merged to the main repo.
 
 If you don't have a specific plan in mind, try adding new cards. We find that it helps developers learn about the internals of the program.
