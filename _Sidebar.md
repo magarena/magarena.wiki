@@ -59,7 +59,7 @@ Developer Guide
 
 Artificial Intelligence
 ---
-- [AI Overview](/magarena/magarena/wiki/AIOverview)
+- [AI Overview](/magarena/magarena/wiki/AI Overview)
 - [MiniMax](/magarena/magarena/wiki/AIMinimax)
 - [Monte-Carlo Tree Search](/magarena/magarena/wiki/AIMonteCarloTreeSearch)
 - [AI comparison](/magarena/magarena/wiki/AIComparison)
