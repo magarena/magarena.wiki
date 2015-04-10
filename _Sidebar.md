@@ -15,7 +15,7 @@ Player Guide
 [[New duel|UINewDuel]]     
 [[Deck view|UIDeckView]]   
 [[Deck Editor|UIDeckEditor]]   
-[[Game screen]|UIGameView]]   
+[[Game screen|UIGameView]]   
 [[Card Explorer|UICardExplorer]]   
 [[Card Script Viewer|UICardScriptViewer]]   
 [[Download images|UIDownloadImages]]   
