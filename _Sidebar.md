@@ -12,15 +12,15 @@ Player Guide
 
 **User Interface**   
 [[Main Menu Screen]]   
-[New duel](/magarena/magarena/wiki/UINewDuel)   
-[Deck view](/magarena/magarena/wiki/UIDeckView)   
-[Deck Editor](/magarena/magarena/wiki/UIDeckEditor)   
-[Game screen](/magarena/magarena/wiki/UIGameView)   
-[Card Explorer](/magarena/magarena/wiki/UICardExplorer)   
-[Card Script Viewer](/magarena/magarena/wiki/UICardScriptViewer)   
-[Download images](/magarena/magarena/wiki/UIDownloadImages)   
-[Preferences](/magarena/magarena/wiki/UIPreferences)   
-[Menu bar](/magarena/magarena/wiki/UIMenu)
+[[New duel|UINewDuel]]     
+[[Deck view|UIDeckView]]   
+[[Deck Editor|UIDeckEditor]]   
+[[Game screen]|UIGameView]]   
+[[Card Explorer|UICardExplorer]]   
+[[Card Script Viewer|UICardScriptViewer]]   
+[[Download images|UIDownloadImages]]   
+[[Preferences|UIPreferences]]   
+[[Menu bar|UIMenu]]
 
 Scripting Guide
 ---
@@ -36,32 +36,32 @@ Groovy Guide
 ---
  - [[Groovy File Setup]]
  - [[Groovy Basics]]
- - [Groovy Triggers](/magarena/magarena/wiki/GroovyTriggers)
+ - [[Groovy Triggers|GroovyTriggers]]
    - [[List of Groovy Triggers]]
- - [Groovy Activations](/magarena/magarena/wiki/GroovyActivations)
- - [Groovy Events and Actions](/magarena/magarena/wiki/GroovyEvents)
-   - [List of Groovy Events](/magarena/magarena/wiki/ListGroovyEvents)
-   - [List of Groovy Actions](/magarena/magarena/wiki/ListGroovyActions)
- - [Groovy Statics](/magarena/magarena/wiki/GroovyStatics)
+ - [[Groovy Activations|GroovyActivations]]
+ - [[Groovy Events and Actions|GroovyEvents]]
+   - [[List of Groovy Events|ListGroovyEvents]]
+   - [[List of Groovy Actions|ListGroovyActions]]
+ - [[Groovy Statics|GroovyStatics]]
 
 Developer Guide
 ---
-- [Developer Info](/magarena/magarena/wiki/Developer Info)
-- [Design principles](/magarena/magarena/wiki/GameDesign)
-- [Cloning the repository](/magarena/magarena/wiki/CloningRepository)
-- [Building the application](/magarena/magarena/wiki/BuildRunningApplication)
-- [Testing and debugging](/magarena/magarena/wiki/TestingAndDebugging)
-- [Release process](/magarena/magarena/wiki/ReleaseProcess)
-- [Solution to common issues](/magarena/magarena/wiki/CommonIssues)
-- [Adding a new set to Magarena](/magarena/magarena/wiki/NewSetProcess)
+- [[Developer Info]]
+- [[Design principles|GameDesign]]
+- [[Cloning the repository|CloningRepository]]
+- [[Building the application|BuildRunningApplication]]
+- [[Testing and debugging|TestingAndDebugging]]
+- [[Release process|ReleaseProcess]]
+- [[Solution to common issues|CommonIssues]]
+- [[Adding a new set to Magarena|NewSetProcess]]
 
-[New cards for next release](/magarena/magarena/wiki/UpcomingCards)  
+[[New cards for next release|UpcomingCards]]  
 
 Artificial Intelligence
 ---
-- [AI Overview](/magarena/magarena/wiki/AI Overview)
-- [MiniMax](/magarena/magarena/wiki/AIMinimax)
-- [Monte-Carlo Tree Search](/magarena/magarena/wiki/AIMonteCarloTreeSearch)
-- [AI comparison](/magarena/magarena/wiki/AIComparison)
+- [[AI Overview]]
+- [[MiniMax|AIMinimax]]
+- [[Monte-Carlo Tree Search|AIMonteCarloTreeSearch]]
+- [[AI comparison|AIComparison]]
 
-[Links](/magarena/magarena/wiki/Links)
+[[Links]]
