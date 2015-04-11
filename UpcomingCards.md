@@ -35,6 +35,7 @@ Necrosavant
 Nim Devourer
 Noble Stand
 Ojutai Monument
+Opal Acrolith
 Opportunist
 Orim's Chant
 Oriss, Samite Guardian
@@ -45,6 +46,7 @@ Quagmire Lamprey
 Rewind
 Rot Farm Skeleton
 Salvage Titan
+Sealock Monster
 Shard Phoenix
 Shieldhide Dragon
 Silumgar Monument
@@ -62,6 +64,7 @@ Ulasht, the Hate Seed
 Undead Gladiator
 Vebulid
 Vineweft
+Wall of Roots
 Well of Ideas
 Witch's Mist
 Zombie Mob
