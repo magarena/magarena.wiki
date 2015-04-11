@@ -5,8 +5,8 @@ Magarena is a java application that runs on Windows, Linux and Mac OSX. It requi
 Magarena attempts to connect directly to the internet for the following reasons -
 * Automatically checking to see whether a new version is available at startup.
 * Once per day, if you select "Firemind Top Decks" when starting a new duel or selecting a deck in the Deck Editor it will download the latest top decks from [Project Firemind](https://www.firemind.ch/).
-* If you elect to download card images.
-* If you elect to run a Project Firemind worker.
+* If you choose to download card images.
+* If you choose to run a Project Firemind worker.
 
 These may trigger an alert if you have a firewall running.
 
