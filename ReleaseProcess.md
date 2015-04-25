@@ -16,7 +16,7 @@ Procedure[](#Procedure)
 1. Write release notes for the new version in README.txt file
 
 2. Prepare repo
-  * Update card values, format lists and cubes
+  * Update card values, format lists, and cubes
   * Remove added cards from scripts_missing folder
   * Build release zips using "make zips"
 
