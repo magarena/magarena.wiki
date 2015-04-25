@@ -7,7 +7,7 @@ Arashin Foremost
 Ashcloud Phoenix
 Atarka Monument
 Avatar of the Resolute
-Balance
+Battle-Rattle Shaman
 Belltoll Dragon
 Bloodsoaked Champion
 Bottle of Suleiman
@@ -18,11 +18,11 @@ Ceremonial Guard
 Chaotic Goo
 Charmed Griffin
 Cinder Wall
-Cloud of Faeries
 Coffin Puppets
 Creepy Doll
 Crushing Pain
 Deathbringer Regent
+Dragon Whisperer
 Dread Cacodemon
 Dromoka Monument
 Ensouled Scimitar
@@ -36,7 +36,6 @@ Fire Juggler
 Firewing Phoenix
 Flamespeaker Adept
 Flowstone Salamander
-Frantic Search
 Full Moon's Rise
 Furnace Dragon
 Furystoke Giant
@@ -47,7 +46,6 @@ Glory
 Goblin Bomb
 Godo's Irregulars
 Grafted Skullcap
-Great Whale
 Grim Poppet
 Guardian Shield-Bearer
 Hammer of Bogardan
@@ -93,14 +91,12 @@ Opal Acrolith
 Opportunist
 Orim's Chant
 Oriss, Samite Guardian
-Palinchron
 Paragon of Eternal Wilds
 Paragon of Fierce Defiance
 Paragon of Gathering Mists
 Paragon of New Dawns
 Paragon of Open Graves
 Parallax Inhibitor
-Peregrine Drake
 Pestilence Rats
 Phage the Untouchable
 Phyrexian Driver
@@ -113,10 +109,10 @@ Reassembling Skeleton
 Reiver Demon
 Renegade Warlord
 Returned Reveler
-Rewind
 Ringskipper
 Rishadan Pawnshop
 Rot Farm Skeleton
+Sabertooth Outrider
 Salvage Titan
 Scion of Vitu-Ghazi
 Scoria Wurm
@@ -126,14 +122,15 @@ Seedguide Ash
 Shard Phoenix
 Shieldhide Dragon
 Sibsig Host
+Sight of the Scalelords
 Silumgar Monument
 Simic Basilisk
 Skarrgan Firebird
 Skittish Valesk
 Skyclaw Thrash
 Slavering Nulls
+Slithering Shade
 Slumbering Dragon
-Snap
 Soul of New Phyrexia
 Soul of Theros
 Soul of Zendikar
@@ -146,13 +143,14 @@ Sudden Death
 Sudden Shock
 Sulfur Elemental
 Sulfuric Vortex
+Sultai Flayer
 Summon the School
+Surrak, the Hunt Caller
 Take Possession
 Tattermunge Witch
 Tavern Swindler
 Teferi's Puzzle Box
-Time Spiral
-Treachery
+Tideforce Elemental
 Ulasht, the Hate Seed
 Unbender Tine
 Undead Gladiator
