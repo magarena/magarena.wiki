@@ -90,6 +90,7 @@ Other Keywords[](#Other_Keywords)
 -   Shadow
 -   Soulbond
 -   Soulshift `<n>`
+-   Split Second
 -   Storm
 -   Totem armor
 -   Transmute `<mana cost>`
@@ -141,8 +142,11 @@ Ability Words are not used in Magarena (eg, Chroma, Morbid, Heroic). They only s
 -   As SN enters the battlefield, choose an opponent.
 -   As SN enters the battlefield, you may pay 2 life. If you don't, SN enters the battlefield tapped. \#Could be extended to 'As SN enters the battlefield, `(you may)` `(pay)` `<cost>`. If you don't, `<effect>`
 -   As long as `<condition>`, SN `[(gets <pt change>)|(and) has <ability>]`.
+-   At the beginning of combat on your turn, `<effect>`
+-   At the beginning of each other player's draw step, `<effect>`
 -   At the beginning of each upkeep, `<effect>`
 -   At the beginning of the end step, `<effect>`
+-   At the beginning of your draw step, `<effect>`
 -   At the beginning of your end step, `<effect>`
 -   At the beginning of your upkeep, `<effect>`
 -   can't activate abilities
@@ -162,6 +166,7 @@ Ability Words are not used in Magarena (eg, Chroma, Morbid, Heroic). They only s
 -   SN enters the battlefield tapped unless you control a`(n)` `<subtype>` or a`(n)` `<subtype>`.
 -   SN enters the battlefield tapped unless you control two or fewer other lands.
 -   SN enters the battlefield with `<amount>` `<counter type>` counter`(s)` on it.
+-   SN gets `<pt change>` for each `<choice>`
 -   SN `[(gets <pt change>)|(and) has <ability>]` as long as `<condition>`
 -   SN's power and toughness are each equal to the number of `<group>`
 -   SN's power is equal to number of `<group>`
@@ -176,10 +181,19 @@ Ability Words are not used in Magarena (eg, Chroma, Morbid, Heroic). They only s
 -   When SN leaves the battlefield, each player return`(s)` all cards exiled with it to the battlefield under `[its|their]` owner`['s|s']` control.
 -   When SN leaves the battlefield, each player return`(s)` the exiled card`(s)` to the battlefield under `[its|their]` owner`['s|s']` control.
 -   When SN leaves the battlefield, each player returns to the battlefield all cards he or she owns exiled with SN.
--   Whenever a player casts a(n) `<choice>` spell, `<effect>`
+-   When `<choice>` becomes the target of a`(n)` `[spell|ability]`, `<effect>`
+-   When `<choice>` deals damage to you, `<effect>`
+-   When `<choice>` deals combat damage to an opponent, `<effect>`
+-   Whenever a`(n)` `<choice>` attacks or blocks, `<effect>`
+-   Whenever a`(n)` `<choice>` attacks you, `<effect>`
+-   Whenever a`(n)` `<choice>` becomes tapped, `<effect>`
+-   Whenever a`(n)` `<choice>` blocks, `<effect>`
 -   Whenever a`(n)` `(other)` `<choice>` dies, `<effect>`
 -   Whenever a`(n)` `(other)` `<choice>` enters the battlefield `(under your control)`, `<effect>`
 -   Whenever a`(n)` `(other)` `<choice>` is put into a graveyard from the battlefield, `<effect>`
+-   Whenever a player casts a`(n)` `<choice>` spell, `<effect>`
+-   Whenever a player draws a card, `<effect>`
+-   Whenever an opponent draws a card, `<effect>`
 -   Whenever another `<choice>` dies, `<effect>`
 -   Whenever another `<choice>` enters the battlefield `(under your control)`, `<effect>`
 -   Whenever another `<choice>` is put into a graveyard from the battlefield, `<effect>`
@@ -192,6 +206,7 @@ Ability Words are not used in Magarena (eg, Chroma, Morbid, Heroic). They only s
 -   Whenever SN becomes tapped, `<effect>`
 -   Whenever SN becomes untapped, `<effect>`
 -   Whenever SN blocks or becomes blocked, `<effect>`
+-   Whenever SN blocks or becomes blocked by a `<choice>`, `<effect>`
 -   Whenever SN blocks, `<effect>`
 -   Whenever SN deals combat damage to a creature, put a +1/+1 counter on SN.
 -   Whenever SN deals combat damage to a player `<effect>`
@@ -206,6 +221,7 @@ Ability Words are not used in Magarena (eg, Chroma, Morbid, Heroic). They only s
 -   Whenever you cast a spell that targets SN, `<effect>`
 -   Whenever you cast a`(n)` `<choice>` spell, `<effect>`
 -   Whenever you draw a card, `<effect>`
+-   Whenever you scry, `<effect>`
 -   You control enchanted `<choice>`
 -   You may `(pay)` `<cost>` rather than pay SN's mana cost.
 
