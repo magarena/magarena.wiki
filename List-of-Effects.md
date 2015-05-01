@@ -97,8 +97,8 @@ Effects[](#Effects)
 -   Scry `<n>`
 -   search your library for `<choice>`, reveal `[it|that card]`, and put it into your hand. `[If you do,|Then]` shuffle your library.
 -   search your library for `<choice>[,| and]` and put `[it|that card]` into your graveyard. `[If you do,|Then]` shuffle your library.
--   search your library for `<choice>[,| and]` and put it onto the battlefield (tapped)`[. T|, t]`hen shuffle your library.
--   search your library for `<choice>[,| and]` reveal `[it,|that card.]` (then) `[S|s]`huffle your library`[, then| and]` put `[that|the]` card on top of it.
+-   search your library for `<choice>[,| and]` and put it onto the battlefield `(tapped)``[. T|, t]`hen shuffle your library.
+-   search your library for `<choice>[,| and]` reveal `[it,|that card.]` `(then)` `[S|s]`huffle your library`[, then| and]` put `[that|the]` card on top of it.
 -   search your library for a card and put it into your hand. Then shuffle your library.
 -   search your library for up to `<n>` `<choice>` and put them `[onto the battlefield|into your hand]`. Then shuffle your library.
 -   SN `<ability>` this turn.
