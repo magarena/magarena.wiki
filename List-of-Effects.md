@@ -28,6 +28,7 @@ Effects[](#Effects)
 -   `[Y|y]`ou gain `<n>` life.
 -   `[Y|y]`ou lose `<n>` life.
 -   `<choice> <ability>` this turn.
+-   `<choice>` becomes a`(n)` `<pt>` `<color>` `<subtype>` `<type>` with `<abilities>` until end of turn.
 -   `<choice>` discard`(s)` `<amount>` card`(s)` `(at random)`.
 -   `<choice>` doesn't untap during your next untap step.
 -   `<choice>` gains `<n>` life.
@@ -37,15 +38,21 @@ Effects[](#Effects)
 -   `<choice>` puts the top `<amount>` card`(s)` of his or her library into his or her graveyard.
 -   counter `<choice>` unless its controller pays `<cost>`.
 -   counter `<choice>`.
+-   clash with an opponent, if you win, `<effect>`
 -   destroy `[<choice>|<group>]`. `([It|They] can't be regenerated.)`
+-   destroy that `<choice>`.
+-   destroy that `<choice>` at end of combat.
 -   detain `<choice>`
--   Draw a card at the beginning of the next turn's upkeep.
+-   draw a card at the beginning of the next turn's upkeep.
 -   exile `<choice>` `(from graveyard.)`
 -   exile SN.
 -   each `<group>` discards `<amount>` card`(s)` `(at random)`.
 -   each `<group>` draws `<amount>` card`(s)`.
 -   each `<group>` loses `<n>` life.
+-   each `<choice>` puts the top `<n>` cards of his or her library into his or her graveyard.
+-   flip coin. If you win, `<effect>` if you lose, `<effect>`
 -   flip SN.
+-   look at the top card of your library. You may put that card on the bottom of your library.
 -   pay `<cost>`. If you don't, sacrifice SN.
 -   populate
 -   prevent all combat damage that would be dealt this turn.
@@ -66,14 +73,21 @@ Effects[](#Effects)
 -   return `<choice>` from your graveyard to your hand.
 -   return `<choice>` to its owner's hand.
 -   return SN from the graveyard to its owner's hand.
+-   return SN from your graveyard to the battlefield.
+-   return SN from your graveyard to your hand.
 -   return SN to its owner's hand.
+-   return that `<choice>` to its owner's hand at end of combat.
+-   return `<group>` to their owner's hand.
+-   reveal the top `<n>` cards of your library. Put all `<group>` revealed this way into your hand and the rest on the bottom of your library in any order.
 -   sacrifice `[SN|it]` `(at the beginning of the next end step)`.
 -   Scry `<n>`
 -   search your library for `<choice>`, reveal `[it|that card]`, and put it into your hand. `[If you do,|Then]` shuffle your library.
 -   search your library for `<choice>[,| and]` and put `[it|that card]` into your graveyard. `[If you do,|Then]` shuffle your library.
 -   search your library for `<choice>[,| and]` and put it onto the battlefield (tapped)`[. T|, t]`hen shuffle your library.
 -   search your library for `<choice>[,| and]` reveal `[it,|that card.]` (then) `[S|s]`huffle your library`[, then| and]` put `[that|the]` card on top of it.
+-   search your library for up to `<n>` `<choice>` and put them onto the battlefield. Then shuffle your library.
 -   SN `<ability>` this turn.
+-   SN becomes a`(n)` `<pt>` `<color>` `<subtype>` `<type>` with `<abilities>` until end of turn. 
 -   SN deal`(s)` `<n>` damage to `[<choice>|<group>|you]`.
 -   SN deal`(s)` `<n>` damage to each `<group>` and each `<group>`.
 -   SN doesn't untap during your next untap step.
