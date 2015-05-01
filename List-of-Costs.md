@@ -31,6 +31,7 @@ Costs[](#Costs)
 -   Return SN to its owner's hand
 -   Return `<choice>` to its owner's hand
 -   Sacrifice another creature
+-   Sacrifice `<amount>` `<choice>` 
 -   Sacrifice SN
 -   Sacrifice `<choice>`
 -   Tap `(another)` `<amount>` untapped `<choice>`
