@@ -11,14 +11,14 @@ Keywords[](#Keywords)
 -   `<n>` = number in digits
 -   `<color>` = a color type, eg 'Red', 'Green'
 -   `<ability>` = an Ability
--   `<effect>` = an Effect, see [List of Effects](/magarena/magarena/wiki/EffectList) for a list of available effects.
--   `<condition>` = a Condition, see [List of Conditions](/magarena/magarena/wiki/ConditionList) for a list of available conditions.
+-   `<effect>` = an Effect, see [[List of Effects]] for a list of available effects.
+-   `<condition>` = a Condition, see [[List of Conditions]] for a list of available conditions.
 -   `<pt change>` = a change in power and/or toughness, eg '+1/+1', '-2/-2' or '+3/-1'
--   `<cost>` = any cost, see [List of Costs](/magarena/magarena/wiki/CostList) for a list of all extra costs available.
+-   `<cost>` = any cost, see [[List of Costs]] for a list of all extra costs available.
 -   `<mana cost>` = a mana cost, eg '{2}{G}{G}', '{1}{G/W}'
 -   `<token name>` = the full name of a token, eg '3/3 green Centaur creature token'
 -   `<counter type>` = the name of a counter, eg '+1/+1', 'charge', '-1/-1', 'time'
--   `<condition>` = A restriction on when an ability can be activated or effect takes place, see [List of Conditions](/magarena/magarena/wiki/ConditionList) for a list of conditions available.
+-   `<condition>` = A restriction on when an ability can be activated or effect takes place, see [[List of Conditions]] for a list of conditions available.
 
 For an explanation of all the keywords, have a look here : [http://en.wikipedia.org/wiki/List\_of\_Magic:\_The\_Gathering\_keywords](http://en.wikipedia.org/wiki/List_of_Magic:_The_Gathering_keywords)
 
@@ -60,6 +60,7 @@ Other Keywords[](#Other_Keywords)
 -   Changeling
 -   Cumulative upkeep `<mana cost>`
 -   Cycling `<mana cost>`
+-   Dash `<mana cost>`
 -   Devour `<n>`
 -   Echo `<mana cost>`
 -   Entwine `<mana cost>`
