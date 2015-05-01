@@ -119,7 +119,7 @@ Effects[](#Effects)
 Linking Effects[](#Linking_Effects)
 -----------------------------------
 
-Effects can be paired together with the use of the tilde `~` with no spaces. The second effect is always a non-targeted effect. e.g. Destroy target creature.\~Draw a card.
+Effects can be paired together with the use of the tilde `~` with no spaces. The second effect is always a non-targeted effect. e.g. `Destroy target creature.~Draw a card.`
 
 Effect Suffixes[](#Effect_Suffixes)
 -----------------------------------
