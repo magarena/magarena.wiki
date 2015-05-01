@@ -84,8 +84,10 @@ Other Keywords[](#Other_Keywords)
 -   Miracle `<mana cost>`
 -   Modular `<n>`
 -   Ninjutsu `<mana cost>`
+-   Outlast `<mana cost>`
 -   Persist
 -   Poisonous `<n>`
+-   Prowess
 -   Rampage `<n>`
 -   Reinforce `<n>` - `<mana cost>`
 -   Replicate `<mana cost>`
