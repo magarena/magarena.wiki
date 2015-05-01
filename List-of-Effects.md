@@ -5,13 +5,13 @@
 -   `<group>` = a group of `<choice>`, eg 'All players', 'each green creature', 'tapped lands you control'
 -   `<amount>` = number in words
 -   `<n>` = number in digits
--   `<ability>` = an Ability, see [List of Abilities](/magarena/magarena/wiki/AbilityList) for a list of all abilities available
+-   `<ability>` = an Ability, see [[List of Abilities]] for a list of all abilities available
 -   `<pt change>` = a change in power and/or toughness, eg '+1/+1', '-2/-2' or '+3/-1'
--   `<cost>` = any cost, see [List of Costs](/magarena/magarena/wiki/CostList) for a list of all costs available.
+-   `<cost>` = any cost, see [[List of Costs]] for a list of all costs available.
 -   `<mana cost>` = a mana cost, eg '{2}{G}{G}', '{1}{G/W}'
 -   `<token name>` = the full name of a token, eg '3/3 green Centaur creature token'
 -   `<counter type>` = the name of a counter, eg '+1/+1', 'charge', '-1/-1', 'time'
--   `<condition>` = A restriction on when an ability can be activated or effect takes place, see [List of Conditions](/magarena/magarena/wiki/ConditionList) for a list of conditions available.
+-   `<condition>` = A restriction on when an ability can be activated or effect takes place, see [[List of Conditions]] for a list of conditions available.
 
 Effects[](#Effects)
 -------------------
