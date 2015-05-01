@@ -19,6 +19,7 @@ Effects[](#Effects)
 -   At the beginning of each upkeep, if no spells were cast last turn, transform SN.
 -   At the beginning of each upkeep, if a player cast two or more spells last turn, transform SN.
 -   attach SN to `<choice>`.
+-   Bolster <amount>.
 -   `[<choice>|[Y|y]ou]` draw`(s)` `<amount>` card`(s)`.
 -   `[<choice>|<group>]` gain`(s)` `<ability>` until end of turn.
 -   `[<choice>|<group>|SN]` get`(s)` `<pt change>` until end of turn.
@@ -56,6 +57,7 @@ Effects[](#Effects)
 -   flip coin. If you win, `<effect>` if you lose, `<effect>`
 -   flip SN.
 -   look at the top card of your library. You may put that card on the bottom of your library.
+-   Manifest the top `<amount>` cards of your library.
 -   pay `<cost>`. If you don't, sacrifice SN.
 -   populate
 -   prevent all combat damage that would be dealt this turn.
