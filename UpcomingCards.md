@@ -7,6 +7,7 @@ Arashin Foremost
 Ashcloud Phoenix
 Atarka Monument
 Avatar of the Resolute
+Balance
 Battle-Rattle Shaman
 Belltoll Dragon
 Bloodsoaked Champion
@@ -22,6 +23,7 @@ Coffin Puppets
 Creepy Doll
 Crushing Pain
 Deathbringer Regent
+Denizen of the Deep
 Dragon Whisperer
 Dread Cacodemon
 Dromoka Monument
