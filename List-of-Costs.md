@@ -19,7 +19,7 @@ Costs[](#Costs)
 -   Discard `<amount>` card(s)
 -   Discard `<amount>` card(s) at random
 -   Discard a `<type>` card from your hand
--   Exile a `<type>` card from `<card location>`
+-   Exile `<amount>` `(<type>)` card`(s)` from `<card location>`
 -   Exile SN
 -   Pay `<n>` life
 -   `<mana cost>` \# A regular mana cost, eg '{2}{R}{G}', '{B/W}{B/W}'
