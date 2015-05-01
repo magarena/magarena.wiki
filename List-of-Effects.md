@@ -37,6 +37,7 @@ Effects[](#Effects)
 -   `<choice>` get`(s)` `<pt change>` and `[gain(s)|is]` `<ability>` until end of turn.
 -   `<choice>` lose`(s)` `<n>` life `(and you gain <n> life)`.
 -   `<choice>` puts the top `<amount>` card`(s)` of his or her library into his or her graveyard.
+-   `<choice>` sacrifices a`(n)` `<choice>`.
 -   Choose one — • `<effect1>` • `<effect2>`
 -   Choose one — • `<effect1>` • `<effect2>` • `<effect3>`
 -   counter `<choice>`.
@@ -47,9 +48,14 @@ Effects[](#Effects)
 -   destroy that `<choice>`.
 -   destroy that `<choice>` at end of combat.
 -   detain `<choice>`
+-   discard your hand.
 -   draw a card at the beginning of the next turn's upkeep.
 -   exile `<choice>` `(from graveyard.)`
+-   exile `<choice>`. Return that card to the battlefield under its owner's control at the beginning of the next end step.
+-   exile `<choice>`, then return it to the battlefield under `[your|its owner's]` control.
 -   exile SN.
+-   exile SN. Return it to the battlefield under its owner's control at the beginning of the next end step.
+-   exile SN, then return it to the battlefield under `[your|its owner's]` control.
 -   each `<group>` discards `<amount>` card`(s)` `(at random)`.
 -   each `<group>` draws `<amount>` card`(s)`.
 -   each `<group>` loses `<n>` life.
@@ -93,7 +99,8 @@ Effects[](#Effects)
 -   search your library for `<choice>[,| and]` and put `[it|that card]` into your graveyard. `[If you do,|Then]` shuffle your library.
 -   search your library for `<choice>[,| and]` and put it onto the battlefield (tapped)`[. T|, t]`hen shuffle your library.
 -   search your library for `<choice>[,| and]` reveal `[it,|that card.]` (then) `[S|s]`huffle your library`[, then| and]` put `[that|the]` card on top of it.
--   search your library for up to `<n>` `<choice>` and put them onto the battlefield. Then shuffle your library.
+-   search your library for a card and put it into your hand. Then shuffle your library.
+-   search your library for up to `<n>` `<choice>` and put them `[onto the battlefield|into your hand]`. Then shuffle your library.
 -   SN `<ability>` this turn.
 -   SN becomes a`(n)` `<pt>` `<color>` `<subtype>` `<type>` with `<abilities>` `(until end of turn)`. 
 -   SN deal`(s)` `<n>` damage to `[<choice>|<group>|you]`.
