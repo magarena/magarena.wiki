@@ -36,8 +36,9 @@ Effects[](#Effects)
 -   `<choice>` get`(s)` `<pt change>` and `[gain(s)|is]` `<ability>` until end of turn.
 -   `<choice>` lose`(s)` `<n>` life `(and you gain <n> life)`.
 -   `<choice>` puts the top `<amount>` card`(s)` of his or her library into his or her graveyard.
--   counter `<choice>` unless its controller pays `<cost>`.
 -   counter `<choice>`.
+-   counter `<choice>` unless its controller pays `<cost>`.
+-   counter `<choice>`. If that spell is countered this way, exile it instead of putting it into its owner's graveyard.
 -   clash with an opponent, if you win, `<effect>`
 -   destroy `[<choice>|<group>]`. `([It|They] can't be regenerated.)`
 -   destroy that `<choice>`.
@@ -64,9 +65,12 @@ Effects[](#Effects)
 -   put `<choice>` from `[a|an opponent's]` graveyard onto the battlefield under your control.
 -   put `<choice>` from your graveyard on top of your library.
 -   put `<choice>` from your hand onto the battlefield `(tapped)`.
+-   put `<choice>` on the bottom of its owner's library.
 -   put the top `<amount>` card`(s)` of your library into your graveyard.
 -   put `([a|an])` `<amount>` `<token name>` onto the battlefield.
+-   rebound
 -   regenerate `[<choice>|SN]`.
+-   regenerate each `<choice>`.
 -   remove `<amount>` `<counter type>` counters from SN.
 -   remove a +1/+1 counter from `[SN|it]` at end of combat.
 -   return `<choice>` from your graveyard to the battlefield.
@@ -87,7 +91,7 @@ Effects[](#Effects)
 -   search your library for `<choice>[,| and]` reveal `[it,|that card.]` (then) `[S|s]`huffle your library`[, then| and]` put `[that|the]` card on top of it.
 -   search your library for up to `<n>` `<choice>` and put them onto the battlefield. Then shuffle your library.
 -   SN `<ability>` this turn.
--   SN becomes a`(n)` `<pt>` `<color>` `<subtype>` `<type>` with `<abilities>` until end of turn. 
+-   SN becomes a`(n)` `<pt>` `<color>` `<subtype>` `<type>` with `<abilities>` `(until end of turn)`. 
 -   SN deal`(s)` `<n>` damage to `[<choice>|<group>|you]`.
 -   SN deal`(s)` `<n>` damage to each `<group>` and each `<group>`.
 -   SN doesn't untap during your next untap step.
