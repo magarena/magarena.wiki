@@ -1,0 +1,54 @@
+-   `(text)` = optional text
+-   `[text1|text2..]` = a choice of text1 or text2 etc.
+-   SN = used to represent a card name/name of source
+-   `<permanent>` = a permanent
+-   `<amount>` = a number in words
+-   `<counter type>` = the name of a counter, eg '+1/+1', 'charge', '-1/-1', 'time'
+
+List of Conditions[](#List_of_Conditions)
+-----------------------------------------
+
+-   a library has twenty or fewer cards in it
+-   a player cast two or more spells last turn
+-   a Warrior card is in your graveyard
+-   an opponent controls a white or blue creature
+-   an opponent has 10 or less life
+-   an opponent has no cards in hand
+-   an opponent has ten or more cards in his or her graveyard
+-   any time you could cast a sorcery
+-   creatures you control have total power 8 or greater
+-   during an opponent's upkeep
+-   during combat
+-   during your turn
+-   during your turn, before attackers are declared
+-   during your upkeep
+-   it's `(not)` your turn
+-   it's `[blocked|attacking (alone)]`
+-   no more than three times each turn
+-   no more than twice each turn
+-   no opponent controls a creature
+-   no spells were cast last turn
+-   once each turn
+-   seven or more cards in your graveyard
+-   SN is an Enchantment
+-   SN is monstrous
+-   there are five or more Islands on the battlefield
+-   there are no cards in your graveyard
+-   there is a Mountain on the battlefield
+-   you control more creatures than attacking player
+-   you control more creatures than defending player
+-   you control more lands than attacking player
+-   you control more lands than defending player
+-   you control no `<permanent>`
+-   you control three or more artifacts
+-   you control `<amount>` or more `<permanent>`
+-   you control `[a(n)|another]` `<permanent>`
+-   you have 25 or more life
+-   you have 30 or more life `(and an opponent has 10 or less life)`
+-   you have exactly seven cards in hand
+-   you have more cards in hand than each opponent
+-   you have no cards in hand
+-   you have `<amount>` or more cards in hand
+-   `[SN is|it's]` `[equipped|enchanted|untapped]`
+-   `[SN|it]` has `<amount>` `(or more)` `<counter type>` counters on it
+-   `[your opponent|defending player]` controls a`(n)` `<permanent>`
