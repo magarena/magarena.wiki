@@ -47,6 +47,7 @@ Evergreen keywords[](#Evergreen_keywords)
 Other Keywords[](#Other_Keywords)
 ---------------------------------
 
+-   Affinity for `[<type>|<subtype>]`
 -   Annihilator
 -   `<subtype>`cycling `<mana cost>`
 -   Battle cry
@@ -61,9 +62,11 @@ Other Keywords[](#Other_Keywords)
 -   Cycling `<mana cost>`
 -   Devour `<n>`
 -   Echo `<mana cost>`
+-   Entwine `<mana cost>`
 -   Evoke `<mana cost>`
 -   Evolve
 -   Exalted
+-   Exploit
 -   Extort
 -   Fading `<n>`
 -   Fear
@@ -76,6 +79,7 @@ Other Keywords[](#Other_Keywords)
 -   Level up `<mana cost>` `<n>` - n used by AI, Max Level
 -   Living weapon
 -   Madness `<mana cost>`
+-   Megamorph `<mana cost>`
 -   Miracle `<mana cost>`
 -   Modular `<n>`
 -   Ninjutsu `<mana cost>`
@@ -118,6 +122,7 @@ Non keywords[](#Non_keywords)
 Ability Words are not used in Magarena (eg, Chroma, Morbid, Heroic). They only serve a cosmetic effect and have no game rule impact. Ability Words are omitted to contain just their game rule text, many of which can be found below.
 
 -   `(SN)` attacks each turn if able.
+-   `(SN)` can attack as as though it didn't have defender
 -   `(SN)` can block creatures with shadow as though `[they didn't have|SN had]` shadow.
 -   `(SN)` can block only creatures with flying.
 -   `(SN)` can't attack or block.
@@ -131,6 +136,7 @@ Ability Words are not used in Magarena (eg, Chroma, Morbid, Heroic). They only s
 -   `(SN)` can't be the target of black or red spells your opponents control.
 -   `(SN)` can't be the target of nongreen spells or abilities from nongreen sources.
 -   `(SN)` can't block.
+-   `(SN)` can't block `<creatures>`
 -   `(SN)` doesn't untap during `[your|its controller's]` untap step.
 -   {T}, Pay 1 life: Add `<mana>` to your mana pool.
 -   {T}, Remove a charge counter from SN: Add `<mana>` to your mana pool.
@@ -174,6 +180,7 @@ Ability Words are not used in Magarena (eg, Chroma, Morbid, Heroic). They only s
 -   When SN becomes the target of a spell or ability, sacrifice it.
 -   When SN dies, `<effect>`
 -   When SN enters the battlefield, `(if it was kicked,)` `<effect>`
+-   When SN exploits a creature, `<effect>`
 -   When SN is put into a graveyard from anywhere, its owner shuffles his or her graveyard into his or her library.
 -   When SN is put into a graveyard from anywhere, shuffle it into its owner's library.
 -   When SN is put into a graveyard from the battlefield, `<effect>`
@@ -184,6 +191,7 @@ Ability Words are not used in Magarena (eg, Chroma, Morbid, Heroic). They only s
 -   When `<choice>` becomes the target of a`(n)` `[spell|ability]`, `<effect>`
 -   When `<choice>` deals damage to you, `<effect>`
 -   When `<choice>` deals combat damage to an opponent, `<effect>`
+-   Whenever a`(n)` `<choice>` attacks, `<effect>`
 -   Whenever a`(n)` `<choice>` attacks or blocks, `<effect>`
 -   Whenever a`(n)` `<choice>` attacks you, `<effect>`
 -   Whenever a`(n)` `<choice>` becomes tapped, `<effect>`
@@ -208,6 +216,7 @@ Ability Words are not used in Magarena (eg, Chroma, Morbid, Heroic). They only s
 -   Whenever SN blocks or becomes blocked, `<effect>`
 -   Whenever SN blocks or becomes blocked by a `<choice>`, `<effect>`
 -   Whenever SN blocks, `<effect>`
+-   Whenever SN blocks a `<choice>`, `<effect>`
 -   Whenever SN deals combat damage to a creature, put a +1/+1 counter on SN.
 -   Whenever SN deals combat damage to a player `<effect>`
 -   Whenever SN deals combat damage to a player, that player discards `<amount>` card(s) (at random).
