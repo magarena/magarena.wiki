@@ -36,6 +36,8 @@ Effects[](#Effects)
 -   `<choice>` get`(s)` `<pt change>` and `[gain(s)|is]` `<ability>` until end of turn.
 -   `<choice>` lose`(s)` `<n>` life `(and you gain <n> life)`.
 -   `<choice>` puts the top `<amount>` card`(s)` of his or her library into his or her graveyard.
+-   Choose one — • `<effect1>` • `<effect2>`
+-   Choose one — • `<effect1>` • `<effect2>` • `<effect3>`
 -   counter `<choice>`.
 -   counter `<choice>` unless its controller pays `<cost>`.
 -   counter `<choice>`. If that spell is countered this way, exile it instead of putting it into its owner's graveyard.
