@@ -78,21 +78,29 @@ Enchantments use the enchant property followed by two parameters:
 
 target picker (used by the AI to choose an appropriate target)
 
+-   can't attack
 -   can't attack or block
+-   can't block
 -   copy
 -   default
 -   defender
 -   destroy
 -   destroy no regen
+-   exile
 -   first strike
 -   flying
+-   gain control
 -   haste
 -   indestructible
 -   lifelink
+-   lose flying
+-   must attack
+-   power
 -   pump
 -   sacrifice
 -   shroud
 -   tap
+-   toughness
 -   trample
 -   unblockable
 -   weaken `<pt>`
