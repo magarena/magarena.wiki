@@ -18,14 +18,17 @@ Freyalise Supplicant
 General's Kabuto
 Ghoulcaller Gisa
 Greater Good
+Harvest Wurm
 Hidden Predators
 Homarid Spawning Bed
 Ichor Explosion
 Jarad, Golgari Lich Lord
+Joyous Respite
 Kheru Bloodsucker
 Kheru Dreadmaw
 Life's Legacy
 Mana Bloom
+Mastery of the Unseen
 Mindculling
 Mindmoil
 Momentous Fall
@@ -35,17 +38,23 @@ Oloro, Ageless Ascetic
 Opal Avenger
 Palisade Giant
 Pennon Blade
+Pygmy Kavu
+Ribbons of the Reikai
+Riptide Director
 Rune-Tail, Kitsune Ascendant
 Rune-Tail's Essence
 Sanguine Praetor
 Scourge of Skola Vale
+Shamanic Revelation
 Shrine of Limitless Power
 Shrine of Loyal Legions
 Skizzik Surger
 Skywise Teachings
+Slate of Ancestry
 Street Wraith
 Thunderbreak Regent
 Tormented Thoughts
+Wingmate Roc
 Worthy Cause
 Zephyr Spirit
 ~~~~
