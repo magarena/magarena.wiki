@@ -1,16 +1,29 @@
 ~~~~
+Alpha Status
 Animal Boneyard
 Ashling, the Extinguisher
+Auramancer's Guise
+Avoid Fate
 Baneful Omen
 Blood-Chin Fanatic
+Bloodletter Quill
 Bog Down
+Bravado
+Brawl
 Carrion
+Cenn's Heir
 Cerebral Eruption
 Chaotic Backlash
+City of Solitude
+Civic Saber
+Clone Legion
+Coalition Victory
+Coat of Arms
 Convalescent Care
 Corpse Lunge
 Corrosion
 Crash Landing
+Crater's Claws
 Cruel Ultimatum
 Crumbling Sanctuary
 Cyclops Gladiator
@@ -19,13 +32,19 @@ Daybreak Coronet
 Death Pit Offering
 Demonmail Hauberk
 Derevi, Empyrial Tactician
+Descendant of Masumaro
 Destructive Urge
 Dragonlord Dromoka
 Dragonlord Silumgar
 Dragon Mage
+Dune-Brood Nephilim
 Duskmantle Seer
+Dusk Urchins
 Edge of Autumn
+Electropotence
 Electryte
+Emissary of Despair
+Emissary of Hope
 Endangered Armodon
 Endemic Plague
 Endrek Sahr, Master Breeder
@@ -36,77 +55,124 @@ Final Strike
 Floodgate
 Force Bubble
 Forge Armor
+Foul-Tongue Shriek
 Freyalise Supplicant
 Gallows at Willow Hill
 Gaze of Adamaro
 General's Kabuto
+Gerrard Capashen
 Geth's Grimoire
 Ghoulcaller Gisa
+Gilder Bairn
+Gleam of Authority
 Gloomwidow's Feast
+Goblin Razerunners
+Golem-Skin Gauntlets
 Graceblade Artisan
+Granite Grip
 Greater Good
 Grim Feast
 Harvest Wurm
 Heartless Hidetsugu
 Helldozer
 Hidden Predators
+Hisoka, Minamo Sensei
+Hold the Gates
 Homarid Spawning Bed
+Honorable Scout
+Hooded Hydra
 Hot Soup
 Ichor Explosion
 Incite Rebellion
+Inspiring Call
 Ire of Kaminari
 Ixidron
 Jagged Poppet
 Jarad, Golgari Lich Lord
 Jinxed Choker
 Joyous Respite
+Kangee, Aerie Keeper
 Kheru Bloodsucker
 Kheru Dreadmaw
+Kinsbaile Borderguard
+Kithkin Zealot
 Kiyomaro, First to Stand
+Knight of New Alara
 Laccolith Rig
+Lifeblood Hydra
 Life's Legacy
 Lingering Death
+Maga, Traitor to Mortals
 Mana Bloom
 Mastery of the Unseen
+Mercurial Chemister
 Mercy Killing
 Mindculling
 Mindmoil
 Momentous Fall
+Mortis Dogs
+Myth Realized
 Nightmare Lash
 Ojutai's Summons
 Oloro, Ageless Ascetic
 Opal Avenger
+Orochi Hatchery
+Orzhov Charm
 Palisade Giant
+Parallectric Feedback
 Parasitic Implant
 Pennon Blade
 Pinion Feast
+Price of Knowledge
+Prime Speaker Zegana
 Public Execution
 Pygmy Kavu
+Rashida Scalebane
+Razor Hippogriff
+Recurring Insight
 Ribbons of the Reikai
 Riddlesmith
 Riptide Director
 Rite of the Serpent
+Rotfeaster Maggot
 Rune-Tail, Kitsune Ascendant
 Rune-Tail's Essence
+Rush of Knowledge
 Sanguine Praetor
 Scourge of Skola Vale
+Scrapyard Salvo
 Sever Soul
 Shamanic Revelation
 Shrine of Limitless Power
 Shrine of Loyal Legions
+Sigil of Distinction
+Skarrgan Skybreaker
 Skizzik Surger
 Skywise Teachings
 Slate of Ancestry
+Soul's Grace
 Soul Tithe
+Spawn of Thraxes
+Spiraling Embers
 Spontaneous Generation
 Street Wraith
 Thermokarst
 Thunderbreak Regent
 Torch Song
 Tormented Thoughts
+Torrent of Fire
+Unerring Sling
+Unified Strike
+Viashino Heretic
+Vicious Shadows
+Volcanic Vision
 Warden of the First Tree
+War Report
+Wave of Reckoning
+Wave of Terror
 Wild Slash
 Wingmate Roc
+Wing Storm
 Worthy Cause
 Zephyr Spirit
 ~~~~
