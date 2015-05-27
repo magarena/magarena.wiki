@@ -99,20 +99,29 @@ Kithkin Zealot
 Kiyomaro, First to Stand
 Knight of New Alara
 Laccolith Rig
+Lich's Tomb
 Lifeblood Hydra
 Life's Legacy
 Lingering Death
 Maga, Traitor to Mortals
 Mana Bloom
 Mastery of the Unseen
+Megatherium
+Mercadia's Downfall
 Mercurial Chemister
 Mercy Killing
 Mindculling
 Mindmoil
+Mind Unbound
 Momentous Fall
+Momentum
 Mortis Dogs
+Mycosynth Fiend
 Myth Realized
+Nature's Resurgence
+Nemesis of Mortals
 Nightmare Lash
+Nomads' Assembly
 Ojutai's Summons
 Oloro, Ageless Ascetic
 Opal Avenger
@@ -120,8 +129,11 @@ Orochi Hatchery
 Orzhov Charm
 Palisade Giant
 Parallectric Feedback
+Parallel Evolution
 Parasitic Implant
 Pennon Blade
+Phantasmal Sphere
+Phyrexian Swarmlord
 Pinion Feast
 Price of Knowledge
 Prime Speaker Zegana
@@ -130,19 +142,27 @@ Pygmy Kavu
 Rashida Scalebane
 Razor Hippogriff
 Recurring Insight
+Renewing Dawn
+Rhys the Redeemed
 Ribbons of the Reikai
 Riddlesmith
+Riot Control
 Riptide Director
+Risen Executioner
 Rite of the Serpent
+Rogue Skycaptain
 Rotfeaster Maggot
 Rune-Tail, Kitsune Ascendant
 Rune-Tail's Essence
 Rush of Knowledge
+Sage's Reverie
 Sanguine Praetor
 Scourge of Skola Vale
 Scrapyard Salvo
+Scroll of the Masters
 Sever Soul
 Shamanic Revelation
+Shared Animosity
 Shrine of Limitless Power
 Shrine of Loyal Legions
 Sigil of Distinction
