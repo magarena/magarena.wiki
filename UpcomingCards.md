@@ -1,4 +1,5 @@
 ~~~~
+Academy Elite
 Alpha Status
 Animal Boneyard
 Ashling, the Extinguisher
@@ -104,6 +105,7 @@ Lifeblood Hydra
 Life's Legacy
 Lingering Death
 Maga, Traitor to Mortals
+Magus of the Mirror
 Mana Bloom
 Mastery of the Unseen
 Megatherium
@@ -113,6 +115,7 @@ Mercy Killing
 Mindculling
 Mindmoil
 Mind Unbound
+Mirror Universe
 Momentous Fall
 Momentum
 Mortis Dogs
@@ -197,6 +200,7 @@ Volcanic Vision
 Vorel of the Hull Clade
 Waiting in the Weeds
 Warden of the First Tree
+Warmonger's Chariot
 War Report
 Wave of Reckoning
 Wave of Terror
