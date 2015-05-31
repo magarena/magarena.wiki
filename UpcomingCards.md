@@ -170,29 +170,41 @@ Skarrgan Skybreaker
 Skizzik Surger
 Skywise Teachings
 Slate of Ancestry
+Soul of Ravnica
 Soul's Grace
 Soul Tithe
 Spawn of Thraxes
 Spiraling Embers
 Spontaneous Generation
+Starlight
+Storm Entity
 Street Wraith
+Stronghold Discipline
 Thermokarst
+Thoughts of Ruin
 Thunderbreak Regent
+Toil to Renown
+Tomb of the Spirit Dragon
 Torch Song
 Tormented Thoughts
 Torrent of Fire
+Transcendence
 Unerring Sling
 Unified Strike
 Viashino Heretic
 Vicious Shadows
 Volcanic Vision
+Vorel of the Hull Clade
+Waiting in the Weeds
 Warden of the First Tree
 War Report
 Wave of Reckoning
 Wave of Terror
+Whispering Specter
 Wild Slash
 Wingmate Roc
 Wing Storm
+Withering Hex
 Worthy Cause
 Zephyr Spirit
 ~~~~
