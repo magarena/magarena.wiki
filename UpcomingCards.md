@@ -73,6 +73,7 @@ Graceblade Artisan
 Granite Grip
 Greater Good
 Grim Feast
+Hall of Triumph
 Harvest Wurm
 Heartless Hidetsugu
 Helldozer
@@ -113,7 +114,6 @@ Mercadia's Downfall
 Mercurial Chemister
 Mercy Killing
 Mindculling
-Mindmoil
 Mind Unbound
 Mirror Universe
 Momentous Fall
