@@ -8,20 +8,25 @@ Aura of Dominion
 Banshee
 Battle Cry
 Blizzard
+Bloodbond March
 Bloodthirsty Ogre
 Branded Brawlers
 Calming Verse
+Cerulean Sphinx
 Ceta Sanctuary
 Champion's Helm
 Chimeric Coils
 Cleansing Beam
 Cloak of Confusion
+Compulsive Research
 Cromat
 Curse Artifact
 Cursed Rack
+Cyclopean Snare
 Dega Sanctuary
 Dosan the Falling Leaf
 Dwarven Armory
+Earth Surge
 Elephant Resurgence
 Enchanted Being
 Ethereal Haze
@@ -33,6 +38,7 @@ Fylgja
 Gaea's Balance
 Gangrenous Zombies
 Gaseous Form
+Ghosts of the Innocent
 Giant Caterpillar
 Gnat Miser
 Goblin Cadets
@@ -41,16 +47,24 @@ Granulate
 Gravecrawler
 Haunted Angel
 Heart of Light
+Hokori, Dust Drinker
+Incite Hysteria
+Indentured Oaf
 Insurrection
 Invoke Prejudice
 Jin-Gitaxias, Core Augur
 Kitsune Palliator
 Knight of Valor
 Kry Shield
+Kyoki, Sanity's Eclipse
+Leave No Trace
 Lichenthrope
+Lifespinner
+Light of Sanction
 Locust Miser
 Manacles of Decay
 Mana Vortex
+Mark of Eviction
 Martyrs of Korlis
 Minamo Scrollkeeper
 Mind Whip
@@ -64,10 +78,15 @@ Orb of Dreams
 Orcish Captain
 Orcish Squatters
 Orcish Veteran
+Phantom Wings
+Phytohydra
 Pillar Tombs of Aku
+Plague Boiler
+Pollenbright Wings
 Primordial Ooze
 Rakalite
 Raka Sanctuary
+Rally the Righteous
 Razormane Masticore
 Relic Bind
 Ring of Immortals
@@ -93,12 +112,19 @@ Spore Cloud
 Starfall
 Stasis Cocoon
 Subdue
+Surge of Zeal
 That Which Was Taken
 Thought Devourer
 Thought Eater
 Thought Nibbler
+Transluminant
+Tresserhorn Skyknight
 Trusted Advisor
 Vedalken Shackles
 Voodoo Doll
 Willow Satyr
+Wojek Apothecary
+Wojek Embermage
+Wojek Siren
+Yukora, the Prisoner
 ~~~~
