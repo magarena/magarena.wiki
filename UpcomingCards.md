@@ -33,6 +33,7 @@ Ethereal Haze
 Excise
 Eye of Singularity
 First Volley
+Flint Golem
 Forethought Amulet
 Fylgja
 Gaea's Balance
@@ -78,6 +79,7 @@ Orb of Dreams
 Orcish Captain
 Orcish Squatters
 Orcish Veteran
+Pallid Mycoderm
 Phantom Wings
 Phytohydra
 Pillar Tombs of Aku
@@ -102,6 +104,8 @@ Scourge of Fleets
 Seasinger
 Serpent Generator
 Sheltered Valley
+Shrieking Specter
+Slate Street Ruffian
 Slumbering Tora
 Snow Devil
 Snow Fortress
@@ -114,9 +118,11 @@ Stasis Cocoon
 Subdue
 Surge of Zeal
 That Which Was Taken
+Thirst for Knowledge
 Thought Devourer
 Thought Eater
 Thought Nibbler
+Thundercloud Shaman
 Transluminant
 Tresserhorn Skyknight
 Trusted Advisor
