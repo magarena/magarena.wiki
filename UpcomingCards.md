@@ -3,6 +3,8 @@ Alchor's Tomb
 Ana Sanctuary
 Apathy
 Arbiter of Knollridge
+Arcane Denial
+Ashnod's Cylix
 Aura Barbs
 Aura of Dominion
 Banshee
@@ -11,6 +13,8 @@ Blizzard
 Bloodbond March
 Bloodthirsty Ogre
 Branded Brawlers
+Browse
+Call for Blood
 Calming Verse
 Cerulean Sphinx
 Ceta Sanctuary
@@ -23,6 +27,7 @@ Cromat
 Curse Artifact
 Cursed Rack
 Cyclopean Snare
+Dark Maze
 Dega Sanctuary
 Dosan the Falling Leaf
 Dwarven Armory
@@ -32,8 +37,11 @@ Enchanted Being
 Ethereal Haze
 Excise
 Eye of Singularity
+Farrel's Mantle
+Feint
 First Volley
 Flint Golem
+Forbidden Alchemy
 Forethought Amulet
 Fylgja
 Gaea's Balance
@@ -41,14 +49,18 @@ Gangrenous Zombies
 Gaseous Form
 Ghosts of the Innocent
 Giant Caterpillar
+Glimpse the Future
 Gnat Miser
 Goblin Cadets
+Goblin Sappers
 Goblin Ski Patrol
+Goblin Snowman
 Granulate
 Gravecrawler
 Haunted Angel
 Heart of Light
 Hokori, Dust Drinker
+Imperial Mask
 Incite Hysteria
 Indentured Oaf
 Insurrection
@@ -64,13 +76,17 @@ Lifespinner
 Light of Sanction
 Locust Miser
 Manacles of Decay
+Mana Short
 Mana Vortex
 Mark of Eviction
 Martyrs of Korlis
 Minamo Scrollkeeper
 Mind Whip
+Miracle Worker
 Mistfolk
 Monsoon
+Mundungu
+Natural Balance
 Necra Sanctuary
 Necropolis
 Nivix Cyclops
@@ -85,6 +101,7 @@ Phytohydra
 Pillar Tombs of Aku
 Plague Boiler
 Pollenbright Wings
+Preferred Selection
 Primordial Ooze
 Rakalite
 Raka Sanctuary
@@ -115,7 +132,11 @@ Spitting Slug
 Spore Cloud
 Starfall
 Stasis Cocoon
+Steamflogger Boss
+Strategic Planning
 Subdue
+Sudden Spoiling
+Sultai Soothsayer
 Surge of Zeal
 That Which Was Taken
 Thirst for Knowledge
@@ -123,14 +144,17 @@ Thought Devourer
 Thought Eater
 Thought Nibbler
 Thundercloud Shaman
+Tower Geist
 Transluminant
 Tresserhorn Skyknight
 Trusted Advisor
 Vedalken Shackles
+Volrath the Fallen
 Voodoo Doll
 Willow Satyr
 Wojek Apothecary
 Wojek Embermage
 Wojek Siren
+Wrench Mind
 Yukora, the Prisoner
 ~~~~
