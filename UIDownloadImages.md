@@ -2,7 +2,7 @@
 
 The [downloaded zip file](/magarena/magarena/wiki/GettingStarted) does not contain any card images since it would be far too big - at the time of writing there are over 14,000 cards which can be viewed in the [Card Explorer](/magarena/magarena/wiki/UICardExplorer) which requires approximately one and a half gigabytes of disk space for the images.
 
-However it is very easy to download the latest images using the dialog shown above. To access it from the [Main Menu](/magarena/magarena/wiki/UIStartup), please click on the *Settings* option to open the Settings menu and then click on the *Download card images* option. Proxy settings can be updated in the Preferences dialog.
+However it is very easy to download the latest images using the dialog shown above. To access it from the [Main Menu](/magarena/magarena/wiki/Main-Menu-Screen), please click on the *Settings* option to open the Settings menu and then click on the *Download card images* option. Proxy settings can be updated in the Preferences dialog.
 
 ### Download Missing Images[](#Download_Missing_Images)
 
