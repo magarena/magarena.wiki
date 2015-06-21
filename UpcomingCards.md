@@ -29,6 +29,7 @@ Chimeric Coils
 Cleansing Beam
 Cloak of Confusion
 Compulsive Research
+Cover of Winter
 Cromat
 Crovax the Cursed
 Curse Artifact
@@ -61,8 +62,10 @@ Fylgja
 Gaea's Balance
 Gangrenous Zombies
 Gaseous Form
+Gelid Shackles
 Ghosts of the Innocent
 Giant Caterpillar
+Glacial Plating
 Glimpse the Future
 Gnat Miser
 Goblin Cadets
@@ -131,6 +134,8 @@ Rally the Righteous
 Razormane Masticore
 Relic Bind
 Rimebound Dead
+Rimefeather Owl
+Rimescale Dragon
 Ring of Immortals
 Ritual of the Returned
 Roar of Reclamation
@@ -142,6 +147,7 @@ Savaen Elves
 Scarab of the Unseen
 Scarwood Bandits
 Scourge of Fleets
+Scrying Sheets
 Seasinger
 Serpent Generator
 Sheltered Valley
