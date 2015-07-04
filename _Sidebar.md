@@ -8,7 +8,8 @@ Player Guide
 ---
 [[Keyboard shortcuts]]   
 [[Themes]]   
-[[Customizing Magarena]]
+[[Customizing Magarena]]  
+[[Translating Magarena]]
 
 **User Interface**   
 [[Main Menu Screen]]   
