@@ -19,6 +19,3 @@ private static final String _S2 ="<html>%s <b>%s</b> in %s.</html>";
 private static final String _S3 = "Illegal deck size for %s.";
 private static final String _S4 = "A minimum of %d cards is required.";
 ```
-
-When Magarena generates a new translation file or opens an existing file it uses reflection to automatically extract the values of all the ``_S`` fields from each class in the ``magic`` package.
-
