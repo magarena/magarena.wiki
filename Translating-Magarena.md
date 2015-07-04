@@ -10,7 +10,7 @@ For the translation mechanism to work it requires following a simple convention 
 4. Where appropriate use the ``@StringContext`` annotation to better convey the meaning of a string to the translator. This will appear as a comment in the translation file.
 
 _Example_ 
-```
+```java
  // translatable strings
 private static final String _S1 = "Deck";
 @StringContext(eg="Memnite is illegal in Standard.")
