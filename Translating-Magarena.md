@@ -19,11 +19,11 @@ Using your preferred text editor, simply replace the English words or phrases af
 1034062502 = Fechar menu
 ```
 
-#### Translation file
-##### Encoding
+### Translation file
+#### Encoding
 **It is very important that the file is encoded as** ``UTF-8 without BOM``. Magarena will automatically do this for you when it creates the file. However because you will be editing the file using your preferred text editor, on saving your changes it is possible that an old or badly behaved editor will change the file to a different encoding. If this happens then Magarena will not be able to load the translation file. 
 
-##### Format
+#### Format
 ```
 4209253986 = ▫Migrate data from an existing installation of Magarena.
 ```
@@ -70,7 +70,7 @@ It may be difficult to work out the translation for some text. In these cases th
 
 ---    
        
-## Developer Guide
+### Developer Guide
 For the translation mechanism to work it requires following a simple convention for each class as described below (commit [5b48046](https://github.com/magarena/magarena/commit/5b48046210e606cd94729ba6e62583267d9be631) demonstrates the process).
 
 1. Replace string concatenation (ie. using +) with the placeholder format - ``String.format(<string>, <args>..)``. This is generally considered good practice anyway and produces more readable code.
