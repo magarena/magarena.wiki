@@ -21,7 +21,7 @@ Simply replace the English words or phrases after the ``=`` sign with the requir
 ```
 
 #### The translation file
-
+tbd
 
 #### Creating a new translation
 1. Open the the Preferences dialog from the Settings menu.
