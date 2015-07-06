@@ -45,7 +45,7 @@ It may be difficult to work out the translation for some text. In these cases th
 0256104689 = ▫%s (%d cards, %d%%)
 ```
 
-#### Creating a new translation
+### Creating a new translation
 1. Open the the Preferences dialog from the Settings menu.
 2. On the General tab, click the button next to the User Interface language setting.
 3. From the popup menu, click _New Translation_.
