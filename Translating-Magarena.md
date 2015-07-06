@@ -10,7 +10,7 @@ Here are a few lines taken from a newly created translation file (see [creating 
 2150973105 = ▫Shortcut key: F11
 1034062502 = ▫Close menu
 ```
-And here are the same entries translated into Portuguese -
+Simply replace the English words or phrases after the ``=`` sign with the required translation. For example, here are the same entries translated into Portuguese -
 ```
 4209253986 = Importar dados de uma instalação pré-existente do Magarena.
 3937389802 = Baixar as imagens das cartas
