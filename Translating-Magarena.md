@@ -48,11 +48,18 @@ It may be difficult to work out the translation for some text. In these cases th
 ---
 
 ### Creating a new translation
-1. Open the the Preferences dialog from the Settings menu.
+1. Open the Preferences dialog from the Settings menu.
 2. On the General tab, click the button next to the User Interface language setting.
 3. From the popup menu, click _New Translation_.
 4. Enter the name of the translation file, for example _français_.
 5. Magarena will create a file, ``français.txt`` in the ``Magarena\translations`` folder and ask the operating system to open it using the default text editor.
+
+### Editing an existing translation file
+1. Open the Preferences dialog from the Settings menu.
+2. On the General tab, select the required translation from the drop-down list.
+3. Click the elipsis button on the right to display a popup menu.
+4. Select the _Edit_ option.
+5. Magarena will ask ask the operating system to open the translation file using the default text editor. First though, it will synchronize the contents of the file with the latest UI, adding any new entries to the top of the file above the existing translations. 
 
 ---    
        
