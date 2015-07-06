@@ -70,7 +70,7 @@ It may be difficult to work out the translation for some text. In these cases th
 
 ---    
        
-## Developers
+## Developer Guide
 For the translation mechanism to work it requires following a simple convention for each class as described below (commit [5b48046](https://github.com/magarena/magarena/commit/5b48046210e606cd94729ba6e62583267d9be631) demonstrates the process).
 
 1. Replace string concatenation (ie. using +) with the placeholder format - ``String.format(<string>, <args>..)``. This is generally considered good practice anyway and produces more readable code.
