@@ -30,6 +30,8 @@ Using your preferred text editor, simply replace the English words or phrases af
 ```
 Each line in the file consists of a 10-digit number followed by an ``=`` sign and ending with a word or phrase. Only the text after the ``=`` sign should be changed.
 
+The small square ``▫`` prefix character has no meaning other than as a visual aid to help identify untranslated text both in the file and in the user interface itself. It should be removed when updating with the translation.
+
 
 
 
