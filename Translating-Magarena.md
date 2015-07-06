@@ -1,5 +1,10 @@
 ## Translators
-TBD
+### Creating a new translation
+1. Open the the Preferences dialog from the Settings menu.
+2. On the General tab, click the button next to the User Interface language setting.
+3. From the popup menu, click _New Translation_.
+4. Enter the name of the translation file, for example _français_.
+5. Magarena will create a file, ``français.txt`` in the ``Magarena\translations`` folder and ask the operating system to open it using the default text editor.
 
 ## Developers
 For the translation mechanism to work it requires following a simple convention for each class as described below (commit [5b48046](https://github.com/magarena/magarena/commit/5b48046210e606cd94729ba6e62583267d9be631) demonstrates the process).
