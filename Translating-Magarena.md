@@ -20,6 +20,9 @@ Simply replace the English words or phrases after the ``=`` sign with the requir
 1034062502 = Fechar menu
 ```
 
+#### The translation file
+
+
 #### Creating a new translation
 1. Open the the Preferences dialog from the Settings menu.
 2. On the General tab, click the button next to the User Interface language setting.
