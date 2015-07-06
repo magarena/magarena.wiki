@@ -25,7 +25,13 @@ Using your preferred text editor, simply replace the English words or phrases af
 **It is very important that the file is encoded as** ``UTF-8 without BOM``. Magarena will automatically do this for you when it creates the file. However because you will be editing the file using your preferred text editor, on saving your changes it is possible that an old or badly behaved editor will change the file to a different encoding. If this happens then Magarena will not be able to load the translation file. 
 
 ##### Format
-tbd
+```
+4209253986 = ▫Migrate data from an existing installation of Magarena.
+```
+Each line in the file consists of a 10-digit number followed by an ``=`` sign and ending with a word or phrase. Only the text after the ``=`` sign should be changed.
+
+
+
 
 #### Creating a new translation
 1. Open the the Preferences dialog from the Settings menu.
