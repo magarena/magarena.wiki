@@ -44,6 +44,7 @@ It may be difficult to work out the translation for some text. In these cases th
 # 256104689 eg. Creatures (28 cards, 46%)
 0256104689 = ▫%s (%d cards, %d%%)
 ```
+Please note, **there is no need to translate these comment lines**, they are there for guidance only and are not displayed in the UI.
 
 ---
 
