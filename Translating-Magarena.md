@@ -41,10 +41,13 @@ The following characters are place-holders and should be left as-is, although it
 
 It may be difficult to work out the translation for some text. In these cases there will usually be a comment on the preceeding line that attempts to convey the meaning. A line is considered a comment if it starts with a ``#`` character. For example -
 ```
-# 256104689 eg. Creatures (28 cards, 46%)
+# 0256104689 eg. Creatures (28 cards, 46%)
 0256104689 = ▫%s (%d cards, %d%%)
+
+# 3864448769 eg. {f} will be replaced by an icon.
+3864448769 = ▫Click {f} or Space to pass.
 ```
-Please note, **there is no need to translate these comment lines**, they are there for guidance only and are not displayed in the UI.
+**Please do not translate these comment lines** as they are automatically generated each time the file is opened from Magarena. They are there for guidance only and are not displayed in the UI.
 
 ---
 
