@@ -63,7 +63,7 @@ It may be difficult to work out the translation for some text. In these cases th
 2. On the General tab, select the required translation from the drop-down list.
 3. Click the elipsis button on the right to display a popup menu.
 4. Select the _Edit_ option.
-5. Magarena will ask ask the operating system to open the translation file using the default text editor. First though, it will synchronize the contents of the file with the latest UI, adding any new entries to the top of the file above the existing translations. 
+5. Magarena will ask ask the operating system to open the translation file using the default text editor. **First though, it will synchronize the contents of the file with the latest UI**, adding any new entries to the top of the file above the existing translations. 
 6. Note, any changes you make to the translation file will be not be reflected in the UI until you restart Magarena.
 
 ### Using a translation
