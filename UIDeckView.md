@@ -3,7 +3,7 @@ Deck View[](#Deck_View)
 
 This is the place to have a look at your deck and that of your opponent before you start a match.
 
-[[screenshots/deckviewNew.jpg]]
+[[screenshots/duel-decks.png]]
 
 In the middle you see a list of cards in your deck. You can switch between viewing your deck and the AI's deck by using the tabs at the top. It's possible to sort the list by clicking on a column header.
 
