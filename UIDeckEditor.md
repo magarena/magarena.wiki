@@ -1,7 +1,7 @@
 Deck Editor[](#Deck_Editor)
 ===========================
 
-[[screenshots/2014-deck-editor.jpg]]
+[[screenshots/deckeditor.jpg]]
 
 The list of cards you see on the right side of the screen is divided between the card pool (top) and your deck (at the bottom). Above that are multiple filters to narrow down your search. The text search uses the name, type, subtype and the full card text, so you can even search for certain abilities.
 
