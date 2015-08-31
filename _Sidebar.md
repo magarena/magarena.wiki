@@ -21,7 +21,6 @@ Player Guide
 [[Card Script Viewer|UICardScriptViewer]]   
 [[Download images|UIDownloadImages]]   
 [[Preferences|UIPreferences]]   
-[[Menu bar|UIMenu]]
 
 Scripting Guide
 ---
