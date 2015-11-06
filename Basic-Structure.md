@@ -73,10 +73,10 @@ timing=main
 oracle=Ninjutsu {2}{U}{U}. Whenever Higure, the Still Wind deals combat damage to a player, you may search your library for a Ninja card, reveal it, and put it into your hand. If you do, shuffle your library. {2}: Target Ninja creature can't be blocked this turn.
 ```
 
-Enchantments[](#Enchantments)
+Auras[](#Auras)
 =============================
 
-Enchantments use the enchant property followed by two parameters:
+Auras use the enchant property followed by two parameters:
 
 target picker (used by the AI to choose an appropriate target)
 
@@ -127,7 +127,7 @@ target choice
 -   pos enchantment
 -   neg enchantment
 
-An example of an enchantment card script:
+An example of an aura card script:
 
 ```
 name=Boar Umbra
