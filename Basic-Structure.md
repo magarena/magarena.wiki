@@ -52,9 +52,8 @@ Supported abilities: [[List of Abilities]] has a list of available abilities.
 * **given\_subtype** - Grants additional subtypes to the "attached" card  
 * **given\_color** - Grants additional color to the "attached" card  
 For example Angelic Armaments has "`given_color=w`"
-* **timing** - Used by the AI.
+* **timing** - Used by the AI. Possible values are found here [[Table of Timings]] (mandatory)
 * **oracle** - The oracle text for the card as per Gatherer. Is used to display the card text in the Card Explorer
-Possible values are found here [[Table of Timings]] (mandatory)
 
 Another example of a card script:
 
