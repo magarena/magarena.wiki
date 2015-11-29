@@ -1,8 +1,6 @@
 [[screenshots/downloadImages.jpg]]
 
-The [[downloaded zip file|Getting Started]] does not contain any card images since it would be far too big - at the time of writing you can browse over 15,000 cards in the [[Card Explorer|UICardExplorer]], approximately 1.5 gigabytes worth of images.
-
-However it is very easy to download the latest images using the dialog shown above. To access it from the [Main Menu](/magarena/magarena/wiki/Main-Menu-Screen), please click on the *Settings* option to open the Settings menu and then click on the *Download card images* option. Proxy settings can be updated in the Preferences dialog.
+This dialog is used to keep your image collection up-to-date. It can be opened via the _Main Menu -> Settings_ menu or by clicking on the _Download missing card images_ alert button (if displayed on the main menu screen).
 
 ### Download Missing Images[](#Download_Missing_Images)
 
