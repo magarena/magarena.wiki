@@ -6,7 +6,7 @@ When you open the dialog there will a short delay while Magarena scans for the n
 
 It can take a while to download a large number of images so you can run the download in the background by clicking on the ``Run in background`` button which will hide the dialog while you continue to explore Magarena. You can also cancel the download at any time and continue at a later date if required.
 
-Should an image download fail then it will be logged and displayed in the dialog (eg. see screen shot above). Normally re-running the download should resolve any time-out issues.
+Should an image download fail then it will be logged and displayed in the dialog. Normally re-running the download should resolve any time-out issues.
 
 ### Using your own custom images
 By default card images are stored in the ``<installation>/Magarena/images`` folder but you can change this location using ``Images folder`` setting. Within the ``images`` folder Magarena creates the ``cards`` and ``tokens`` sub-folders and it is to these two directories that images are saved.
