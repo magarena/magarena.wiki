@@ -20,7 +20,7 @@ Player Guide
 [[Game screen|UIGameView]]   
 [[Card Explorer|UICardExplorer]]   
 [[Card Script Viewer|UICardScriptViewer]]   
-[[Download images|UIDownloadImages]]   
+[[Download images|Download-images]]   
 [[Preferences|UIPreferences]]   
 
 Scripting Guide
