@@ -1,1 +1,2 @@
+[[screenshots/mulligan-screen.jpg]]
 A mulligan is an optional process by which any player may attempt to draw a superior hand before starting the game. Magarena uses the "Vancouver" mulligan process in which the player draws one fewer card in each new hand, and if the player keeps a hand with fewer cards than their starting hand size, that player may scry 1 once all mulligans are completed.
