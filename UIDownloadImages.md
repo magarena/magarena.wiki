@@ -1,4 +1,4 @@
-[[screenshots/downloadImages.jpg]]
+[[screenshots/download-dialog.jpg]]
 
 This dialog is used to keep your image collection up-to-date. It can be opened via the ``Main Menu -> Settings`` menu or by clicking on the ``Download missing card images`` alert button (if displayed on the main menu screen).
 
