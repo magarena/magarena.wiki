@@ -9,6 +9,6 @@ It can take a while to download a large number of images so you can run the down
 Should an image download fail then it will be logged and displayed in the dialog (eg. see screen shot above). Normally re-running the download should resolve any time-out issues.
 
 ### Using your own custom images
-By default card images are stored in the ``<installation>/Magarena/images`` folder. You can change this location from the preferences dialog. Within the ``images`` folder Magarena creates the ``cards`` and ``tokens`` sub-folders and it is to these two directories that images are saved.
+By default card images are stored in the ``<installation>/Magarena/images`` folder but you can change this location using ``Images folder`` setting. Within the ``images`` folder Magarena creates the ``cards`` and ``tokens`` sub-folders and it is to these two directories that images are saved.
 
 You can also manually create a ``custom`` sub-folder if you have images which you would prefer to use instead of the default as chosen by Magarena. Simply copy any images into the ``custom`` folder and Magarena will use these instead.
