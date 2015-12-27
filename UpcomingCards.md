@@ -3,6 +3,7 @@ Ancient Kavu
 Aura Flux
 Barbed Foliage
 Barrage of Boulders
+Bearer of the Heavens
 Blazing Blade Askari
 Bogbrew Witch
 Bubbling Cauldron
@@ -15,6 +16,7 @@ Chain of Vapor
 Cleric of the Forward Order
 Clever Impersonator
 Corrosive Gale
+Crazed Armodon
 Darksteel Reactor
 Daxos's Torment
 Diligent Farmhand
@@ -36,6 +38,7 @@ Helix Pinnacle
 Ignoble Soldier
 Junk Diver
 Kalastria Healer
+Lavaclaw Reaches
 Lava Runner
 Lightning Shrieker
 Lurking Jackals
@@ -45,6 +48,7 @@ Magnetic Mine
 Masterwork of Ingenuity
 Mercurial Pretender
 Minion Reflector
+Mogg Cannon
 Moonlight Geist
 Myr Retriever
 Noxious Revival
@@ -53,6 +57,7 @@ Panacea
 Pardic Firecat
 Poisonbelly Ogre
 Predatory Nightstalker
+Puffer Extract
 Quiet Contemplation
 Raging Spirit
 Retreat to Hagra
@@ -76,6 +81,7 @@ Sylvan Hierophant
 Syphon Soul
 Tangle
 Undead Servant
+Unwilling Recruit
 Urborg Phantom
 Vampire's Bite
 Vesuva
