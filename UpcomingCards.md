@@ -19,6 +19,7 @@ Cursed Monstrosity
 Daru Warchief
 Defense Grid
 Derelor
+Desolation Twin
 Dragonlord's Servant
 Dragonspeaker Shaman
 Drake Familiar
@@ -49,6 +50,7 @@ Jace's Sanctum
 Jade Leech
 Jet Medallion
 Kataki, War's Wage
+Kinscaer Harpoonist
 Krosan Drover
 Krosan Warchief
 Lodestone Golem
@@ -77,6 +79,7 @@ Thalia, Guardian of Thraben
 Thing from the Deep
 Thorn of Amethyst
 Thornscape Familiar
+Thundercloud Elemental
 Thundering Wurm
 Thunderscape Familiar
 Treacherous Vampire
