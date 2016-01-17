@@ -13,4 +13,4 @@ In the deck generator, to determine if a land is suitable for your deck, the sum
 
 Take for instance Vivid Crag : `w1u1b1r3g1`. This land will only be included in decks that contain red and at least two other colors.
 
-Care must be taken for lands that can produce more than two colors of mana. Having a value of 3 e.g. `w3u3b3r3g3` or `w3u3b3`, will make that land be considered for dual-color decks (as the total of any two colors will be over 5). These will not always be the appropriate choice, as lands that can produce any color regularly have a more severe drawback than those that produce two colors, and lands that can produce three colors will be considered for dual-colored decks.
+Care must be taken for lands that can produce more than two colors of mana. Having a value of 3 e.g. `w3u3b3r3g3` or `w3u3b3`, will make that land be considered for dual-color decks (as the total of any two colors will be over 5). These will not always be the appropriate choice, as lands that can produce any color regularly have a more severe drawback than those that produce two colors, and lands that can produce three colors are not the optimal choice for dual-colored decks.
