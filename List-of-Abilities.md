@@ -169,7 +169,7 @@ Ability Words are not used in Magarena (eg, Chroma, Morbid, Heroic). They only s
 -   Cast SN only `<condition>`
 -   Cast SN with AI only `<condition>` \# Mainly for effects that target a player but effect a permanent/battlefield. \# _MUST_ be the first ability listed for correct function.
 -   `[Equipped|Enchanted]` creature `(has)` `<ability>`.
--   `[Equipped|Enchanted]` creature gets `<pt change>` `(and (has) `<ability>` (and `<ability>`...))`.
+-   `[Equipped|Enchanted]` creature gets `<pt change>` `(and (has) <ability> (and <ability>...))`.
 -   If a spell or ability an opponent controls causes you to discard SN, put it onto the battlefield instead of putting it into your graveyard.
 -   If SN would be put into a graveyard from anywhere, reveal SN and shuffle it into its owner's library instead.
 -   Loyalty `<n>`
