@@ -12,7 +12,6 @@ Keywords[](#Keywords)
 -   `<color>` = a color type, eg 'Red', 'Green'
 -   `<ability>` = an Ability
 -   `<effect>` = an Effect, see [[List of Effects]] for a list of available effects.
--   `<condition>` = a Condition, see [[List of Conditions]] for a list of available conditions.
 -   `<pt change>` = a change in power and/or toughness, eg '+1/+1', '-2/-2' or '+3/-1'
 -   `<cost>` = any cost, see [[List of Costs]] for a list of all extra costs available.
 -   `<mana cost>` = a mana cost, eg '{2}{G}{G}', '{1}{G/W}'
@@ -49,6 +48,7 @@ Other Keywords[](#Other_Keywords)
 
 -   Affinity for `[<type>|<subtype>]`
 -   Annihilator
+-   Awaken `<n>` `<cost>`
 -   `<subtype>`cycling `<mana cost>`
 -   Battle cry
 -   Bloodthirst `<n>`
@@ -61,6 +61,7 @@ Other Keywords[](#Other_Keywords)
 -   Cumulative upkeep `<mana cost>`
 -   Cycling `<mana cost>`
 -   Dash `<mana cost>`
+-   Devoid
 -   Devour `<n>`
 -   Echo `<mana cost>`
 -   Entwine `<mana cost>`
@@ -76,6 +77,7 @@ Other Keywords[](#Other_Keywords)
 -   Graft `<n>`
 -   Horsemanship
 -   Infect
+-   Ingest
 -   Kicker `<mana cost>`
 -   Level up `<mana cost>` `<n>` - n used by AI, Max Level
 -   Living weapon
@@ -90,6 +92,7 @@ Other Keywords[](#Other_Keywords)
 -   Prowess
 -   Rampage `<n>`
 -   Reinforce `<n>` - `<mana cost>`
+-   Renown `<n>`
 -   Replicate `<mana cost>`
 -   Retrace
 -   Scavenge `<mana cost>`
@@ -99,6 +102,7 @@ Other Keywords[](#Other_Keywords)
 -   Soulshift `<n>`
 -   Split Second
 -   Storm
+-   Surge `<mana cost>`
 -   Totem armor
 -   Transmute `<mana cost>`
 -   Undying
@@ -152,6 +156,8 @@ Ability Words are not used in Magarena (eg, Chroma, Morbid, Heroic). They only s
 -   As SN enters the battlefield, you may pay 2 life. If you don't, SN enters the battlefield tapped. \#Could be extended to 'As SN enters the battlefield, `(you may)` `(pay)` `<cost>`. If you don't, `<effect>`
 -   As long as `<condition>`, SN `[(gets <pt change>)|(and) has <ability>]`.
 -   At the beginning of combat on your turn, `<effect>`
+-   At the beginning of each player's end step, `<effect>`
+-   At the beginning of each opponent's upkeep, `<effect>`
 -   At the beginning of each other player's draw step, `<effect>`
 -   At the beginning of each upkeep, `<effect>`
 -   At the beginning of the end step, `<effect>`
@@ -171,6 +177,7 @@ Ability Words are not used in Magarena (eg, Chroma, Morbid, Heroic). They only s
 -   `(other)` `<chosen>` get`(s)` `<pt change>`
 -   `(other)` `<chosen>` `[have|has]` `<ability>`
 -   `(other)` `<chosen>` can't `<ability>` #The ability here must begin with `can't`
+-   Prevent all (combat damage|noncombat damage|damage) that would be dealt to `<group>`
 -   Sacrifice SN: Add `<mana>` to your mana pool.
 -   SN enters the battlefield tapped unless you control a`(n)` `<subtype>` or a`(n)` `<subtype>`.
 -   SN enters the battlefield tapped unless you control two or fewer other lands.
@@ -180,9 +187,10 @@ Ability Words are not used in Magarena (eg, Chroma, Morbid, Heroic). They only s
 -   SN's power and toughness are each equal to the number of `<group>`
 -   SN's power is equal to number of `<group>`
 -   SN's toughness is equal to the number of `<group>`
+-   When SN becomes renowned, `<effect>`
 -   When SN becomes the target of a spell or ability, sacrifice it.
 -   When SN dies, `<effect>`
--   When SN enters the battlefield, `(if it was kicked,)` `<effect>`
+-   When SN enters the battlefield, `(if it was kicked,)|(if its surge cost was paid,)` `<effect>`
 -   When SN exploits a creature, `<effect>`
 -   When SN is put into a graveyard from anywhere, its owner shuffles his or her graveyard into his or her library.
 -   When SN is put into a graveyard from anywhere, shuffle it into its owner's library.
@@ -194,7 +202,11 @@ Ability Words are not used in Magarena (eg, Chroma, Morbid, Heroic). They only s
 -   When `<choice>` becomes the target of a`(n)` `[spell|ability]`, `<effect>`
 -   When `<choice>` deals damage to you, `<effect>`
 -   When `<choice>` deals combat damage to an opponent, `<effect>`
+-   When `<condition>`, `<effect>`
+-   When you cast SN, `<effect>`
 -   Whenever a`(n)` `<choice>` attacks, `<effect>`
+-   Whenever a`(n)` `<choice>` attacks alone, `<effect>`
+-   Whenever a`(n)` `<choice>` attacks and isn't blocked, `<effect>`
 -   Whenever a`(n)` `<choice>` attacks or blocks, `<effect>`
 -   Whenever a`(n)` `<choice>` attacks you, `<effect>`
 -   Whenever a`(n)` `<choice>` becomes tapped, `<effect>`
@@ -204,17 +216,21 @@ Ability Words are not used in Magarena (eg, Chroma, Morbid, Heroic). They only s
 -   Whenever a`(n)` `(other)` `<choice>` is put into a graveyard from the battlefield, `<effect>`
 -   Whenever a player casts a`(n)` `<choice>` spell, `<effect>`
 -   Whenever a player draws a card, `<effect>`
+-   Whenever (a player|an opponent) discards a card, `<effect>`
 -   Whenever an opponent draws a card, `<effect>`
 -   Whenever another `<choice>` dies, `<effect>`
 -   Whenever another `<choice>` enters the battlefield `(under your control)`, `<effect>`
 -   Whenever another `<choice>` is put into a graveyard from the battlefield, `<effect>`
+-   Whenever `<choice>` is dealt damage, `<effect>`
 -   Whenever SN and at least two other creatures attack, `<effect>`
+-   Whenever SN enters the battlefield or attacks, `<effect>`
 -   Whenever SN attacks or blocks, `<effect>`
 -   Whenever SN attacks, `<effect>`
 -   Whenever SN becomes blocked by a creature, SN gets `<pt change>` until end of turn.
 -   Whenever SN becomes blocked, `<effect>`
 -   Whenever SN becomes blocked, it gets `<pt change>` until end of turn.
 -   Whenever SN becomes tapped, `<effect>`
+-   Whenever SN becomes the target of `<choice>`, `<effect>`
 -   Whenever SN becomes untapped, `<effect>`
 -   Whenever SN blocks or becomes blocked, `<effect>`
 -   Whenever SN blocks or becomes blocked by a `<choice>`, `<effect>`
