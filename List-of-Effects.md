@@ -19,16 +19,16 @@ Effects[](#Effects)
 -   At the beginning of each upkeep, if no spells were cast last turn, transform SN.
 -   At the beginning of each upkeep, if a player cast two or more spells last turn, transform SN.
 -   attach SN to `<choice>`.
--   Bolster <amount>.
--   `[<choice>|[Y|y]ou]` draw`(s)` `<amount>` card`(s)`.
+-   Bolster `<amount>`.
+-   `[<choice>|you]` draw`(s)` `<amount>` card`(s)`.
 -   `[<choice>|<group>]` gain`(s)` `<ability>` until end of turn.
 -   `[<choice>|<group>|SN]` get`(s)` `<pt change>` until end of turn.
--   `[<choice>|[Y|y]ou]` draw`(s)` `<amount>` card`(s)` `(, then discard(s) <amount> card(s).)`
--   `[Y|y]`ou draw `<amount>` card`(s)` and lose`(s)` `<n>` life.
+-   `[<choice>|you]` draw`(s)` `<amount>` card`(s)` `(, then discard(s) <amount> card(s).)`
+-    you draw `<amount>` card`(s)` and lose`(s)` `<n>` life.
 -   `[SN|<group>]` get`(s)` `<pt change>` and gain `<ability>` until end of turn.
--   `[Y|y]`ou gain `<n>` life.
--   `[Y|y]`ou lose `<n>` life.
--   `<choice> <ability>` this turn.
+-   you gain `<n>` life.
+-   you lose `<n>` life.
+-   `<choice>` `<ability>` this turn.
 -   `<choice>` becomes a`(n)` `<pt>` `<color>` `<subtype>` `<type>` with `<abilities>` until end of turn.
 -   `<choice>` discard`(s)` `<amount>` card`(s)` `(at random)`.
 -   `<choice>` doesn't untap during your next untap step.
@@ -98,7 +98,7 @@ Effects[](#Effects)
 -   search your library for `<choice>`, reveal `[it|that card]`, and put it into your hand. `[If you do,|Then]` shuffle your library.
 -   search your library for `<choice>[,| and]` and put `[it|that card]` into your graveyard. `[If you do,|Then]` shuffle your library.
 -   search your library for `<choice>[,| and]` and put it onto the battlefield `(tapped)``[. T|, t]`hen shuffle your library.
--   search your library for `<choice>[,| and]` reveal `[it,|that card.]` `(then)` `[S|s]`huffle your library`[, then| and]` put `[that|the]` card on top of it.
+-   search your library for `<choice>[,| and]` reveal `[it,|that card.]` `(then)` shuffle your library`[, then| and]` put `[that|the]` card on top of it.
 -   search your library for a card and put it into your hand. Then shuffle your library.
 -   search your library for up to `<n>` `<choice>` and put them `[onto the battlefield|into your hand]`. Then shuffle your library.
 -   SN `<ability>` this turn.
