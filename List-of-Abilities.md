@@ -190,7 +190,7 @@ Ability Words are not used in Magarena (eg, Chroma, Morbid, Heroic). They only s
 -   When SN becomes renowned, `<effect>`
 -   When SN becomes the target of a spell or ability, sacrifice it.
 -   When SN dies, `<effect>`
--   When SN enters the battlefield, `(if it was kicked,)|(if its surge cost was paid,)` `<effect>`
+-   When SN enters the battlefield, `([if it was kicked,]|[if its surge cost was paid,])` `<effect>`
 -   When SN exploits a creature, `<effect>`
 -   When SN is put into a graveyard from anywhere, its owner shuffles his or her graveyard into his or her library.
 -   When SN is put into a graveyard from anywhere, shuffle it into its owner's library.
@@ -216,7 +216,7 @@ Ability Words are not used in Magarena (eg, Chroma, Morbid, Heroic). They only s
 -   Whenever a`(n)` `(other)` `<choice>` is put into a graveyard from the battlefield, `<effect>`
 -   Whenever a player casts a`(n)` `<choice>` spell, `<effect>`
 -   Whenever a player draws a card, `<effect>`
--   Whenever (a player|an opponent) discards a card, `<effect>`
+-   Whenever `[a player|an opponent]` discards a card, `<effect>`
 -   Whenever an opponent draws a card, `<effect>`
 -   Whenever another `<choice>` dies, `<effect>`
 -   Whenever another `<choice>` enters the battlefield `(under your control)`, `<effect>`
