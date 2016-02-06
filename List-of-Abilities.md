@@ -165,7 +165,7 @@ Ability Words are not used in Magarena (eg, Chroma, Morbid, Heroic). They only s
 -   At the beginning of your draw step, `<effect>`
 -   At the beginning of your end step, `<effect>`
 -   At the beginning of your upkeep, `<effect>`
--   can't activate abilities
+-   `[can't activate abilities|it's abilities can't be activated]`
 -   Cast SN only `<condition>`
 -   Cast SN with AI only `<condition>` \# Mainly for effects that target a player but effect a permanent/battlefield. \# _MUST_ be the first ability listed for correct function.
 -   `[Equipped|Enchanted]` creature `(has)` `<ability>`.
