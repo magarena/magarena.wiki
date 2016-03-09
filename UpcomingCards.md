@@ -4,6 +4,7 @@ Abduction
 Alaborn Zealot
 Animate Wall
 Arachnus Web
+Blood Tribute
 Briar Shield
 Brink of Madness
 Burning Anger
@@ -12,9 +13,11 @@ Carapace
 Chamber of Manipulation
 Charisma
 Colossus of Akros
+Compelling Deterrence
 Consecrated by Blood
 Corpse Churn
 Crab Umbra
+Cruel Bargain
 Cryptborn Horror
 Crystallization
 Custodi Soulbinders
@@ -25,6 +28,8 @@ Dream Thrush
 Drooling Ogre
 Duct Crawler
 Dying Wail
+Earthlore
+Ebonblade Reaper
 Eldrazi Mimic
 Encase in Ice
 Extra Arms
@@ -42,6 +47,9 @@ Goblin Bangchuckers
 Grasp of the Hieromancer
 Grixis Illusionist
 Guan Yu, Sainted Warrior
+Havoc Festival
+Hellkite Hatchling
+Helm of Obedience
 Helm of Possession
 Hivis of the Scale
 Hunter's Ambush
@@ -59,11 +67,14 @@ Kithkin Mourncaller
 Kothophed, Soul Hoarder
 Kozilek's Pathfinder
 Krasis Incubation
+Krovikan Plague
 Last Laugh
 Liability
 Masked Gorgon
 Mina and Denn, Wildborn
 Mindswipe
+Mindwrack Demon
+Mirror Mockery
 Mirrorpool
 Moonbow Illusionist
 Mortuary
@@ -73,6 +84,7 @@ Oboro Envoy
 One with Nature
 Oni Possession
 Overseer of the Damned
+Paralyze
 Part the Waterveil
 Pattern of Rebirth
 Pendelhaven Elder
@@ -100,6 +112,7 @@ Sandskin
 Scrapheap
 Screams from Within
 Screeching Griffin
+Scytheclaw
 Sea Snidd
 Seedling Charm
 Shrewd Hatchling
@@ -122,21 +135,27 @@ Stamina
 Stoneforge Masterwork
 Sunbond
 Suppression Bonds
+Telemin Performance
 Thrull Retainer
 Tidal Visionary
 Tideshaper Mystic
+Tooth Collector
+Topplegeist
 Traveling Plague
 Treacherous Link
+Treefolk Mystic
 Triclopean Sight
 Unstable Frontier
 Urban Burgeoning
 Vampirism
 Venarian Gold
 Venomous Fangs
+Veteran's Voice
 Viridian Harvest
 Visions of Brutality
 Volition Reins
 Voracious Wurm
 Wellspring
 Whiteout
+Witch Hunt
 ~~~~
