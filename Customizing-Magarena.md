@@ -7,10 +7,7 @@ You can customize the following aspects of Magarena -
 ## Themes
 Themes let you change the look and feel of Magarena. This section describes the technical details of creating your own custom theme. For instructions on installing one of the many existing themes please see the [[Themes]] page.
 
-Themes are located in the `<install>/Magarena/mods` folder. There are two ways to place a theme in the `mods` folder...
-
--   a theme folder with a name ending with **`_`theme**
--   a theme zip file with a filename ending with **`_`theme.zip**
+Themes are located in the `<install>/Magarena/themes` folder either as a zip file or extracted folder. The name of the zip/folder is displayed to the user in settings.
 
 The theme folder or zip file contains a file called `theme.properties` and any number of image files. The properties file contains all information about the theme. Check out one of the [existing themes](https://github.com/magarena/magarena/wiki/Themes#more-themes) to see an example.
 
@@ -120,5 +117,5 @@ Notice that user created deck files can have any number of cards. When the card 
 Cubes[](#Cubes)
 ---------------
 
-It is possible to define custom card cubes next to the default cubes. To define a custom card cube, create a text file with a filename ending with **`_`cube.txt** in the mods folder. A cube file contains one card name per line for all cards in the cube. The [legacy](http://magarena.googlecode.com/hg/release/Magarena/mods/legacy_cube.txt) cube contains all cards. When creating a new duel, you can select the cube used to generate the decks.
+It is possible to define custom card cubes next to the default cubes. To define a custom card cube, create a text file with a filename ending with **`_`cube.txt** in the ``mods`` folder. A cube file contains one card name per line for all cards in the cube. The [legacy](http://magarena.googlecode.com/hg/release/Magarena/mods/legacy_cube.txt) cube contains all cards. When creating a new duel, you can select the cube used to generate the decks.
 
