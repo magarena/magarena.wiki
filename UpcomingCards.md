@@ -1,5 +1,6 @@
 ~~~~
 Abduction
+Academy Raider
 Ætherplasm
 Alaborn Zealot
 Animate Wall
@@ -24,6 +25,7 @@ Custodi Soulbinders
 Cytoplast Manipulator
 Devout Harpist
 Dimensional Infiltrator
+Dragonscale General
 Dream Thrush
 Drooling Ogre
 Duct Crawler
@@ -32,6 +34,7 @@ Earthlore
 Ebonblade Reaper
 Eldrazi Mimic
 Encase in Ice
+Endbringer
 Extra Arms
 Fathom Feeder
 Favorable Destiny
@@ -70,6 +73,7 @@ Krasis Incubation
 Krovikan Plague
 Last Laugh
 Liability
+Map the Wastes
 Masked Gorgon
 Mina and Denn, Wildborn
 Mindswipe
@@ -134,6 +138,7 @@ Spire Serpent
 Stamina
 Stoneforge Masterwork
 Sunbond
+Sunbringer's Touch
 Suppression Bonds
 Telemin Performance
 Thrull Retainer
@@ -155,6 +160,7 @@ Viridian Harvest
 Visions of Brutality
 Volition Reins
 Voracious Wurm
+Walker of the Wastes
 Wellspring
 Whiteout
 Witch Hunt
