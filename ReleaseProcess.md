@@ -47,4 +47,4 @@ Procedure[](#Procedure)
 
 10. (Optional) Merge release changed back to master and delete release branch
 
-11. (Optional but helpful!) bump to next version (eg. see [213e6f10c](https://github.com/magarena/magarena/commit/213e6f10c948fb0e28e052bc5176768d9c842a7e)).
+11. (Optional but helpful!) bump source code to next version (eg. see [213e6f10c](https://github.com/magarena/magarena/commit/213e6f10c948fb0e28e052bc5176768d9c842a7e)) and add next version milestone in GitHub issues with expected release date.
