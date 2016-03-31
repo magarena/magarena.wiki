@@ -1,167 +1,172 @@
 ~~~~
-Abduction
-Academy Raider
-Ætherplasm
-Alaborn Zealot
-Animate Wall
-Arachnus Web
-Blood Tribute
-Briar Shield
-Brink of Madness
-Burning Anger
-Call of the Full Moon
-Carapace
-Chamber of Manipulation
-Charisma
-Colossus of Akros
-Compelling Deterrence
-Consecrated by Blood
-Corpse Churn
-Crab Umbra
-Cruel Bargain
-Cryptborn Horror
-Crystallization
-Custodi Soulbinders
-Cytoplast Manipulator
-Devout Harpist
-Dimensional Infiltrator
-Dragonscale General
-Dream Thrush
-Drooling Ogre
-Duct Crawler
-Dying Wail
-Earthlore
-Ebonblade Reaper
-Eldrazi Mimic
-Encase in Ice
-Endbringer
-Extra Arms
-Fathom Feeder
-Favorable Destiny
-Festering Wound
-Field of Reality
-Fractured Loyalty
-Ghostly Possession
-Gigantiform
-Glade Watcher
-Glaring Aegis
-Glistening Oil
-Goblin Bangchuckers
-Grasp of the Hieromancer
-Grixis Illusionist
-Guan Yu, Sainted Warrior
-Havoc Festival
-Hellkite Hatchling
-Helm of Obedience
-Helm of Possession
-Hivis of the Scale
-Hunter's Ambush
-Ice Cage
-Ignition Team
-Immobilizer Eldrazi
-Incendiary
-Infectious Bloodlust
-Infernal Scarring
-Inviolability
-Isolation Zone
-Jinxed Ring
-Kazuul's Toll Collector
-Kithkin Mourncaller
-Kothophed, Soul Hoarder
-Kozilek's Pathfinder
-Krasis Incubation
-Krovikan Plague
-Last Laugh
-Liability
-Map the Wastes
-Masked Gorgon
-Mina and Denn, Wildborn
-Mindswipe
-Mindwrack Demon
-Mirror Mockery
-Mirrorpool
-Moonbow Illusionist
-Mortuary
-Mystic Compass
-Mystic Meditation
-Oboro Envoy
-One with Nature
-Oni Possession
-Overseer of the Damned
-Paralyze
-Part the Waterveil
-Pattern of Rebirth
-Pendelhaven Elder
-Pendrell Flux
-Piety Charm
-Pillar of War
-Planar Collapse
-Planar Outburst
-Polluted Bonds
-Predatory Urge
-Pretender's Claim
-Prison Barricade
-Private Research
-Quicksilver Dagger
-Realm Seekers
-Reaver Drone
-Reduce in Stature
-Reef Shaman
-Righteous Indignation
-Rivalry
-Roots
-Runner's Bane
-Sabertooth Alley Cat
-Sandskin
-Scrapheap
-Screams from Within
-Screeching Griffin
-Scytheclaw
-Sea Snidd
-Seedling Charm
-Shrewd Hatchling
-Sigil of the New Dawn
-Singing Bell Strike
-Sinstriker's Will
-Sire of Stagnation
-Sisay's Ingenuity
-Sleeping Potion
-Song of the Dryads
-Soul Kiss
-Sower of Temptation
-Spectral Cloak
-Spectral Prison
-Spell Rupture
-Spell Syphon
-Spin Engine
-Spire Serpent
-Stamina
-Stoneforge Masterwork
-Sunbond
-Sunbringer's Touch
-Suppression Bonds
-Telemin Performance
-Thrull Retainer
-Tidal Visionary
-Tideshaper Mystic
-Tooth Collector
-Topplegeist
-Traveling Plague
-Treacherous Link
-Treefolk Mystic
-Triclopean Sight
-Unstable Frontier
-Urban Burgeoning
-Vampirism
-Venarian Gold
-Venomous Fangs
-Veteran's Voice
-Viridian Harvest
-Visions of Brutality
-Volition Reins
-Voracious Wurm
-Walker of the Wastes
-Wellspring
-Whiteout
-Witch Hunt
+Aim High
+Alms of the Vein
+Always Watching
+Ancient of the Equinox
+Angelic Purge
+Angel of Deliverance
+Anguished Unmaking
+Apothecary Geist
+Autumnal Gloom
+Behind the Scenes
+Biting Rain
+Bloodmad Vampire
+Branded Howler
+Breakneck Rider
+Broken Concentration
+Bygone Bishop
+Byway Courier
+Call the Bloodline
+Cathar's Companion
+Chaplain's Blessing
+Clip Wings
+Confirm Suspicions
+Convicted Killer
+Crow of Dark Tidings
+Cryptolith Rite
+Dance with Devils
+Dauntless Cathar
+Deathcap Cultivator
+Deny Existence
+Descend upon the Sinful
+Devilthorn Fox
+Diregraf Colossus
+Drogskol Cavalry
+Drownyard Explorers
+Drownyard Temple
+Drunau Corpse Trawler
+Elusive Tormentor
+Ember-Eye Wolf
+Emissary of the Sleepless
+Epitaph Golem
+Ethereal Guidance
+Explosive Apparatus
+Farbog Revenant
+Fearsome Temper
+Flameheart Werewolf
+Forsaken Sanctuary
+Foul Orchard
+Furtive Homunculus
+Geralf's Masterpiece
+Ghoulcaller's Accomplice
+Ghoulsteed
+Gibbering Fiend
+Gisa's Bidding
+Gone Missing
+Grotesque Mutation
+Hanweir Militia Captain
+Haunted Cloak
+Heir of Falkenrath
+Heir to the Night
+Highland Lake
+Hinterland Logger
+Howlpack Resurgence
+Howlpack Wolf
+Hulking Devil
+Humble the Brute
+Incited Rabble
+Incorrigible Youths
+Indulgent Aristocrat
+Inexorable Blob
+Inquisitor's Ox
+Insidious Mist
+Inspiring Captain
+Intrepid Provisioner
+Invocation of Saint Traft
+Jace's Scrutiny
+Just the Wind
+Kessig Dire Swine
+Kessig Forgemaster
+Lambholt Butcher
+Lambholt Pacifist
+Lamplighter of Selhoff
+Magnifying Glass
+Malevolent Whispers
+Manic Scribe
+Markov Dreadknight
+Merciless Resolve
+Militant Inquisitor
+Moldgraf Scavenger
+Moorland Drifter
+Murderer's Axe
+Murderous Compulsion
+Nahiri's Machinations
+Nearheath Chaplain
+Neck Breaker
+Nephalia Moondrakes
+Niblis of Dusk
+Obsessive Skinner
+Olivia's Bloodsworn
+One of the Pack
+Open the Armory
+Pale Rider of Trostad
+Paranoid Parish-Blade
+Pious Evangel
+Press for Answers
+Pyre Hound
+Quilled Wolf
+Rancid Rats
+Ravenous Bloodseeker
+Reaper of Flight Moonsilver
+Reduce to Ashes
+Rise from the Tides
+Root Out
+Rottenheart Ghoul
+Runaway Carriage
+Rush of Adrenaline
+Sanguinary Mage
+Sanitarium Skeleton
+Scourge Wolf
+Seagraf Skaab
+Senseless Rage
+Shamble Back
+Shard of Broken Glass
+Sigarda, Heron's Grace
+Silent Observer
+Silverfur Partisan
+Silverstrike
+Sinister Concoction
+Skeleton Key
+Sleep Paralysis
+Solitary Hunter
+Soul Swallower
+Spectral Shepherd
+Spiteful Motives
+Stallion of Ashmouth
+Stensia Masquerade
+Stern Constable
+Stitched Mangler
+Stitchwing Skaab
+Stoic Builder
+Stone Quarry
+Stonewing Antagonizer
+Stormrider Spirit
+Strength of Arms
+Stromkirk Mentor
+Survive the Night
+Tamiyo's Journal
+Thalia's Lieutenant
+Thornhide Wolves
+Thraben Gargoyle
+Thraben Inspector
+Timber Shredder
+Town Gossipmonger
+Trail of Evidence
+Twins of Maurer Estate
+Ulrich's Kindred
+Ulvenwald Hydra
+Uncaged Fury
+Unimpeded Trespasser
+Uninvited Geist
+Vampire Noble
+Vessel of Ephemera
+Vessel of Paramnesia
+Veteran Cathar
+Voldaren Duelist
+Warped Landscape
+Wayward Disciple
+Westvale Cult Leader
+Wicker Witch
+Wild-Field Scarecrow
+Woodland Stream
 ~~~~
