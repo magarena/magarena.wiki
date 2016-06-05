@@ -1,5 +1,6 @@
 ~~~~
 Akroan Conscriptor
+Auriok Bladewarden
 Betrothed of Fire
 Captivating Vampire
 Declaration in Stone
@@ -19,14 +20,17 @@ Funeral March
 Gate Smasher
 Geistblast
 Goatnapper
+Graverobber Spider
 Hanabi Blast
 Harmless Assault
 Harvester Troll
 Haunted Cadaver
 Impaler Shrike
+Jazal Goldmane
 Jeering Instigator
 Jeskai Ascendancy
 Khalni Heart Expedition
+Lys Alana Scarblade
 Mage-Ring Responder
 Mortal Obstinacy
 O-Naginata
@@ -47,6 +51,7 @@ Sphinx-Bone Wand
 Spite of Mogis
 Spring Cleaning
 Stabbing Pain
+Strength from the Fallen
 Sunscorch Regent
 Surge of Righteousness
 Swarm Surge
@@ -59,5 +64,6 @@ Vedalken Anatomist
 Viashino Racketeer
 Volatile Rig
 Wandering Champion
+War Dance
 Woodland Guidance
 ~~~~
