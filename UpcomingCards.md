@@ -4,6 +4,7 @@ Auriok Bladewarden
 Betrothed of Fire
 Body Snatcher
 Captivating Vampire
+Crypsis
 Cyclone Sire
 Declaration in Stone
 Defiant Stand
@@ -44,6 +45,7 @@ Noyan Dar, Roil Shaper
 Ob Nixilis, the Fallen
 O-Naginata
 Pack Guardian
+Panic
 Pulse of Murasa
 Puncture Bolt
 Ravaging Blaze
@@ -54,6 +56,7 @@ Resistance Fighter
 Revive the Fallen
 Runechanter's Pike
 Sanctum of Ugin
+Seedcradle Witch
 Skull Rend
 Snag
 Soldevi Golem
@@ -67,6 +70,7 @@ Sunscorch Regent
 Surge of Righteousness
 Swarm Surge
 Tears of Rage
+Temur Battle Rage
 Tenacity
 Throwing Knife
 Titan's Revenge
