@@ -2,7 +2,9 @@
 Akroan Conscriptor
 Auriok Bladewarden
 Betrothed of Fire
+Body Snatcher
 Captivating Vampire
+Cyclone Sire
 Declaration in Stone
 Defiant Stand
 Devils' Playground
@@ -15,6 +17,7 @@ Favored Hoplite
 Fistful of Force
 Flamespeaker's Will
 Force Away
+Forgotten Creation
 Frontline Strategist
 Funeral March
 Gate Smasher
@@ -25,14 +28,20 @@ Hanabi Blast
 Harmless Assault
 Harvester Troll
 Haunted Cadaver
+Illusory Ambusher
 Impaler Shrike
 Jazal Goldmane
 Jeering Instigator
 Jeskai Ascendancy
+Junkyo Bell
 Khalni Heart Expedition
+King Macar, the Gold-Cursed
 Lys Alana Scarblade
 Mage-Ring Responder
+Mardu Woe-Reaper
 Mortal Obstinacy
+Noyan Dar, Roil Shaper
+Ob Nixilis, the Fallen
 O-Naginata
 Pack Guardian
 Pulse of Murasa
@@ -43,9 +52,11 @@ Release the Ants
 Research the Deep
 Resistance Fighter
 Revive the Fallen
+Runechanter's Pike
 Sanctum of Ugin
 Skull Rend
 Snag
+Soldevi Golem
 Songstitcher
 Sphinx-Bone Wand
 Spite of Mogis
@@ -55,6 +66,7 @@ Strength from the Fallen
 Sunscorch Regent
 Surge of Righteousness
 Swarm Surge
+Tears of Rage
 Tenacity
 Throwing Knife
 Titan's Revenge
@@ -63,6 +75,7 @@ Vaultbreaker
 Vedalken Anatomist
 Viashino Racketeer
 Volatile Rig
+Wall of Resurgence
 Wandering Champion
 War Dance
 Woodland Guidance
