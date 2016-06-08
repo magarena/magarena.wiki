@@ -10,6 +10,7 @@ Bitter Revelation
 Body Snatcher
 Captivating Vampire
 Commune with Nature
+Commune with the Gods
 Crypsis
 Cyclone Sire
 Declaration in Stone
@@ -34,6 +35,7 @@ Gate Smasher
 Geistblast
 Goatnapper
 Graverobber Spider
+Grisly Salvage
 Gurmag Drowner
 Hanabi Blast
 Harmless Assault
@@ -73,6 +75,8 @@ Resistance Fighter
 Revive the Fallen
 Runechanter's Pike
 Sanctum of Ugin
+Satyr Wayfinder
+Scout the Borders
 Sea Gate Oracle
 Seedcradle Witch
 Seek the Wilds
@@ -100,6 +104,7 @@ Tourach's Gate
 Treasured Find
 Vaultbreaker
 Vedalken Anatomist
+Vessel of Nascency
 Viashino Racketeer
 Volatile Rig
 Wall of Resurgence
