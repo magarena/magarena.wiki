@@ -64,5 +64,6 @@ Artificial Intelligence
 - [[MiniMax|AIMinimax]]
 - [[Monte-Carlo Tree Search|AIMonteCarloTreeSearch]]
 - [[AI comparison|AIComparison]]
+- [[Loops]]
 
 [[Links]]
