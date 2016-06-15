@@ -1,26 +1,35 @@
 ~~~~
 Akroan Conscriptor
+Aligned Hedron Network
 Ancestral Memories
 Ancient Stirrings
 Angelic Favor
 Anticipate
+Archangel Avacyn
 Augur of Bolas
 Auriok Bladewarden
+Avacynian Missionaries
+Avacyn, the Purifier
+Bearer of Overwhelming Truths
 Betrothed of Fire
 Bitter Revelation
 Blazing Torch
 Body Snatcher
 Captivating Vampire
 Chrome Mox
+Colossal Whale
 Commune with Nature
 Commune with the Gods
+Constricting Sliver
 Crypsis
 Cyclone Sire
 Dangerous Wager
+Daring Sleuth
 Declaration in Stone
 Defiant Stand
 Demon-Possessed Witch
 Devils' Playground
+Disciple of the Ring
 Disharmony
 Dragonlord Ojutai
 Dragon Tempest
@@ -34,15 +43,19 @@ Fevered Visions
 Fistful of Force
 Flamerush Rider
 Flamespeaker's Will
+Fleeting Memories
 Force Away
 Forgotten Creation
 Freyalise, Llanowar's Fury
 Frontline Strategist
 Funeral March
+Furnace Celebration
 Gate Smasher
 Geier Reach Bandit
 Geistblast
 Goatnapper
+Graf Mole
+Grasp of Fate
 Graverobber Spider
 Grisly Salvage
 Grovetender Druids
@@ -68,13 +81,17 @@ Kindly Stranger
 King Macar, the Gold-Cursed
 Lavamancer's Skill
 Lone Revenant
+Lunarch Inquisitors
 Lys Alana Scarblade
 Mage-Ring Responder
 Magus of the Wheel
 Mardu Woe-Reaper
+Mazirek, Kraul Death Priest
 Meletis Astronomer
+Merciless Eviction
 Moonlight Hunt
 Mortal Obstinacy
+Mortician Beetle
 Nagging Thoughts
 Noyan Dar, Roil Shaper
 Ob Nixilis, the Fallen
@@ -93,8 +110,10 @@ Research the Deep
 Resistance Fighter
 Revive the Fallen
 Runechanter's Pike
+Ruthless Deathfang
 Sanctum of Ugin
 Satyr Wayfinder
+Savra, Queen of the Golgari
 Scout the Borders
 Sea Gate Oracle
 Second Harvest
@@ -102,14 +121,17 @@ Seedcradle Witch
 Seek the Wilds
 Shaman of the Pack
 Sight Beyond Sight
+Silkwrap
 Skirk Alarmist
 Skull Rend
 Slab Hammer
 Sleight of Hand
+Smothering Abomination
 Snag
 Soldevi Golem
 Songstitcher
 Sphinx-Bone Wand
+Spinebiter
 Spite of Mogis
 Spring Cleaning
 Stabbing Pain
@@ -117,17 +139,21 @@ Stoneforge Acolyte
 Strength from the Fallen
 Sunscorch Regent
 Surge of Righteousness
+Suspension Field
 Swarm Surge
 Swell of Growth
 Tears of Rage
 Temur Battle Rage
 Tenacity
 Thopter Assembly
+Thraximundar
 Throwing Knife
+Tireless Tracker
 Titan's Revenge
 Tourach's Gate
 Treasured Find
 True-Faith Censer
+Ulvenwald Mysteries
 Utvara Hellkite
 Vampiric Rites
 Vaultbreaker
