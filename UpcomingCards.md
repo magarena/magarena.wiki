@@ -22,9 +22,11 @@ Commune with Nature
 Commune with the Gods
 Constricting Sliver
 Crypsis
+Curtain of Light
 Cyclone Sire
 Dangerous Wager
 Daring Sleuth
+Dazzling Beauty
 Declaration in Stone
 Defiant Stand
 Demon-Possessed Witch
@@ -34,6 +36,7 @@ Disharmony
 Dragonlord Ojutai
 Dragon Tempest
 Eldrazi Obligator
+Enemy of the Guildpact
 Engulf the Shore
 Enthralling Victor
 Equestrian Skill
@@ -44,6 +47,7 @@ Fistful of Force
 Flamerush Rider
 Flamespeaker's Will
 Fleeting Memories
+Fog Patch
 Force Away
 Forgotten Creation
 Freyalise, Llanowar's Fury
@@ -59,11 +63,13 @@ Grasp of Fate
 Graverobber Spider
 Grisly Salvage
 Grovetender Druids
+Guildscorn Ward
 Gurmag Drowner
 Hanabi Blast
 Harmless Assault
 Harvester Troll
 Haunted Cadaver
+Hidden Dragonslayer
 Hope Against Hope
 Hornet Cannon
 Illusory Ambusher
@@ -110,6 +116,7 @@ Research the Deep
 Resistance Fighter
 Revive the Fallen
 Runechanter's Pike
+Rust Scarab
 Ruthless Deathfang
 Sanctum of Ugin
 Satyr Wayfinder
@@ -129,6 +136,7 @@ Sleight of Hand
 Smothering Abomination
 Snag
 Soldevi Golem
+Soldier of the Pantheon
 Songstitcher
 Sphinx-Bone Wand
 Spinebiter
@@ -152,6 +160,7 @@ Tireless Tracker
 Titan's Revenge
 Tourach's Gate
 Treasured Find
+Tribute to the Wild
 True-Faith Censer
 Ulvenwald Mysteries
 Utvara Hellkite
