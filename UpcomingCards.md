@@ -22,6 +22,7 @@ Commune with Nature
 Commune with the Gods
 Constricting Sliver
 Crypsis
+Cunning
 Curtain of Light
 Cyclone Sire
 Dangerous Wager
@@ -47,6 +48,7 @@ Fistful of Force
 Flamerush Rider
 Flamespeaker's Will
 Fleeting Memories
+Flesh Carver
 Fog Patch
 Force Away
 Forgotten Creation
@@ -57,6 +59,7 @@ Furnace Celebration
 Gate Smasher
 Geier Reach Bandit
 Geistblast
+Gemini Engine
 Goatnapper
 Graf Mole
 Grasp of Fate
@@ -81,10 +84,12 @@ Jazal Goldmane
 Jeering Instigator
 Jeskai Ascendancy
 Junkyo Bell
+Kalonian Twingrove
 Karrthus, Tyrant of Jund
 Khalni Heart Expedition
 Kindly Stranger
 King Macar, the Gold-Cursed
+Kin-Tree Invocation
 Lavamancer's Skill
 Lone Revenant
 Lunarch Inquisitors
@@ -95,6 +100,7 @@ Mardu Woe-Reaper
 Mazirek, Kraul Death Priest
 Meletis Astronomer
 Merciless Eviction
+Mirror Match
 Moonlight Hunt
 Mortal Obstinacy
 Mortician Beetle
@@ -102,6 +108,7 @@ Nagging Thoughts
 Noyan Dar, Roil Shaper
 Ob Nixilis, the Fallen
 O-Naginata
+Ooze Garden
 Pack Guardian
 Panic
 Peer Through Depths
@@ -111,6 +118,7 @@ Puncture Bolt
 Ravaging Blaze
 Raven Familiar
 Reconnaissance
+Reef Worm
 Release the Ants
 Research the Deep
 Resistance Fighter
@@ -119,12 +127,15 @@ Runechanter's Pike
 Rust Scarab
 Ruthless Deathfang
 Sanctum of Ugin
+Saprazzan Bailiff
+Saprazzan Raider
 Satyr Wayfinder
 Savra, Queen of the Golgari
 Scout the Borders
 Sea Gate Oracle
 Second Harvest
 Seedcradle Witch
+Seed Guardian
 Seek the Wilds
 Shaman of the Pack
 Sight Beyond Sight
@@ -159,6 +170,7 @@ Throwing Knife
 Tireless Tracker
 Titan's Revenge
 Tourach's Gate
+Trap Runner
 Treasured Find
 Tribute to the Wild
 True-Faith Censer
@@ -174,6 +186,7 @@ Volatile Rig
 Wall of Resurgence
 Wandering Champion
 War Dance
+Waylay
 Wirefly Hive
 Woeleecher
 Woodland Guidance
