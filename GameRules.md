@@ -18,5 +18,4 @@ The rules of the game follow the ones from [here](http://www.wizards.com/Magic/T
   - trample : all remaining damage is dealt to defending player
   - deathtouch : lethal damage dealt to blockers is 1
 
-
-
+* order of effects within layer depends on the timestamp of the effect, effect dependency is not considered
