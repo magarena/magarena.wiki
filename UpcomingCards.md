@@ -33,12 +33,20 @@ Cultist's Staff
 Dawn Gryff
 Deal Broker
 Decimator of the Provinces
+Demon of Wailing Agonies
 Den Protector
+Desperate Sentry
 Distemper of the Blood
 Disturbing Plot
+Docent of Perfection
 Drag Under
 Drogskol Shieldmate
+Dronepack Kindred
 Duskwatch Recruiter
+Eldrazi Displacer
+Enlightened Maniac
+Extricator of Flesh
+Extricator of Sin
 Exultant Cultist
 Faithbearer Paladin
 Faith Unbroken
@@ -46,6 +54,7 @@ Falkenrath Reaver
 Field Creeper
 Fiend Binder
 Fight to the Death
+Final Iteration
 Fogwalker
 Furyblade Vampire
 Gavony Unhallowed
@@ -62,6 +71,7 @@ Haunted Dead
 Heartwood Shard
 Heron's Grace Champion
 Howlgeist
+Howling Chorus
 Incendiary Flow
 Ingenious Skaab
 Insatiable Gorgers
@@ -69,10 +79,13 @@ Ironclad Slayer
 Ironwright's Cleansing
 Ishkanah, Grafwidow
 It of the Horrid Swarm
+It That Rides as One
 Krallenhorde Howler
 Laboratory Brute
 Lashweed Lurker
+Latulla's Orders
 Liliana's Elite
+Lone Rider
 Lore Seeker
 Lunarch Mantle
 Malakir Bloodwitch
@@ -86,6 +99,7 @@ Mournwillow
 Nebelgast Herald
 Niblis of Frost
 Noose Constrictor
+Ojutai Exemplars
 Olivia's Dragoon
 Pearl Shard
 Pine Walker
@@ -99,6 +113,7 @@ Sanctifier of Souls
 Scholar of Athreos
 Selfless Spirit
 Servant of Tymaret
+Shrill Howler
 Sigardian Priest
 Silumgar Assassin
 Skarrgan Pit-Skulk
@@ -109,23 +124,30 @@ Spitfire Handler
 Spontaneous Mutation
 Steadfast Cathar
 Stensia Banquet
+Stormsurge Kraken
+Strange Augmentation
 Stromkirk Condemned
 Subjugator Angel
+Succumb to Temptation
 Swift Spinner
 Tattered Haunter
 Thalia's Lancers
 Thermo-Alchemist
 Thraben Standard Bearer
+Thunderfoot Baloth
 Tormented Hero
 Traitor's Roar
+Tyrant's Familiar
 Ulvenwald Observer
 Unliving Psychopath
 Urborg Panther
 Urborg Syphon-Mage
 Vampire Cutthroat
 Vexing Scuttler
+Vildin-Pack Outcast
 Wailing Ghoul
 Wandering Wolf
+Weaver of Lightning
 Weirded Vampire
 Whispergear Sneak
 Wolfkin Bond
