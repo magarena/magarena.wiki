@@ -46,7 +46,6 @@ Card Status[](#Card_Status)
  * not supported: multiple-players
  * not supported: multiple-targets
  * not supported: name-card
- * not supported: no-info
  * not supported: no-info 
  * not supported: non-activated-mana-ability
  * not supported: non-mana-x-cost
