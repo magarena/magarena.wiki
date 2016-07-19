@@ -11,7 +11,9 @@ Angelic Captain
 Angelic Field Marshal
 Angus Mackenzie
 Aura Gnarlid
+Awoken Horror
 Barkshell Blessing
+Bastion Protector
 Battering Wurm
 Bloodbriar
 Bloodhall Priest
@@ -70,6 +72,7 @@ Giantbaiting
 Gleeful Sabotage
 Gnarlwood Dryad
 Granite Shard
+Gruul Ragebeast
 Guardian of Pilgrims
 Haunted Dead
 Heartwood Shard
@@ -104,6 +107,7 @@ Mine Excavation
 Mockery of Nature
 Mournwillow
 Nebelgast Herald
+Nessian Wilds Ravager
 Niblis of Frost
 Noose Constrictor
 Ojutai Exemplars
@@ -126,6 +130,7 @@ Sigardian Priest
 Silumgar Assassin
 Skarrgan Pit-Skulk
 Skirsdag Supplicant
+Somberwald Stag
 Spectral Reserves
 Spirit of the Hunt
 Spiteful Returned
@@ -144,11 +149,14 @@ Swift Spinner
 Tattered Haunter
 Thalia's Lancers
 Thermo-Alchemist
+Thing in the Ice
 Thraben Standard Bearer
 Thunderfoot Baloth
 Tormented Hero
 Traitor's Roar
 Tyrant's Familiar
+Ulrich of the Krallenhorde
+Ulrich, Uncontested Alpha
 Ulvenwald Observer
 Unliving Psychopath
 Urborg Panther
