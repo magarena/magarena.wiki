@@ -4,8 +4,12 @@ Advanced Stitchwing
 Æthertow
 Agent of Acquisitions
 Agent of Masks
+Akroan Horse
 Alchemist's Greeting
+Amass the Components
+Angelic Captain
 Angelic Field Marshal
+Angus Mackenzie
 Aura Gnarlid
 Barkshell Blessing
 Battering Wurm
@@ -80,14 +84,17 @@ Ironwright's Cleansing
 Ishkanah, Grafwidow
 It of the Horrid Swarm
 It That Rides as One
+Jinxed Idol
 Krallenhorde Howler
 Laboratory Brute
 Lashweed Lurker
 Latulla's Orders
+Legions of Lim-Dûl
 Liliana's Elite
 Lone Rider
 Lore Seeker
 Lunarch Mantle
+Make Mischief
 Malakir Bloodwitch
 Markov Crusader
 Master of Arms
@@ -109,6 +116,7 @@ Primal Druid
 Prophetic Ravings
 Reach of Shadows
 Reclusive Artificer
+Rime Dryad
 Sanctifier of Souls
 Scholar of Athreos
 Selfless Spirit
@@ -118,12 +126,15 @@ Sigardian Priest
 Silumgar Assassin
 Skarrgan Pit-Skulk
 Skirsdag Supplicant
+Spectral Reserves
 Spirit of the Hunt
 Spiteful Returned
 Spitfire Handler
 Spontaneous Mutation
+Springsage Ritual
 Steadfast Cathar
 Stensia Banquet
+Stensia Innkeeper
 Stormsurge Kraken
 Strange Augmentation
 Stromkirk Condemned
@@ -154,4 +165,5 @@ Wolfkin Bond
 Woodcutter's Grit
 Woodland Patrol
 Wretched Gryff
+Zombie Musher
 ~~~~
