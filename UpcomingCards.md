@@ -15,6 +15,7 @@ Awoken Horror
 Barkshell Blessing
 Bastion Protector
 Battering Wurm
+Bedlam Reveler
 Bloodbriar
 Bloodhall Priest
 Blood Mist
@@ -26,6 +27,7 @@ Burn Trail
 Campaign of Vengeance
 Canal Dredger
 Cathar's Shield
+Certain Death
 Champion of Lambholt
 Choking Restraints
 Cogwork Librarian
@@ -48,8 +50,10 @@ Docent of Perfection
 Drag Under
 Drogskol Shieldmate
 Dronepack Kindred
+Dusk Feaster
 Duskwatch Recruiter
 Eldrazi Displacer
+Emrakul's Influence
 Enlightened Maniac
 Extricator of Flesh
 Extricator of Sin
@@ -63,8 +67,10 @@ Fight to the Death
 Final Iteration
 Fogwalker
 Furyblade Vampire
+Galvanic Bombardment
 Gavony Unhallowed
 Geier Reach Sanitarium
+Geist-Fueled Scarecrow
 Geist of the Archives
 Geist of the Lonely Vigil
 Ghastly Discovery
@@ -79,6 +85,7 @@ Heartwood Shard
 Heron's Grace Champion
 Howlgeist
 Howling Chorus
+Ice Floe
 Incendiary Flow
 Ingenious Skaab
 Insatiable Gorgers
@@ -97,6 +104,8 @@ Liliana's Elite
 Lone Rider
 Lore Seeker
 Lunarch Mantle
+Lunar Force
+Lupine Prototype
 Make Mischief
 Malakir Bloodwitch
 Markov Crusader
@@ -120,9 +129,11 @@ Primal Druid
 Prophetic Ravings
 Reach of Shadows
 Reclusive Artificer
+Ride Down
 Rime Dryad
 Sanctifier of Souls
 Scholar of Athreos
+Scour the Laboratory
 Selfless Spirit
 Servant of Tymaret
 Shrill Howler
@@ -130,11 +141,13 @@ Sigardian Priest
 Silumgar Assassin
 Skarrgan Pit-Skulk
 Skirsdag Supplicant
+Sokenzan Renegade
 Somberwald Stag
 Spectral Reserves
 Spirit of the Hunt
 Spiteful Returned
 Spitfire Handler
+Splendid Reclamation
 Spontaneous Mutation
 Springsage Ritual
 Steadfast Cathar
@@ -146,10 +159,13 @@ Stromkirk Condemned
 Subjugator Angel
 Succumb to Temptation
 Swift Spinner
+Take Inventory
 Tattered Haunter
+Thalia, Heretic Cathar
 Thalia's Lancers
 Thermo-Alchemist
 Thing in the Ice
+Thoughtbound Primoc
 Thraben Standard Bearer
 Thunderfoot Baloth
 Tormented Hero
@@ -162,6 +178,7 @@ Unliving Psychopath
 Urborg Panther
 Urborg Syphon-Mage
 Vampire Cutthroat
+Veiled Crocodile
 Vexing Scuttler
 Vildin-Pack Outcast
 Wailing Ghoul
@@ -169,6 +186,8 @@ Wandering Wolf
 Weaver of Lightning
 Weirded Vampire
 Whispergear Sneak
+Whispers of Emrakul
+Wild Mammoth
 Wolfkin Bond
 Woodcutter's Grit
 Woodland Patrol
