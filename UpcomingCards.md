@@ -158,6 +158,7 @@ Strange Augmentation
 Stromkirk Condemned
 Subjugator Angel
 Succumb to Temptation
+Swan Song
 Swift Spinner
 Take Inventory
 Tattered Haunter
@@ -170,6 +171,7 @@ Thraben Standard Bearer
 Thunderfoot Baloth
 Tormented Hero
 Traitor's Roar
+Triad of Fates
 Tyrant's Familiar
 Ulrich of the Krallenhorde
 Ulrich, Uncontested Alpha
