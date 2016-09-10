@@ -28,6 +28,8 @@ A card script is a series of name, value pairs separated by the equals sign. Eac
   1. rules text clarity
   2. image quality
   3. recent printing
+  4. cropped image
+  5. multiple languages
 * **value** Community rating of the card from Gatherer. Needed by the AI. (mandatory)  
 * **removal** - Bonus to value for removal/direct damage effect, ranges from 1 to 5.  
 For example, Vindicate (Destroy target permanent) has removal=5, while Lightning Bolt has removal=3.  
