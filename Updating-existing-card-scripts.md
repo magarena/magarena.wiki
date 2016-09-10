@@ -1,2 +1,2 @@
 ##Updating image property
-Copy the files that need to be updated into the INPUT/invalid_image_scripts folder of scriptbuilder, then run it. Edit the files in the OUTPUT/invalid_image_scripts to include the 'image_updated' date, before copying back into the main directory.
+Copy the script files that need to be updated into the INPUT/invalid_image_scripts folder of scriptbuilder, then run it. Edit the files in the OUTPUT/invalid_image_scripts to include the 'image_updated' date, before copying back into the main directory.
