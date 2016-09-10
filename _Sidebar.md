@@ -55,6 +55,7 @@ Developer Guide
 - [[Release process|ReleaseProcess]]
 - [[Solution to common issues|CommonIssues]]
 - [[Adding a new set to Magarena|NewSetProcess]]
+- [[Updating existing card scripts|Updating-existing-card-scripts]]
 
 [[New cards for next release|UpcomingCards]]  
 
