@@ -1,1 +1,1 @@
-To be added
+For example, to update the `image` property when cards are reprinted.
