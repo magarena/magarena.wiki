@@ -21,7 +21,7 @@ Specific algorithms for :
 -   Picking targets and colors
 -   Declaring attackers and blockers
 
-Difficulty level : number of seconds of thinking time
+Difficulty level : number of seconds of thinking time per choice
 
 The AI is limited by how far it can lookahead because the further the more
 processing power is needed. The AI will only play the best moves for the period
