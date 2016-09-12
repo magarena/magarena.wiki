@@ -5,6 +5,23 @@ To get a sense of the strength of the different AIs in the game, we can play the
 
 The experiment is conducted by selecting two AIs at random and playing ten games between them. The decks used in each game are randomly generated two colors decks. A total of 3250 games were played. The Zermelo scores were computed using Whole History Rating via [https://gist.github.com/melvinzhang/8664214](https://gist.github.com/melvinzhang/8664214)
 
+You can run your own AI vs AI matches on the command line as follows:
+```
+cd <Magarena directory>
+java -cp Magarena.jar magic.DeckStrCal \
+  --deck1 <path to .dec file> \
+  --ai1 [MMAB|MMABC|MCTS|MCTSC] \
+  --str1 [1-8] \
+  --deck2 <path to .dec file> \
+  --ai2 [MMAB|MMABC|MCTS|MCTSC] \
+  --str2 [1-8]
+```
+
+where
+  * MMAB - minimax
+  * MCTS - monte carlo tree search
+  * MMABC, MCTSC - variant that knows all hidden information such as library and opponent's hand
+
 Zermelo scores of each AI (strongest to weakest) for Magarena 1.49[](#Zermelo_scores_of_each_AI_(strongest_to_weakest)_for_Magarena_1.)
 ------------------------------------------------------------------------------------------
 
