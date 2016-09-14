@@ -1,6 +1,11 @@
 ~~~~
+Abu Ja'far
+Accelerated Mutation
 Adriana, Captain of the Guard
+Arcbond
 Archdemon of Paliano
+Armored Transport
+Assembled Alphas
 Chasm Skulker
 Deploy to the Front
 Dream Leash
