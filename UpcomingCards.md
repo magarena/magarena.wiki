@@ -23,10 +23,17 @@ Lone Wolf of the Natterknolls
 Menagerie Liberator
 Midsummer Revel
 Nissa, Voice of Zendikar
+Ordeal of Erebos
+Ordeal of Heliod
+Ordeal of Nylea
+Ordeal of Purphoros
+Ordeal of Thassa
+Pious Kitsune
 Rite of the Raging Storm
 Slayer's Plate
 Spectral Grasp
 Storm Herd
+Survival Cache
 Swallowing Plague
 Tenza, Godo's Maul
 Thought Vessel
