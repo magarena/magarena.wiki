@@ -16,10 +16,12 @@ Angel of Invention
 Arborback Stomper
 Arcbond
 Archdemon of Paliano
+Architect of the Untamed
 Armorcraft Judge
 Armored Transport
 Assembled Alphas
 Aviary Mechanic
+Ballista Charger
 Bastion Mastodon
 Blooming Marsh
 Blossoming Defense
@@ -30,6 +32,7 @@ Cathartic Reunion
 Ceremonious Rejection
 Chasm Skulker
 Chimney Imp
+Cogworker's Puzzleknot
 Commencement of Festivities
 Concealed Courtyard
 Consulate Skygate
@@ -56,6 +59,7 @@ Efreet Weaponmaster
 Electrostatic Pummeler
 Elegant Edgecrafters
 Engineered Might
+Experimental Aviator
 Fairgrounds Warden
 Fang of the Pack
 Filigree Familiar
@@ -99,6 +103,7 @@ Make Obsolete
 Malfunction
 Marchesa's Decree
 Marionette Master
+Master Trinketeer
 Maulfist Doorbuster
 Menagerie Liberator
 Metalspinner's Puzzleknot
@@ -118,6 +123,7 @@ Ordeal of Thassa
 Ovalchase Dragster
 Palace Sentinels
 Peema Outrider
+Pia Nalaar
 Pious Kitsune
 Prakhata Club Security
 Prakhata Pillar-Bug
@@ -138,15 +144,18 @@ Sage of Ancient Lore
 Sage of Shaila's Claim
 Salivating Gremlins
 Servant of the Conduit
+Servo Exhibition
 Skyline Despot
 Skyship Stalker
 Sky Skiff
+Skysovereign, Consul Flagship
 Skyswirl Harrier
 Slayer's Plate
 Smuggler's Copter
 Snare Thopter
 Spectral Grasp
 Spirebluff Canal
+Spireside Infiltrator
 Spontaneous Artist
 Storm Herd
 Survival Cache
@@ -181,6 +190,8 @@ Vow of Wildness
 Weaponcraft Enthusiast
 Weldfast Wingsmith
 Werewolf of Ancient Hunger
+Whirlermaker
+Whirler Virtuoso
 Wild Wanderer
 Wings of the Guard
 Wispweaver Angel
