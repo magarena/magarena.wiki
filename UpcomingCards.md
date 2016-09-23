@@ -13,6 +13,7 @@ Aether Theorist
 Aethertorch Renegade
 Ambitious Aetherborn
 Angel of Invention
+Appetite for the Unnatural
 Arborback Stomper
 Arcbond
 Archdemon of Paliano
@@ -20,7 +21,9 @@ Architect of the Untamed
 Armorcraft Judge
 Armored Transport
 Assembled Alphas
+Authority of the Consuls
 Aviary Mechanic
+Backwoods Survivalists
 Ballista Charger
 Bastion Mastodon
 Blooming Marsh
@@ -29,9 +32,11 @@ Bomat Bazaar Barge
 Botanical Sanctum
 Brazen Scourge
 Cathartic Reunion
+Cemetery Recruitment
 Ceremonious Rejection
 Chasm Skulker
 Chimney Imp
+Cloudblazer
 Cogworker's Puzzleknot
 Commencement of Festivities
 Concealed Courtyard
@@ -63,9 +68,11 @@ Experimental Aviator
 Fairgrounds Warden
 Fang of the Pack
 Filigree Familiar
+Fireforger's Puzzleknot
 Flame Lash
 Fleetwheel Cruiser
 Foundry Screecher
+Fragmentize
 Fungal Sprouting
 Garrulous Sycophant
 Gearseeker Serpent
@@ -74,9 +81,12 @@ Glint-Nest Crane
 Glint-Sleeve Artisan
 Grenzo's Ruffians
 Hallowed Spiritkeeper
+Heart of Yavimaya
 Herald of the Fair
 Hermit of the Natterknolls
 Highspire Artisan
+Hightide Hermit
+Hijack
 Hollowborn Barghest
 Illusionary Informant
 Impeccable Timing
@@ -89,6 +99,7 @@ Iron League Steed
 Janjeet Sentry
 Kambal, Consul of Allocation
 Keeper of Keys
+Kjeldoran Outpost
 Kujar Seedsculptor
 Larger Than Life
 Lathnu Hellion
@@ -105,10 +116,13 @@ Marchesa's Decree
 Marionette Master
 Master Trinketeer
 Maulfist Doorbuster
+Mausoleum Wanderer
 Menagerie Liberator
 Metalspinner's Puzzleknot
 Midsummer Revel
 Minister of Inquiries
+Mox Diamond
+Multiform Wonder
 Narnam Cobra
 Night Market Lookout
 Nimble Innovator
@@ -165,6 +179,8 @@ Tasseled Dromedary
 Tenza, Godo's Maul
 Terrain Elemental
 Terror of the Fairgrounds
+Tezzeret, Agent of Bolas
+Tezzeret's Ambition
 The Monarch
 Thorn of the Black Rose
 Thought Vessel
@@ -175,9 +191,11 @@ Thriving Rhino
 Thriving Turtle
 Throne of the High City
 Throne Warden
+Tidy Conclusion
 Torch Gauntlet
 Tree of Perdition
 Underhanded Designs
+Unlicensed Disintegration
 Vedalken Blademaster
 Visionary Augmenter
 Voldaren Pariah
@@ -195,5 +213,6 @@ Whirler Virtuoso
 Wild Wanderer
 Wings of the Guard
 Wispweaver Angel
+Woodweaver's Puzzleknot
 Yuan Shao's Infantry
 ~~~~
