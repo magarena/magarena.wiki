@@ -11,6 +11,4 @@ Process generated hpl file with https://github.com/cykl/hprof2flamegraph:
 `stackcollapse-hpl --discard-lineno --discard-thread log.hpl > log-folded.txt`
 `flamegraph.pl log-folded.txt > mag.svg`
 
-Resulting flame graph:
-
-![Magarena Flamegraph](http://melvinzh.sdf.org/magarena-flamegraph.svg)
+Resulting [flamegraph](http://melvinzh.sdf.org/magarena-flamegraph.svg)
