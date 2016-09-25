@@ -12,3 +12,6 @@ Process generated hpl file with https://github.com/cykl/hprof2flamegraph:
 `flamegraph.pl log-folded.txt > mag.svg`
 
 Resulting [flamegraph](http://melvinzh.sdf.org/magarena-flamegraph.svg)
+
+Observations:
+  * MagicGame.update takes up 33% of running time
