@@ -56,6 +56,7 @@ Developer Guide
 - [[Solution to common issues|CommonIssues]]
 - [[Adding a new set to Magarena|NewSetProcess]]
 - [[Updating existing card scripts|Updating-existing-card-scripts]]
+- [[Profiling AI speed|Profiling-AI-speed]]
 
 [[New cards for next release|UpcomingCards]]  
 
