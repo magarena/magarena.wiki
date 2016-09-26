@@ -17,7 +17,9 @@ Setup
 
 `flamegraph.pl log-folded-flatten.txt > log.svg`
 
-Resulting [flamegraph](http://melvinzh.sdf.org/magarena-flamegraph.svg)
+## Result
+
+[![Example](http://melvinzh.sdf.org/magarena-flamegraph.svg)](http://melvinzh.sdf.org/magarena-flamegraph.svg)
 
 Observations:
   * MagicGame.update takes up 33% of running time
