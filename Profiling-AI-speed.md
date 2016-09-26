@@ -12,7 +12,9 @@ Setup
 ## Generate flamegraph from log file with https://github.com/cykl/hprof2flamegraph:
 
 `stackcollapse-hpl --discard-lineno --discard-thread log.hpl > log-folded.txt`
+
 `cat log-folded.txt| sed 's/\(magic.ai.MMAB$MMABWorker.runGame;\)\+/magic.ai.MMAB$MMABWorker.runGame;/g' > log-folded-flatten.txt`
+
 `flamegraph.pl log-folded-flatten.txt > log.svg`
 
 Resulting [flamegraph](http://melvinzh.sdf.org/magarena-flamegraph.svg)
