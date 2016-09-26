@@ -1,12 +1,15 @@
 # Profiling MMABC vs MCTS with honest-profiler
 
-Magarena version 1.77
+Setup
+  * Magarena version 1.77
+  * Linux 4.0.0-2-amd64
+  * 4 x Intel(R) Core(TM) i5-4460  CPU @ 3.20GHz
 
-Command:
+## Generate log file by sampling at regular intervals
 
 `make flags="-agentpath:<path>/liblagent.so=interval=7,logPath=<path>/log.hpl" games=10 ai1=MMABC ai2=MCTS 1000.t`
 
-Process generated hpl file with https://github.com/cykl/hprof2flamegraph:
+## Generate flamegraph from log file with https://github.com/cykl/hprof2flamegraph:
 
 `stackcollapse-hpl --discard-lineno --discard-thread log.hpl > log-folded.txt`
 `cat log-folded.txt| sed 's/\(magic.ai.MMAB$MMABWorker.runGame;\)\+/magic.ai.MMAB$MMABWorker.runGame;/g' > log-folded-flatten.txt`
