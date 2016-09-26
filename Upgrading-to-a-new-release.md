@@ -1,4 +1,4 @@
-A new version of Magarena is released around the end of each month with an announcement and download links on the [main web-page](https://magarena.github.io/). If you would prefer to stay up-to-date on a more regular basis then daily build zip files can be downloaded from the [build server](https://buildhive.cloudbees.com/job/magarena/job/magarena/), the [[installation procedure|Getting-Started]] is the same as for the main release.
+A new version of Magarena is released around the end of each month with an announcement and download links on the [main web-page](https://magarena.github.io/). If you would prefer to stay up-to-date on a more regular basis then daily build zip files can be downloaded from the [build server](https://circleci.com/gh/magarena/magarena), the [[installation procedure|Getting-Started]] is the same as for the main release.
 
 :warning: **Please do not extract the zip file into an existing Magarena folder**.  
 Unzip the file to a brand new folder and use the import dialog (see next section) to migrate existing data to the new version.
