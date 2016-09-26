@@ -6,5 +6,4 @@ Unzip the file to a brand new folder and use the import dialog (see next section
 ### Importing previous settings and preferences
 If you have already installed a previous version of Magarena you can import your settings and preferences into the new version during startup via the import dialog. The import dialog is automatically displayed when you run a new version of Magarena the first time. You can also run it at any time from the Main Menu screen via the _Settings -> Reset & Restart_ option.
 
-#### Card Images
 Your local image collection is also migrated when using import. By default, card images are stored in ```<install>/Magarena/images``` and these will be moved to the same folder structure in the new installation. If you have designated a folder "outside" of Magarena to store images then just the directory path will be copied.
