@@ -1,31 +1,11 @@
 ~~~~
 Aerathi Berserker
-Aether Adept
-Aether Barrier
-Aether Charge
-Aether Figment
-Aetherflame Wall
-Aether Flash
-Aetherize
-Aetherling
-Aether Membrane
-Aether Mutation
-Aetherplasm
-Aether Shockwave
-Aethersnipe
-Aether Spellbomb
-Aether Sting
-Aethertow
-Aether Vial
-Aether Web
 Akiri, Line-Slinger
-Anchor to the Aether
 Arachnogenesis
 Arlinn, Embraced by the Moon
 Arlinn Kord
 Ash Barrens
 Attune with Aether
-Azorius Aethermage
 Besmirch
 Bloodcrazed Goblin
 Boompile
@@ -40,8 +20,6 @@ Domesticated Hydra
 Failed Inspection
 Flame-Wreathed Phoenix
 Foundry Inspector
-Frozen Aether
-Ghirapur Aether Grid
 Ghirapur Orrery
 Goblin Racketeer
 Grave Upheaval
@@ -55,7 +33,6 @@ Migratory Route
 Mistform Ultimus
 Moonmist
 Nissa, Nature's Artisan
-Obscuring Aether
 Ornamental Courage
 Pact of Negation
 Pact of the Titan
@@ -67,7 +44,6 @@ Raving Dead
 Ravos, Soultender
 Razor Pendulum
 Redeem the Lost
-Scornful Aether-Lich
 Skywhaler's Shot
 Slaughter Pact
 Stonehoof Chieftain
@@ -76,10 +52,7 @@ Sublime Exhalation
 Summoner's Pact
 Surreal Memoir
 Sworn Defender
-Tainted Aether
-Unravel the Aether
 Valeron Wardens
-Vedalken Aethermage
 Workshop Assistant
 Zirilan of the Claw
 ~~~~
