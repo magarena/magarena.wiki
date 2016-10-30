@@ -1,5 +1,4 @@
 ~~~~
-Aerathi Berserker
 Akiri, Line-Slinger
 Arachnogenesis
 Arlinn, Embraced by the Moon
