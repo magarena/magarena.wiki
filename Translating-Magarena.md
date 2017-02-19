@@ -79,7 +79,7 @@ For the translation mechanism to work it requires following a simple convention 
 
 1. Replace string concatenation (ie. using +) with the placeholder format - ``String.format(<string>, <args>..)``. This is generally considered good practice anyway and produces more readable code.
 2. Move inline strings to a ``static final`` constant with a name beginning with ``_S``. I use ``_S1, _S2, ..._Sn``, attaching no meaning to the constant name since my IDE (Netbeans) lets me easily see the value by moving the cursor over a ``_S`` reference. I would imagine this would also be the case for other IDE's like Eclipse. However, you can use meaningful names if you wish just as long as they start with ``_S``.
-3. Use ``MText.get(???)`` or ``MText.get(???, <args>..)`` in place of the inline string, where ``???`` is the equivalent ``_S`` reference.
+3. Use ``MText.get(_S?)`` or ``MText.get(_S?, <args>..)`` in place of the inline string, where ``_S?`` is the equivalent ``_S`` reference.
 4. Where appropriate use the ``@StringContext`` annotation to better convey the meaning of a string to the translator. This will appear as a comment in the translation file.
 
 _Example_ 
