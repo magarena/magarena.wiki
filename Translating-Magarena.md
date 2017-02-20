@@ -55,7 +55,7 @@ It may be difficult to work out the translation for some text. In these cases th
 2. On the General tab, click the button next to the User Interface language setting.
 3. From the popup menu, click _New Translation_.
 4. Enter the name of the translation file, for example _français_.
-5. Magarena will create a file, ``français.txt`` in the ``Magarena\translations`` folder and ask the operating system to open it using the default text editor.
+5. Magarena will create a file, ``français.txt`` in the ``Magarena\translations`` folder and ask the operating system to open it using the default text editor. **If Magarena is unable to open the default text editor**, please open the popup menu again and click on File Explorer to open the location of the translation file instead.
 6. Note, any changes you make to the translation file will be not be reflected in the UI until you restart Magarena.
 
 ### Update an existing translation file
