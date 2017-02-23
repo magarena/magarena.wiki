@@ -30,3 +30,8 @@ This should successfully build the project outside of the IDE using Ant. More im
 5. Click _OK_.
 
 This should trigger a re-scan of the project and all errors should disappear.
+
+1. _Run_ -> _Run Project_.
+2. Select _magic.MagicMain_ if asked to select the main class.
+
+This will run Magarena but it will not show the splash dialog and will use non-optimal VM memory settings. We need to create Run configurations to fix this...
