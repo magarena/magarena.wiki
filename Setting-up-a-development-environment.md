@@ -34,4 +34,4 @@ This should trigger a re-scan of the project and all errors should disappear. No
 1. _Run_ -> _Run Project_.
 2. Select _magic.MagicMain_ if asked to select the main class.
 
-This will run Magarena but it will not show the splash dialog and will use non-optimal VM memory settings. Create Run configurations to fix this...
+This will run Magarena but it will not show the splash dialog and will use non-optimal VM memory settings. Create Run configurations to fix this...TODO
