@@ -47,6 +47,7 @@ Groovy Guide
 
 Developer Guide
 ---
+- [[Getting started|DevGettingStarted]]
 - [[Developer Info]]
 - [[Design principles|GameDesign]]
 - [[Cloning the repository|CloningRepository]]
