@@ -21,7 +21,7 @@ This should load the project into the IDE but there will be loads of errors so l
 2. Find ``build.xml`` in the project root and right-click to open a popup menu.
 3. _Run Target_ -> _Other Targets_ -> _build_.
 
-This should successfully build the project outside of the IDE using Ant. More importantly it should also download all the external libraries required by Magarena to the ``release\lib`` folder.
+This should successfully build the project outside of the IDE using Ant. More importantly it should also download all the external libraries required by Magarena to the ``release\lib`` folder. To get rid of the errors we need to create references to these libraries...
 
 1. _File_ -> _Project properties_.
 2. Select the _Libraries_ category.
