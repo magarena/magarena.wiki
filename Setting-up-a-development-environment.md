@@ -13,3 +13,12 @@ Please make sure the following are installed
 4. _Project Folder:_ select the folder you cloned the source code into.
 5. Click Next
 6. Add the ``src`` and ``resources`` folders using _Add Folder_.
+7. Click Next, then Finish.
+
+This should load the project into the IDE but there will be loads of errors so lets fix that...
+
+1. _Window_ -> _Files_.
+2. Find ``build.xml`` in the project root and right-click to open a popup menu.
+3. _Run Target_ -> _Other Targets_ -> _build_.
+
+This should successfully build the project outside of the IDE using Ant. More importantly it should also download all the external libraries required by Magarena to the ``release\lib`` folder.
