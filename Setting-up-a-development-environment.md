@@ -21,7 +21,7 @@ This should load the project into the IDE but there will be loads of errors so l
 2. Find ``build.xml`` in the project root and right-click to open a popup menu.
 3. _Run Target_ -> _Other Targets_ -> _build_.
 
-This should successfully build the project outside of the IDE using Ant. More importantly it should also download all the external libraries required by Magarena to the ``release\lib`` folder. To get rid of the errors we need to create references to these libraries...
+This should successfully build the project outside of the IDE using Ant. More importantly it should also download all the external libraries required by Magarena to the ``release\lib`` folder. To get rid of the errors create references to these libraries...
 
 1. _File_ -> _Project properties_.
 2. Select the _Libraries_ category.
@@ -29,9 +29,9 @@ This should successfully build the project outside of the IDE using Ant. More im
 4. Select all the ``jar`` files in ``release\lib``, click _Open_.
 5. Click _OK_.
 
-This should trigger a re-scan of the project and all errors should disappear.
+This should trigger a re-scan of the project and all errors should disappear. Now you can run Magarena directly from the Netbeans IDE...
 
 1. _Run_ -> _Run Project_.
 2. Select _magic.MagicMain_ if asked to select the main class.
 
-This will run Magarena but it will not show the splash dialog and will use non-optimal VM memory settings. We need to create Run configurations to fix this...
+This will run Magarena but it will not show the splash dialog and will use non-optimal VM memory settings. Create Run configurations to fix this...
