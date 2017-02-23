@@ -22,3 +22,11 @@ This should load the project into the IDE but there will be loads of errors so l
 3. _Run Target_ -> _Other Targets_ -> _build_.
 
 This should successfully build the project outside of the IDE using Ant. More importantly it should also download all the external libraries required by Magarena to the ``release\lib`` folder.
+
+1. _File_ -> _Project properties_.
+2. Select the _Libraries_ category.
+3. Click on the _Add JAR/Folder_ button.
+4. Select all the ``jar`` files in ``release\lib``, click _Open_.
+5. Click _OK_.
+
+This should trigger a re-scan of the project and all errors should disappear.
