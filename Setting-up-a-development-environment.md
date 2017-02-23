@@ -9,11 +9,12 @@ Please make sure the following are installed
 ## Netbeans
 1. _File_ -> _New Project_.
 2. Select _Java Project with Existing sources_.
-3. _Project Name:_ magarena 
-4. _Project Folder:_ select the folder you cloned the source code into.
-5. Click Next
-6. Add the ``src`` and ``resources`` folders using _Add Folder_.
-7. Click Next, then Finish.
+3. Click _Next_.
+4. _Project Name:_ magarena 
+5. _Project Folder:_ select the folder you cloned the source code into.
+6. Click _Next_.
+7. Add the ``src`` and ``resources`` folders using _Add Folder_.
+8. Click _Next_, then _Finish_.
 
 This should load the project into the IDE but there will be loads of errors so lets fix that...
 
@@ -21,7 +22,7 @@ This should load the project into the IDE but there will be loads of errors so l
 2. Find ``build.xml`` in the project root and right-click to open a popup menu.
 3. _Run Target_ -> _Other Targets_ -> _build_.
 
-This should successfully build the project outside of the IDE using Ant. More importantly it should also download all the external libraries required by Magarena to the ``release\lib`` folder. To get rid of the errors create references to these libraries...
+This should successfully build the project outside of the IDE using Ant. More importantly it will also download all the external libraries required by Magarena to the ``release\lib`` folder. To get rid of the errors create references to these libraries...
 
 1. _File_ -> _Project properties_.
 2. Select the _Libraries_ category.
@@ -29,7 +30,7 @@ This should successfully build the project outside of the IDE using Ant. More im
 4. Select all the ``jar`` files in ``release\lib``, click _Open_.
 5. Click _OK_.
 
-This should trigger a re-scan of the project and all errors should disappear. Now you can run Magarena directly from the Netbeans IDE...
+This will trigger a re-scan of the project and all errors should disappear. Now you can run Magarena directly from the Netbeans IDE...
 
 1. _Run_ -> _Run Project_.
 2. Select _magic.MagicMain_ if asked to select the main class.
