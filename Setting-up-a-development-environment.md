@@ -35,4 +35,18 @@ This will trigger a re-scan of the project and all errors should disappear. Now 
 1. _Run_ -> _Run Project_.
 2. Select _magic.MagicMain_ if asked to select the main class.
 
-This will run Magarena but it will not show the splash dialog and will use non-optimal VM memory settings. Create Run configurations to fix this...TODO
+This will run Magarena but it will not show the splash dialog and will use non-optimal VM memory settings. Create Run configurations to fix this...
+
+1. _File_ -> _Project properties_.
+2. Select the _Run_ category.
+
+Here are the parameters for the default configuration which replicates the release build and also a development configuration which enables dev-specific functionality.
+
+#### Default Configuration
+1. _Configuration_: `<default configuration>`
+2. _Runtime Platform_: Project Platform
+3. _Main Class_: magic.MagicMain
+4. _VM Options_:  
+`-DjarFile=dist\magarena-github.jar -Dmagarena.dir=release  -splash:resources\magic\data\textures\splash.jpg -Xmx512m`
+
+
