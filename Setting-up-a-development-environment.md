@@ -40,7 +40,7 @@ This will run Magarena but it will not show the splash dialog and will use non-o
 1. _File_ -> _Project properties_.
 2. Select the _Run_ category.
 
-Here are the parameters for the default configuration which replicates the release build and also a development configuration which enables dev-specific functionality.
+Here are the parameters for the default configuration which replicates the release build and also a developer configuration which enables additional functionality not available in the normal release build.
 
 #### Default Configuration
 1. _Configuration_: `<default configuration>`
@@ -49,4 +49,10 @@ Here are the parameters for the default configuration which replicates the relea
 4. _VM Options_:  
 `-DjarFile=dist\magarena-github.jar -Dmagarena.dir=release  -splash:resources\magic\data\textures\splash.jpg -Xmx512m`
 
+#### Developer Configuration
+1. _Configuration_: `DevMode`
+2. _Runtime Platform_: Project Platform
+3. _Main Class_: magic.MagicMain
+4. _VM Options_:  
+`-DjarFile=dist\magarena-github.jar -DdevMode=true -Dmagarena.dir=release -splash:resources\magic\data\textures\splash.jpg -ea -Xmx512m`
 
