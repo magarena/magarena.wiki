@@ -18,8 +18,9 @@ The following keys are only active during a game.
 |:-:|---|
 | **space** | perform action |
 | **right arrow** | perform action |
-| **escape** | undo last move |
 | **left arrow** | undo last move |
+| **Backspace** | undo last move |
+| **Delete** | undo last move |
 | **F1** | opens a wiki help page in the default web browser. |
 | **M** | shows or hides the game log messages. |
 | **L** | shows or hides the log file screen. |
