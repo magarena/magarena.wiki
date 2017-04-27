@@ -1,4 +1,4 @@
-###General
+### General
 The following keys can be used at anytime.
 
 |   |   |
@@ -8,6 +8,7 @@ The following keys can be used at anytime.
 | **F11** | toggles between fullscreen mode. How effective this is depends very much on the OS being used. |
 | **F12** | toggles visibility of the UI so you can admire the background artwork in all its glory (see [[custom backgrounds|Themes#custom-background]])). |
 | **Esc** | the Escape key opens a screen-related menu if available otherwise closes the screen or dialog. On the main menu it can be used to quit to the desktop. |
+| **K** | toggles display of the Keywords Glossary screen. |
 
 ### Gameplay
 
