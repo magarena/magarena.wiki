@@ -12,7 +12,7 @@ The following keys can be used at anytime.
 
 ### During a game
 
-The following keys are only active during a game.
+The following keys are active during a game.
 
 |   |   |
 |:-:|---|
