@@ -10,17 +10,9 @@ The following keys can be used at anytime.
 | **Esc** | the Escape key opens a screen-related menu if available otherwise closes the current screen or dialog. |
 | **K** | toggles display of the Keywords Glossary screen. |
 
-### Gameplay
+### During a game
 
-#### Mouse
-_LMB: left mouse button, RMB: right mouse button_
-
-|   |   |
-|:-:|---|
-| RMB click | in Hand zone is the same as clicking the action button |
-
-#### Keyboard
-The following keyboard shortcuts are active during a game. _(TODO: out-of-date)_
+The following keys are only active during a game.
 
 |   |   |
 |:-:|---|
@@ -32,4 +24,12 @@ The following keyboard shortcuts are active during a game. _(TODO: out-of-date)_
 | **M** | show or hide game messages |
 | **Y** | yes button |
 | **N** | no button |
+
+
+#### Mouse shortcuts
+For brevity, in the following table _LMB_ refers to the left mouse button and _RMB_ to the right mouse button.
+
+|   |   |
+|:-:|---|
+| RMB click | in Hand zone is the same as clicking the action button |
 
