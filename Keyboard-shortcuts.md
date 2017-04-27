@@ -33,5 +33,7 @@ For brevity, in the following table _LMB_ refers to the left mouse button and _R
 
 |   |   |
 |:-:|---|
-| RMB click | in Hand zone is the same as clicking the action button |
+| RMB click | in Hand zone is the same as clicking the action button. |
+| LMB double click | on an empty area of the battlefield is the equivalent to LMB click on the → button. |
+| RMB double click | on an empty area of the battlefield is the equivalent to Shift-LMB click on the → button. |
 
