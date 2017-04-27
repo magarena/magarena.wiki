@@ -12,7 +12,7 @@ The following keys can be used at anytime.
 
 ### During a game
 
-The following keys are active during a game.
+The following keys can also be used during a game.
 
 |   |   |
 |:-:|---|
@@ -21,10 +21,8 @@ The following keys are active during a game.
 | **left arrow** | undo last move |
 | **Backspace** | undo last move |
 | **Delete** | undo last move |
-| **F1** | opens a wiki help page in the default web browser. |
 | **M** | shows or hides the game log messages. |
 | **L** | shows or hides the log file screen. |
-| **K** | shows or hides the keywords glossary screen. |
 | **Y** | yes button |
 | **N** | no button |
 
