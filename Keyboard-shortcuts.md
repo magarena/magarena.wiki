@@ -20,8 +20,10 @@ The following keys are only active during a game.
 | **right arrow** | perform action |
 | **escape** | undo last move |
 | **left arrow** | undo last move |
-| **F1** | show or hide game messages |
-| **M** | show or hide game messages |
+| **F1** | opens a wiki help page in the default web browser. |
+| **M** | shows or hides the game log messages. |
+| **L** | shows or hides the log file screen. |
+| **K** | shows or hides the keywords glossary screen. |
 | **Y** | yes button |
 | **N** | no button |
 
