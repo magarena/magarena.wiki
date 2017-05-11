@@ -1,6 +1,7 @@
 [Welcome](/magarena/magarena/wiki)  
 [[Getting Started]]  
 [[Upgrading|Upgrading-to-a-new-release]]   
+[[Command-line arguments]]  
 [[Feedback / Bug Reporting|Reporting Issues]]   
 [[Contributing]]
 
