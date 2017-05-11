@@ -10,6 +10,9 @@ exec java -Xms256M -Xmx512M -noverify -Dmagarena.dir=$magarena_dir -jar $magaren
 
 ### Arguments
 
+``--ai1``, ``--ai2``
+
+Sets the type of AI to use for player 1 and 2 respectively when running an AI vs AI game. If not specified then the default is https://github.com/magarena/magarena/blob/master/src/magic/ai/MagicAIImpl.java#L13[``MMABFAST``]. The various types of AI are defined the https://github.com/magarena/magarena/blob/master/src/magic/ai/MagicAIImpl.java[MagicAIImpl] class. For example, ``--ai1 MCTS``.
 
 ``--test {test class name}``
 
