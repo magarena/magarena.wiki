@@ -1,14 +1,4 @@
-See https://github.com/magarena/magarena/blob/master/src/magic/CommandLineArgs.java[CommandLineArgs] class.
-
-In Windows create a shortcut of ``Magarena.exe`` then right click and open the properties dialog. In the Target field add one or more arguments (see https://github.com/magarena/magarena/blob/master/src/magic/CommandLineArgs.java[CommandLineArgs]) to the end, after the exe.
-
-In Linux make a copy of ``Magarena.sh`` and open in a text editor. Add one or more arguments (see https://github.com/magarena/magarena/blob/master/src/magic/CommandLineArgs.java[CommandLineArgs]) to the end of https://github.com/magarena/magarena/blob/master/release/Magarena.sh#L7[this line]. For example, the following will run an AI (VEGA) vs AI (MCTS) game where MCTS is limited to 6 seconds thinking time and the maximum cpu cores to use whilst thinking is 4 :-
-
-```
-exec java -Xms256M -Xmx512M -noverify -Dmagarena.dir=$magarena_dir -jar $magarena_jar --ai1 VEGAS --ai2 MCTS --str2 6 --threads 4
-```
-
-### Arguments
+See https://github.com/magarena/magarena/blob/master/src/magic/CommandLineArgs.java[CommandLineArgs] class for a complete list of arguments that can be passed to Magarena via the command line.
 
 ``--ai1``, ``--ai2``
 
@@ -17,3 +7,13 @@ Sets the type of AI to use for player 1 and 2 respectively when running an AI vs
 ``--test {test class name}``
 
 Runs a test class which sets up a game that can be used to test a specific gameplay mechanic. A complete list of these test classes can be found in the https://github.com/magarena/magarena/tree/master/src/magic/test[``magic.test``] package. The name should be self explanatory or there may be more info inside the class. Just the class name should be used as the command line argument, eg. ``--test TestAura``.
+
+### Configuration
+
+In Windows create a shortcut of ``Magarena.exe`` then right click and open the properties dialog. In the Target field add one or more arguments (see https://github.com/magarena/magarena/blob/master/src/magic/CommandLineArgs.java[CommandLineArgs]) to the end, after the exe.
+
+In Linux make a copy of ``Magarena.sh`` and open in a text editor. Add one or more arguments (see https://github.com/magarena/magarena/blob/master/src/magic/CommandLineArgs.java[CommandLineArgs]) to the end of https://github.com/magarena/magarena/blob/master/release/Magarena.sh#L7[this line]. For example, the following will run an AI (VEGA) vs AI (MCTS) game where MCTS is limited to 6 seconds thinking time and the maximum cpu cores to use whilst thinking is 4 :-
+
+```
+exec java -Xms256M -Xmx512M -noverify -Dmagarena.dir=$magarena_dir -jar $magarena_jar --ai1 VEGAS --ai2 MCTS --str2 6 --threads 4
+```
