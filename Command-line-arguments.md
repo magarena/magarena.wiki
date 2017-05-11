@@ -8,15 +8,13 @@ Sets the type of AI to use for player 1 and 2 respectively when running an AI vs
 
 Sets the AI player's deck when running an AI vs AI game. If not specified then the default is a random 3-color deck of cards. The following values are currently recognized -
 
-``@`` - selects a random deck from within the ``decks/`` folder, including ``firemind`` and ``prebuilt`` sub-folders.
-
-``#`` - generates a random single color deck.
-
-``##`` - generates a random two-color deck.
-
-``###`` - generates a random three-color deck.
-
-``{deck file name}`` - searches for a deck file with the specified name. The ``.dec`` file extension is optional. If the filename has spaces then enclose in double quotes. For example, ``--deck1 "modern.Soul sisters"``.
+value | description
+--- | ---
+``@`` | selects a random deck from within the ``decks/`` folder, including ``firemind`` and ``prebuilt`` sub-folders.
+``#`` | generates a random single color deck.
+``##`` | generates a random two-color deck.
+``###`` | generates a random three-color deck.
+``{filename}`` | searches for a deck file with the specified name. The ``.dec`` file extension is optional. If the filename has spaces then enclose in double quotes. For example, ``--deck1 "modern.Soul sisters"``.
 
 ``--test {test class name}``
 
