@@ -10,10 +10,15 @@ Runs a test class which sets up a game that can be used to test a specific gamep
 
 ### Configuration
 
-In Windows create a shortcut of ``Magarena.exe`` then right click and open the properties dialog. In the Target field add one or more arguments to the end, after the exe.
+#### Windows
+Create a shortcut of ``Magarena.exe`` then right click and open the properties dialog. In the Target field add one or more arguments to the end, after the exe.
 
-In Linux make a copy of ``Magarena.sh`` and open in a text editor. Add one or more arguments to the end of https://github.com/magarena/magarena/blob/master/release/Magarena.sh#L7[this line]. For example, the following will run an AI (VEGA) vs AI (MCTS) game where MCTS is limited to 6 seconds thinking time and the maximum cpu cores to use whilst thinking is 4 :-
+#### Linux
+Make a copy of ``Magarena.sh`` and open in a text editor. Add one or more arguments to the end of https://github.com/magarena/magarena/blob/master/release/Magarena.sh#L7[this line]. For example, the following will run an AI (VEGA) vs AI (MCTS) game where MCTS is limited to 6 seconds thinking time and the maximum cpu cores to use whilst thinking is 4 :-
 
 ```
 exec java -Xms256M -Xmx512M -noverify -Dmagarena.dir=$magarena_dir -jar $magarena_jar --ai1 VEGAS --ai2 MCTS --str2 6 --threads 4
 ```
+
+#### Netbeans
+``File -> Project properties``. Select ``Run`` category. Choose configuration. Add one or more command line arguments to ``Arguments`` field.
