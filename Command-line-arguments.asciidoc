@@ -1,1 +1,3 @@
 See https://github.com/magarena/magarena/blob/master/src/magic/CommandLineArgs.java[CommandLineArgs] class.
+
+In Windows create a shortcut of ``Magarena.exe`` then right click and open the properties dialog. In the Target field add one or more arguments (see https://github.com/magarena/magarena/blob/master/src/magic/CommandLineArgs.java[CommandLineArgs]) to the end, after the exe.
