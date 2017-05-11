@@ -16,4 +16,4 @@ Sets the type of AI to use for player 1 and 2 respectively when running an AI vs
 
 ``--test {test class name}``
 
-Runs a test class which sets up a game that can be used to test a specific gameplay mechanic. A complete list of these test classes can be found https://github.com/magarena/magarena/tree/master/src/magic/test[here]. The name should be self explanatory or there may be more info inside the class. Just the class name should be used as the command line argument, eg. ``--test TestAura``.
+Runs a test class which sets up a game that can be used to test a specific gameplay mechanic. A complete list of these test classes can be found in the https://github.com/magarena/magarena/tree/master/src/magic/test[``magic.test``] package. The name should be self explanatory or there may be more info inside the class. Just the class name should be used as the command line argument, eg. ``--test TestAura``.
