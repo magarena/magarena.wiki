@@ -8,3 +8,9 @@ In Linux make a copy of ``Magarena.sh`` and open in a text editor. Add one or mo
 exec java -Xms256M -Xmx512M -noverify -Dmagarena.dir=$magarena_dir -jar $magarena_jar --ai1 VEGAS --ai2 MCTS --str2 6 --threads 4
 ```
 
+### Arguments
+
+
+``--test {test class name}``
+
+Runs a test class which sets up a game that can be used to test a specific gameplay mechanic. A complete list of these test classes can be found https://github.com/magarena/magarena/tree/master/src/magic/test[here]. The name should be self explanatory or there may be more info inside the class. Just the class name should be used as the command line argument, eg. ``--test TestAura``.
