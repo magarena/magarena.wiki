@@ -20,6 +20,10 @@ value | description
 
 Runs a test class which sets up a game that can be used to test a specific gameplay mechanic. A complete list of these test classes can be found in the [``magic.test``](https://github.com/magarena/magarena/tree/master/src/magic/test) package. The name should be self explanatory or there may be more info inside the class. Just the class name should be used as the command line argument, eg. ``--test TestAura``.
 
+``--fps``
+
+Sets the desired frames-per-second for animations such as when playing cards from hand during a game. By default this is 25 fps but setting this to the same rate as your monitor can greatly improve the smoothness of animations (eg. ``--fps 60``).
+
 ### Configuration
 
 #### Windows
