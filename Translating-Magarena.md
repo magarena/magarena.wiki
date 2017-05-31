@@ -92,3 +92,12 @@ private static final String _S2 ="<html>%s <b>%s</b> in %s.</html>";
 private static final String _S3 = "Illegal deck size for %s.";
 private static final String _S4 = "A minimum of %d cards is required.";
 ```
+
+---    
+
+### Keywords translation
+The keywords screen can be opened any time using the ``K`` key or via the ``Help -> Keywords glossary`` menu option. By default it gets its content from the ``English.txt`` file in [``magarena/resources/magic/data/keywords/``](https://github.com/magarena/magarena/tree/master/resources/magic/data/keywords).
+
+You can force Magarena to use a different content file when running in another language by adding a new file with the exact same name as the main translation file, for example we already have a Russian translation - [``Русский.txt``](https://github.com/magarena/magarena/tree/master/resources/magic/data/keywords). 
+
+Please check the top of [``English.txt``](https://github.com/magarena/magarena/blob/master/resources/magic/data/keywords/English.txt) which describes the format of the keywords file. As long as this format is adhered to you are free to add whatever content is deemed appropriate.
