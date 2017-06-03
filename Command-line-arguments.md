@@ -38,3 +38,14 @@ exec java -Xms256M -Xmx512M -noverify -Dmagarena.dir=$magarena_dir -jar $magaren
 
 #### Netbeans
 ``File -> Project properties``. Select ``Run`` category. Choose configuration. Add one or more command line arguments to ``Arguments`` field.
+
+### Additional JVM options using Magarena.exe
+
+Launch4j makes it easier to run Magarena from Windows by creating ``Magarena.exe``. However, all JVM configuration details are compiled into the executable and cannot be changed directly. To pass additional or override the default JVM options create a new text file in the same directory as ``Magarena.exe`` and name it ``Magarena.l4j.ini``. The arguments should be separated with spaces or new lines, environment variable expansion is supported, for example:
+```
+# Launch4j runtime config
+-Dswing.aatext=true
+-Dsomevar="%SOMEVAR%"
+-Xms512M
+-Xmx1024M
+``` 
