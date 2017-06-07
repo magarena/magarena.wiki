@@ -17,7 +17,7 @@ Using your preferred text editor, simply replace the English words or phrases af
 1034062502 = Fechar menu
 ```
 
-The current set of translation files can be found in [``/Magarena/translations``](https://github.com/magarena/magarena/tree/master/release/Magarena/translations).
+The current set of translation files can be found in [``<install folder>/Magarena/translations``](https://github.com/magarena/magarena/tree/master/release/Magarena/translations).
 
 ### Translation file
 #### Encoding
