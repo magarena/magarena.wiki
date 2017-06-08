@@ -21,7 +21,7 @@ The current set of translation files can be found in [``<install folder>/Magaren
 
 ### Translation file
 #### Encoding
-**It is very important that the file is encoded as** ``UTF-8 without BOM``. Magarena will automatically do this for you when it creates the file. However because you will be editing the file using your preferred text editor, on saving your changes it is possible that an old or badly behaved editor will change the file to a different encoding. If this happens then Magarena will not be able to load the translation file. 
+**It is very important that the file is encoded as** ``UTF-8 without BOM``. Magarena will automatically do this for you when it creates the file. However because you will be editing the file using your preferred text editor, on saving your changes it is possible that an old or badly behaved editor (eg. Windows Notepad) will change the file to a different encoding. If this happens then Magarena will not be able to load the translation file. 
 
 #### Format
 ```
