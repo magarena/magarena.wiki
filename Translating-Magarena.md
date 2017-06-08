@@ -39,10 +39,10 @@ The following characters are place-holders and should be left as-is, although it
 <html>... : html tags
 ```
 
-##### Header line
+#### Header line
 Introduced in version 1.86, the first line of the translation file has been reserved for additional metadata and is updated each time Magarena creates a new translation file or synchronizes an existing one. This line should be left as-is. Currently it records the version of Magarena against which the current translation file was generated.
 
-##### Comments
+#### Comments
 It may be difficult to work out the translation for some text. In these cases there will usually be a comment on the preceeding line that attempts to convey the meaning. A line is considered a comment if it starts with a ``#`` character. For example -
 ```
 # 0256104689 eg. Creatures (28 cards, 46%)
