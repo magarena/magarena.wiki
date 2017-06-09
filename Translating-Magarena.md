@@ -40,7 +40,12 @@ The following characters are place-holders and should be left as-is, although it
 ```
 
 #### Header line
-Introduced in version 1.86, the first line of the translation file has been reserved for additional metadata and is updated each time Magarena creates a new translation file or synchronizes an existing one. This line should be left as-is. Currently it records the version of Magarena against which the current translation file was generated.
+Introduced in version 1.86, the first line of the translation file has been reserved for additional metadata and is updated each time Magarena creates a new translation file or synchronizes an existing one. This line, **which should remain unaltered in the translation file**, contains one or more values separated by the ``¦`` character as described in the following table.
+
+slot | name | value
+--- | --- | ---
+1 | ``version`` | records the version of Magarena against which the current translation file was generated.
+2 | ``font flag`` | ``0 or 1`` = prevents or allows respectively use of custom fonts in the UI.
 
 #### Comments
 It may be difficult to work out the translation for some text. In these cases there will usually be a comment on the preceeding line that attempts to convey the meaning. A line is considered a comment if it starts with a ``#`` character. For example -
