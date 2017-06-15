@@ -91,7 +91,7 @@ It may be difficult to work out the translation for some text. In these cases th
 ---    
        
 ### Developer Guide
-For the translation mechanism to work it requires following a simple convention for each class as described below (commit [a579c16](https://github.com/magarena/magarena/commit/a579c16ac0b43355a6fb45e0c3826f283f803d39) demonstrates the process).
+For the translation mechanism to work it requires following a simple convention for each class as described below (commit [a579c16](https://github.com/magarena/magarena/commit/a579c16ac0b43355a6fb45e0c3826f283f803d39) demonstrates the process). When Mangarena generates the translation file it uses reflection to look through each class in order to find all constants beginning with ``_S``.
 
 1. Replace string concatenation (ie. using +) with the placeholder format - ``String.format(<string>, <args>..)``. This is generally considered good practice anyway and produces more readable code.
 2. Move inline strings to a ``static final`` constant with a name beginning with ``_S``. I use ``_S1, _S2, ..._Sn``, attaching no meaning to the constant name since my IDE (Netbeans) lets me easily see the value by moving the cursor over a ``_S`` reference. I would imagine this would also be the case for other IDE's like Eclipse. However, you can use meaningful names if you wish just as long as they start with ``_S``.
