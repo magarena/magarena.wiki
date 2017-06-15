@@ -31,13 +31,14 @@ Each line in the file consists of a 10-digit number followed by an ``=`` sign an
 
 The small square ``▫`` prefix character has no meaning other than as a visual aid to help identify untranslated text both in the file and in the user interface itself. It should be removed when updating with the translation.
 
-The following characters are place-holders and should be left as-is, although it may be necessary to re-position within a phrase or sentence depending on the translation.
-```
-%s, %d    : replaced with dynamically generated data
-%%        : displays percentage symbol
-\n        : new-line
-<html>... : html tags
-```
+The following characters should be treated as literals although it may be necessary to re-position within a phrase or sentence depending on the language's grammatical rules.
+
+literal | description
+--- | ---
+``%s``, ``%d`` | replaced with dynamically generated data.
+``%%`` | displays percentage symbol.
+``\n`` | new-line
+``<html>``, ``<br>``, ... | various html tags.
 
 #### Header line
 Introduced in version 1.86, the first line of the translation file has been reserved for additional metadata and is updated each time Magarena creates a new translation file or synchronizes an existing one. This line, **which should remain unaltered in the translation file**, contains one or more values separated by the ``¦`` character as described in the following table.
