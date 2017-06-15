@@ -91,23 +91,12 @@ It may be difficult to work out the translation for some text. In these cases th
 ---    
        
 ### Developer Guide
-For the translation mechanism to work it requires following a simple convention for each class as described below (commit [a579c16](https://github.com/magarena/magarena/commit/a579c16ac0b43355a6fb45e0c3826f283f803d39) demonstrates the process). When Mangarena generates the translation file it uses reflection to look through each class in order to find all constants beginning with ``_S``.
+When Mangarena generates the translation file it uses reflection to look through each class in order to find all constants beginning with ``_S``. For this mechanism to work it requires following a simple convention (eg. see [a579c16](https://github.com/magarena/magarena/commit/a579c16ac0b43355a6fb45e0c3826f283f803d39)) - 
 
 1. Replace string concatenation (ie. using +) with the placeholder format - ``String.format(<string>, <args>..)``. This is generally considered good practice anyway and produces more readable code.
 2. Move inline strings to a ``static final`` constant with a name beginning with ``_S``. I use ``_S1, _S2, ..._Sn``, attaching no meaning to the constant name since my IDE (Netbeans) lets me easily see the value by moving the cursor over a ``_S`` reference. I would imagine this would also be the case for other IDE's like Eclipse. However, you can use meaningful names if you wish just as long as they start with ``_S``.
 3. Use ``MText.get(_S?)`` or ``MText.get(_S?, <args>..)`` in place of the inline string, where ``_S?`` is the equivalent ``_S`` reference.
-4. Where appropriate use the ``@StringContext`` annotation to better convey the meaning of a string to the translator. This will appear as a comment in the translation file.
-
-_Example_ 
-```java
- // translatable strings
-private static final String _S1 = "Deck";
-@StringContext(eg="Memnite is illegal in Standard.")
-private static final String _S2 ="<html>%s <b>%s</b> in %s.</html>";
-@StringContext(eg="Illegal deck size for Vintage.")
-private static final String _S3 = "Illegal deck size for %s.";
-private static final String _S4 = "A minimum of %d cards is required.";
-```
+4. Where appropriate use the ``@StringContext`` annotation to better convey the meaning of a string to the translator. This will appear as a comment in the translation file. For example, [#1](https://github.com/magarena/magarena/blob/master/src/magic/ui/widget/cards/table/EnumStrings.java#L13) and [#2](https://github.com/magarena/magarena/blob/master/src/magic/ui/screen/deck/tiled/HeaderPanel.java#L19)
 
 ---    
 
