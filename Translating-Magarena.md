@@ -37,8 +37,12 @@ literal | description
 --- | ---
 ``%s``, ``%d`` | replaced with dynamically generated data.
 ``%%`` | displays percentage symbol.
-``\n`` | new-line
+``\n``, ``\|`` | new-line
 ``<html>``, ``<br>``, ... | various html tags.
+``{f}`` | replaced with an icon.
+``\"`` | displays a double-quote.
+``\u2022 `` | displays the "•" (bullet) symbol.
+``\\`` | displays the "\\" (path separator) character.
 
 #### Header line
 Introduced in version 1.86, the first line of the translation file has been reserved for additional metadata and is updated each time Magarena creates a new translation file or synchronizes an existing one. This line, **which should remain unaltered in the translation file**, contains one or more values separated by the ``¦`` character as described in the following table.
