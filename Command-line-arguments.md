@@ -24,6 +24,35 @@ Runs a test class which sets up a game that can be used to test a specific gamep
 
 Sets the desired frames-per-second for animations such as when playing cards from hand during a game. By default this is 25 fps but setting this to the same rate as your monitor can greatly improve the smoothness of animations (eg. ``--fps 60``).
 
+``--headless``
+
+Can be used to run non-UI AI vs AI games in a console, for example -
+```
+java -jar Magarena.jar --headless 
+--ai1 MCTS --str1 8 --deck1 "legacy.Counter Slivers.dec" 
+--ai2 VEGAS --str2 8 --deck2 @ 
+--life 1 --games 3 --duels 3 --threads 4
+
+=================== AI vs AI (headless) ====================
+Threads : 4
+Life : 1
+Duels : 3
+Games : 3
+Using random seed 137951443840714
+P1 : monte carlo tree search [8]
+P2 : vegas [8]
+============================================================
+Duel 1 of 3
+D1 : Firemind top decks  /  legacy.Counter Slivers
+D2 : Prebuilt decks  /  Elves
+------------------------------------------------------------
+Game  Won  D1  D2  Duration
+1     D1   1   0   61.23
+2     D1   2   0   24.45
+3     D1   3   0   81.87
+============================================================
+```
+
 ### Configuration
 
 #### Windows
