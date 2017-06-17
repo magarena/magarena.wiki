@@ -16,7 +16,7 @@ Please note that the wiki is a work-in-progress with some pages out-of-date or
 incomplete. If you would like to help maintain these pages you would be very
 welcome (please see the [[feedback page|Reporting Issues]]).
 
-###Magarena History
+### Magarena History
 Magarena was designed and
 developed by ubeefx as a hobby project. The name is a contraction of mage and
 arena. Development started in June 2009 and it became open source in [November
