@@ -28,7 +28,7 @@ Sets the desired frames-per-second for animations such as when playing cards fro
 
 Can be used to run non-UI AI vs AI games in a console, for example -
 ```
-java -jar Magarena.jar --headless 
+java -Xms512M -Xmx1024M -jar Magarena.jar --headless 
 --ai1 MCTS --str1 8 --deck1 "legacy.Counter Slivers.dec" 
 --ai2 VEGAS --str2 8 --deck2 @ 
 --life 1 --games 3 --duels 3 --threads 4
