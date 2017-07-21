@@ -98,6 +98,11 @@ When Mangarena generates the translation file it uses reflection to look through
 3. Use ``MText.get(_S?)`` or ``MText.get(_S?, <args>..)`` in place of the inline string, where ``_S?`` is the equivalent ``_S`` reference.
 4. Where appropriate use the ``@StringContext`` annotation to better convey the meaning of a string to the translator. This will appear as a comment in the translation file. For example, [#1](https://github.com/magarena/magarena/blob/master/src/magic/ui/widget/cards/table/EnumStrings.java#L13) and [#2](https://github.com/magarena/magarena/blob/master/src/magic/ui/screen/deck/tiled/HeaderPanel.java#L19)
 
+#### Abbreviations
+When working with abbreviations there is a chance that you could end up with the same hash code which will cause problems with translations. For example, in English the abbreviation 'P' is used in player stats to refer to Games Played but on the card explorer screen it is used as a column heading for creature Power. Both screens defined 'P' as a translatable string and so generated duplicate hash codes, only one of which would actually end up in the translation file.
+
+To overcome this the `MText.abbreviate()` method was added to ensure a unique hash code that is based on an abbreviation _and_ its meaning. The following examples should help to explain how to use it - [`PlayerMiniStatsPanel`](https://github.com/magarena/magarena/blob/bc46cbbd056ae67ec9e9b8b3670960a5564b0756/src/magic/ui/screen/duel/player/PlayerMiniStatsPanel.java#L20) and [`CardTableColumn`](https://github.com/magarena/magarena/blob/bc46cbbd056ae67ec9e9b8b3670960a5564b0756/src/magic/ui/widget/cards/table/CardTableColumn.java#L48).
+
 ---    
 
 ### Keywords translation
