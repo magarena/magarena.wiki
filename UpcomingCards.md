@@ -13,6 +13,7 @@ Angel of the God-Pharaoh
 Apocalypse Demon
 Aven of Enduring Hope
 Aven Reedstalker
+Battlefield Scavenger
 Beneath the Sands
 Bitterblade Warrior
 Bitterbow Sharpshooters
@@ -107,6 +108,7 @@ Ramunap Ruins
 Razaketh's Rite
 Razaketh, the Foulblooded
 Resilient Khenra
+Resolute Survivors
 Return of the Nightstalkers
 Rhet-Crop Spearmaster
 Rhonas's Stalwart
@@ -133,8 +135,10 @@ Tah-Crop Elite
 Thalakos Dreamsower
 Thorned Moloch
 Torrential Gearhulk
+Trueheart Twins
 Unquenchable Thirst
 Unraveling Mummy
+Vizier of the True
 Wall of Forgotten Pharaohs
 War-Name Aspirant
 Watchful Naga
