@@ -25,6 +25,7 @@ Carrion Screecher
 Carrion Thrash
 Champion of Rhonas
 Chaos Maw
+Countervailing Winds
 Crash Through
 Crook of Condemnation
 Cunning Survivor
@@ -41,6 +42,7 @@ Destructive Force
 Devoted Crop-Mate
 Devotee of Strength
 Disposal Mummy
+Dreamspoiler Witches
 Dune Diviner
 Dunes of the Dead
 Dutiful Servants
@@ -56,6 +58,7 @@ Gamble
 Gideon, Martial Paragon
 Gift of Strength
 Gilded Cerodon
+Glen Elendra Pranksters
 Glory-Bound Initiate
 Glorybringer
 God-Pharaoh's Faithful
@@ -84,6 +87,7 @@ Magmaroth
 Manticore Eternal
 Marauding Boneslasher
 Merciless Eternal
+Misstep
 Moaning Wall
 Molten Primordial
 Mummy Paramount
@@ -97,6 +101,7 @@ Ominous Sphinx
 Open Fire
 Oracle of Bones
 Overcome
+Perilous Predicament
 Pride Sovereign
 Proven Combatant
 Psychic Transfer
@@ -117,6 +122,8 @@ Ruin Rat
 Sand Strangler
 Sandwurm Convergence
 Scavenger Grounds
+Scourge of Nel Toth
+Scrapheap Scrounger
 Scrounger of Souls
 Seer of the Last Tomorrow
 Sepulchral Primordial
@@ -138,11 +145,14 @@ Torrential Gearhulk
 Trueheart Twins
 Unquenchable Thirst
 Unraveling Mummy
+Veilstone Amulet
 Vizier of the True
 Wall of Forgotten Pharaohs
 War-Name Aspirant
 Watchful Naga
 Wildfire Eternal
+Wild Research
+Willbreaker
 Without Weakness
 Wretched Camel
 Zealot of the God-Pharaoh
