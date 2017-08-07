@@ -1,4 +1,4 @@
-The rules of the game follow the ones from [here](http://www.wizards.com/Magic/TCG/Article.aspx?x=magic/rules), with the following exceptions (taken to simplify the gameplay for the AI):
+The rules of the game follow the ones from [here](http://magic.wizards.com/en/gameplay/how-to-play), with the following exceptions (taken to simplify the gameplay for the AI):
 
 * no draws, there is always a winner
 
