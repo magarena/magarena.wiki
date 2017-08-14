@@ -2,8 +2,10 @@
 Ancestral Vision
 Arc Blade
 Arm with Aether
+Banewhip Punisher
 Barrin's Codex
 Blood Frenzy
+Bonds of Faith
 Bontu's Last Reckoning
 Coastal Wizard
 Contempt
@@ -17,6 +19,7 @@ Durkwood Baloth
 Duskrider Peregrine
 Errant Ephemeron
 Exsanguinate
+Fell the Mighty
 Festering March
 Flowstone Sculpture
 Giant Dustwasp
@@ -38,9 +41,12 @@ Merciless Javelineer
 Mindstab
 Nahiri, the Lithomancer
 Nantuko Shaman
+Oath of Gideon
 Ob Nixilis Reignited
 Petrified Plating
 Plunder
+Polymorphist's Jest
+Reality Shift
 Reality Strobe
 Restore Balance
 Rhonas's Last Stand
@@ -51,6 +57,8 @@ Sarkhan, the Dragonspeaker
 Search for Tomorrow
 Shade of Trokair
 Shivan Meteor
+Stormchaser Chimera
+Tezzeret the Schemer
 Tomoya the Revealer
 Viscerid Deepwalker
 Wheel of Fate
