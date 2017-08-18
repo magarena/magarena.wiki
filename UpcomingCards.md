@@ -1,4 +1,5 @@
 ~~~~
+Akoum Flameseeker
 Ammit Eternal
 Ancestral Vision
 Arc Blade
@@ -12,6 +13,7 @@ Bloodline Necromancer
 Bloodsworn Steward
 Bonds of Faith
 Bontu's Last Reckoning
+Clockwork Hydra
 Coastal Wizard
 Commando Raid
 Contempt
@@ -29,6 +31,7 @@ Durkwood Baloth
 Duskrider Peregrine
 Edgar Markov
 Errant Ephemeron
+Exemplar of Strength
 Exsanguinate
 Fell the Mighty
 Festering March
@@ -42,6 +45,7 @@ Hammer of Ruin
 Hapatra's Mark
 Heroes Remembered
 Horde of Notions
+Hungry Lynx
 Infiltrator il-Kor
 Inkfathom Witch
 Ith, High Arcanist
@@ -60,6 +64,7 @@ Mtenda Griffin
 Murk Strider
 Nahiri, the Lithomancer
 Nantuko Shaman
+Noosegraf Mob
 Oath of Gideon
 Ob Nixilis Reignited
 Oracle of Dust
