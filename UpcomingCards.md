@@ -16,6 +16,7 @@ Bontu's Last Reckoning
 Clockwork Hydra
 Coastal Wizard
 Commando Raid
+Confound
 Contempt
 Corpulent Corpse
 Creeperhulk
@@ -24,7 +25,9 @@ Crimson Honor Guard
 Cryptic Cruiser
 Cyclical Evolution
 Damnable Pact
+Dawn Charm
 Dawning Purist
+Despoiler of Souls
 Disappear
 Disrupt Decorum
 Durkwood Baloth
@@ -44,10 +47,14 @@ Graven Dominator
 Hammer of Ruin
 Hapatra's Mark
 Heroes Remembered
+Hindering Light
 Horde of Notions
 Hungry Lynx
+Hydromorph Guardian
+Hydromorph Gull
 Infiltrator il-Kor
 Inkfathom Witch
+Intervene
 Ith, High Arcanist
 Ivory Giant
 Jushi Apprentice
@@ -60,6 +67,7 @@ Marsh Flitter
 Merciless Javelineer
 Mind Raker
 Mindstab
+Mirror Sheen
 Mtenda Griffin
 Murk Strider
 Nahiri, the Lithomancer
@@ -76,6 +84,7 @@ Processor Assault
 Qasali Slingers
 Reality Shift
 Reality Strobe
+Rebuff the Wicked
 Restore Balance
 Rhonas's Last Stand
 Rift Bolt
@@ -93,9 +102,12 @@ Stormchaser Chimera
 Tezzeret the Schemer
 Tidal Influence
 Tomoya the Revealer
+Turn Aside
 Ulamog's Reclaimer
+Vigilant Martyr
 Viscerid Deepwalker
 Void Attendant
+Wasitora, Nekoru Queen
 Wasteland Strangler
 Wheel of Fate
 Zombie Cannibal
