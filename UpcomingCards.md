@@ -26,6 +26,7 @@ Cryptic Cruiser
 Cyclical Evolution
 Damnable Pact
 Dawn Charm
+Dawnglare Invoker
 Dawning Purist
 Despoiler of Souls
 Disappear
@@ -33,6 +34,7 @@ Disrupt Decorum
 Durkwood Baloth
 Duskrider Peregrine
 Edgar Markov
+Encircling Fissure
 Errant Ephemeron
 Exemplar of Strength
 Exsanguinate
@@ -44,6 +46,7 @@ Giant Dustwasp
 Goblin Vandal
 Graven Abomination
 Graven Dominator
+Greenbelt Rampager
 Hammer of Ruin
 Hapatra's Mark
 Heroes Remembered
@@ -54,9 +57,11 @@ Hydromorph Guardian
 Hydromorph Gull
 Infiltrator il-Kor
 Inkfathom Witch
+Instigator
 Intervene
 Ith, High Arcanist
 Ivory Giant
+Jinx
 Jushi Apprentice
 Kefnet's Last Word
 Keldon Halberdier
@@ -72,14 +77,17 @@ Mtenda Griffin
 Murk Strider
 Nahiri, the Lithomancer
 Nantuko Shaman
+Naya Charm
 Noosegraf Mob
 Oath of Gideon
 Ob Nixilis Reignited
+Olivia, Mobilized for War
 Oracle of Dust
 Petrified Plating
 Plunder
 Polis Crusher
 Polymorphist's Jest
+Primeval Light
 Processor Assault
 Qasali Slingers
 Reality Shift
@@ -93,8 +101,11 @@ River Hoopoe
 Ruin Processor
 Sarkhan, the Dragonspeaker
 Scalelord Reckoner
+Scroll of Origins
 Search for Tomorrow
+Sensei Golden-Tail
 Shade of Trokair
+Shimmering Mirage
 Shivan Meteor
 Sigil of Sleep
 Snow Hound
