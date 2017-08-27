@@ -1,7 +1,9 @@
 ~~~~
 Akoum Flameseeker
+Alms Beast
 Ammit Eternal
 Ancestral Vision
+Arahbo, Roar of the World
 Arc Blade
 Arm with Aether
 Banewhip Punisher
@@ -13,6 +15,7 @@ Bloodline Necromancer
 Bloodsworn Steward
 Bonds of Faith
 Bontu's Last Reckoning
+Champion of Wits
 Clockwork Hydra
 Coastal Wizard
 Commando Raid
@@ -33,6 +36,7 @@ Disappear
 Disrupt Decorum
 Durkwood Baloth
 Duskrider Peregrine
+Earthshaker Khenra
 Edgar Markov
 Encircling Fissure
 Errant Ephemeron
@@ -46,6 +50,7 @@ Giant Dustwasp
 Goblin Vandal
 Graven Abomination
 Graven Dominator
+Greater Werewolf
 Greenbelt Rampager
 Hammer of Ruin
 Hapatra's Mark
@@ -83,6 +88,7 @@ Oath of Gideon
 Ob Nixilis Reignited
 Olivia, Mobilized for War
 Oracle of Dust
+Patron of the Vein
 Petrified Plating
 Plunder
 Polis Crusher
@@ -108,9 +114,12 @@ Shade of Trokair
 Shimmering Mirage
 Shivan Meteor
 Sigil of Sleep
+Sinuous Striker
 Snow Hound
 Stormchaser Chimera
+Sunscourge Champion
 Tezzeret the Schemer
+The Wretched
 Tidal Influence
 Tomoya the Revealer
 Turn Aside
@@ -118,6 +127,7 @@ Ulamog's Reclaimer
 Vigilant Martyr
 Viscerid Deepwalker
 Void Attendant
+Wall of Nets
 Wasitora, Nekoru Queen
 Wasteland Strangler
 Wheel of Fate
