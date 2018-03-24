@@ -7,7 +7,7 @@ For most games, the game tree is very large, therefore the objective of the AI i
 
 Monte-Carlo Tree Search (MCTS) is a kind of new game playing AI developed in 2006. Compared to the traditional [Minimax](/magarena/magarena/wiki/AIMinimax) algorithm, MCTS has the advantage that it does not need any domain knowledge, works well on games with large branching factors, and be made to run in a fix amount of time. However, MCTS is unable to discover intricate lines of play that can lead to a win.
 
-Each iteration of MCTS consist of the followng four steps:
+Each iteration of MCTS consist of the following four steps:
 
 -   selection: move down the game tree until we reach an explored part of the tree
 -   simulation: "explore" the tree by playing a random game (both players make moves at random until someone loses)
