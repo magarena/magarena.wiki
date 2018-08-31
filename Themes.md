@@ -7,9 +7,11 @@ To install a single theme copy the zip file into the ``<install>/Magarena/themes
 ### Custom background image
 If you would prefer your own background then you can override the theme image by dragging and dropping an image file directly into Magarena. You can switch this custom background on or off independently of the theme via the ``Settings -> Preferences -> Theme -> Custom background`` option. For loads of amazing backdrops check out [Wallpaper Abyss](http://wall.alphacoders.com/highest_rated.php) - it even has options to crop/stretch images to suit your resolution.
 
+[Haunted Forest](https://www.youtube.com/watch?v=oK0cYBcrtmU) ![](https://www.slightlymagic.net/forum/download/file.php?id=33584&mode=view) ![](https://www.slightlymagic.net/forum/download/file.php?id=33583&mode=view) ![](https://www.slightlymagic.net/forum/download/file.php?id=33581&mode=view)
+
 ### More themes
 Please click on the theme name to download the zip file.
-
+ 
 [Felt](https://github.com/magarena/magarena-themes/releases/download/1.0/felt_theme.zip) (included in the game)
 [[screenshots/theme_felt.jpg]]
 
