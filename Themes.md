@@ -1,3 +1,9 @@
+</b><br>
+</b><br>
+<img src="https://github.com/Total-Control/Haunted-Forest/blob/master/Magarena.gif">
+</b><br>
+</b><br>
+</b><br>
 Magarena lets you change its look-and-feel using themes. Below you can find a selection of popular themes to download - please note the [Felt](https://github.com/magarena/magarena-themes/releases/download/1.0/felt_theme.zip) theme is already included by default. There are also loads of excellent user created themes available in the [Themes forum](http://www.slightlymagic.net/forum/viewforum.php?f=89). Please see [[Customizing Magarena]] on how to create your own theme.
 
 ### Installation instructions
@@ -19,11 +25,7 @@ Please click on the theme name to download the zip file.
 </b><br>Complete Control
 </b><br>
 </b><br>
-<a href="https://www.youtube.com/watch?v=oK0cYBcrtmU">Youtube Preview</a>
-<br><br>
-<img src="https://www.slightlymagic.net/forum/download/file.php?id=33584&mode=view">
-<img src="https://www.slightlymagic.net/forum/download/file.php?id=33583&mode=view">
-<img src="https://www.slightlymagic.net/forum/download/file.php?id=33581&mode=view">
+<img src="https://github.com/Total-Control/Magarena-Theme-Images/blob/master/Promo.gif">
 </p>
 
 </b><br>
