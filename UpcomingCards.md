@@ -1,168 +1,149 @@
 ~~~~
-Academy Drake
-Academy Journeymage
-Adamant Will
-Adeliz, the Cinder Wind
-Adventurous Impulse
-Aegis of the Heavens
-Aerial Engineer
-Aethershield Artificer
-Aether Tunnel
-Ajani's Welcome
-Amaranthine Wall
-Angel of the Dawn
-Arcane Encyclopedia
-Arcane Flight
-Artificer's Assistant
-Arvad the Cursed
-Aven Sentry
-Aven Wind Mage
-Aviation Pioneer
-Baloth Gorger
-Befuddle
-Benalish Honor Guard
-Benalish Marshal
-Blessed Light
-Bloodtallow Candle
-Bogstomper
-Cabal Evangel
-Cabal Paladin
-Caligo Skin-Witch
-Call the Cavalry
-Cast Down
-Cavalry Drillmaster
-Charge
-Cleansing Nova
-Cold-Water Snapper
-Colossal Majesty
-Danitha Capashen, Paragon
-Daring Archaeologist
-D'Avenant Trapper
-Deathbloom Thallid
-Draconic Disciple
-Dragon's Hoard
-Dread Shade
-Dwarven Priest
-Dwindle
-Elvish Clancaller
-Epicure of Blood
-Eviscerate
-Excavation Elephant
-Exclusion Mage
-Fell Specter
-Feral Abomination
-Fervent Strike
-Fiery Finish
-Fiery Intervention
-Forebear's Blade
-Fountain of Renewal
-Frilled Sea Serpent
-Gallant Cavalry
-Gearsmith Guardian
-Gearsmith Prodigy
-Ghitu Chronicler
-Ghitu Journeymage
-Ghitu Lavarunner
-Gigantosaurus
-Goblin Instigator
-Goblin Motivator
-Goblin Trashmaster
-Greenwood Sentinel
-Guardians of Koilos
-Havoc Devils
-Hieromancer's Cage
-Hired Blade
-History of Benalia
-Hostile Minotaur
-Howling Golem
-Jhoira, Weatherlight Captain
-Jousting Lance
-Keldon Raider
-Keldon Warcaller
-Knight of New Benalia
-Knight of the Tusk
-Knight's Pledge
-Krosan Druid
-Lightning Mare
-Llanowar Scout
-Loxodon Line Breaker
-Lyra Dawnbringer
-Mammoth Spider
-Marauder's Axe
-Melira's Keepers
-Memorial to Folly
-Memorial to Genius
-Memorial to Glory
-Memorial to War
-Mesa Unicorn
-Meteor Golem
-Mirror Image
-Mystic Archaeologist
-Naru Meha, Master Wizard
-Onakke Ogre
-Open the Graves
-Pardic Wanderer
-Pegasus Courser
-Pierce the Sky
-Plague Mare
-Poison-Tip Archer
-Primevals' Glorious Rebirth
-Primordial Wurm
-Prodigious Growth
-Pyromantic Pilgrim
-Radiating Lightning
-Rat Colony
-Ravenous Harpy
-Regal Bloodlord
-Remorseful Cleric
-Revitalize
-Rhox Oracle
-Root Snare
-Run Amok
-Rustwing Falcon
-Sai, Master Thopterist
-Salvager of Secrets
-Satyr Enchanter
-Scholar of Stars
-Seal Away
-Sentinel of the Pearl Trident
-Sergeant-at-Arms
-Serra Disciple
-Short Sword
-Siegebreaker Giant
-Skittering Surveyor
-Skyscanner
-Sovereign's Bite
-Sparring Construct
-Spore Swarm
-Star-Crowned Stag
-Steel Leaf Champion
-Stitcher's Supplier
-Strangling Spores
-Supreme Phantom
-Surge Mare
-Suspicious Bookcase
-Take Vengeance
-Teferi's Sentinel
-Temporal Machinations
-Teshar, Ancestor's Apostle
-Tetsuko Umezawa, Fugitive
-Thallid Soothsayer
-Thorn Lieutenant
-Tolarian Scholar
-Trusty Packbeast
-Uncomfortable Chill
-Untamed Kavu
-Valiant Knight
-Vampire Neonate
-Vampire Sovereign
-Vigilant Baloth
-Vine Mare
-Voltaic Servant
-Wall of Mist
-Warlord's Fury
-Wizard's Retort
-Yargle, Glutton of Urborg
-Yavimaya Sapherd
-Zhalfirin Void
+Abnormal Endurance
+Ancient Stone Idol
+Angel of Fury
+Angrath, the Flame-Chained
+Awaken the Sky Tyrant
+Balustrade Spy
+Barrier of Bones
+Bartizan Bats
+Beast Whisperer
+Blackblade Reforged
+Bloodspore Thrinax
+Bloodtracker
+Bone Dragon
+Boros Locket
+Burglar Rat
+Candlelight Vigil
+Capture Sphere
+Centaur Peacemaker
+Citywide Bust
+Collar the Culprit
+Command the Storm
+Consuming Aberration
+Corpse Augur
+Crash of Rhino Beetles
+Daybreak Chaplain
+Demonic Vigor
+Demon of Catastrophes
+Demotion
+Destroy the Evidence
+Devkarin Dissident
+Dimir Locket
+Disinformation Campaign
+Douser of Lights
+Druidic Satchel
+Edgewalker
+Electrostatic Field
+Enshrouding Mist
+Erayo's Essence
+Erayo, Soratami Ascendant
+Erstwhile Trooper
+Ezuri, Claw of Progress
+Fearless Halberdier
+Fearsome Awakening
+Felhide Spiritbinder
+Fire Urchin
+Fresh-Faced Recruit
+Frostwielder
+Fungal Infection
+Galvanoth
+Garrison Sergeant
+Gatekeeper Gargoyle
+Gateway Plaza
+Generous Stray
+Gift of Growth
+Goblin Kaboomist
+Goblin Locksmith
+Goblin Spymaster
+Golgari Findbroker
+Golgari Locket
+Golgari Raiders
+Grappling Sundew
+Graveyard Marshal
+Grief Tyrant
+Grunn, the Lonely King
+Guardian of the Ages
+Hadana's Climb
+Healer's Hawk
+Hellion Eruption
+Herald of Faith
+Heroes' Podium
+Hired Poisoner
+Inspiring Unicorn
+Invoke the Divine
+Izzet Locket
+Kalemne, Disciple of Iroas
+Kestia, the Cultivator
+Knight of Autumn
+Kraul Swarm
+Kumano, Master Yamabushi
+Lava Coil
+Legion Guildmage
+Lich's Caress
+Lightning Coils
+Living Artifact
+Loyal Cathar
+Marchesa, the Black Rose
+Michiko Konda, Truth Seeker
+Mind Funeral
+Mizzix of the Izmagnus
+Morbid Bloom
+Muse Drake
+Myr Servitor
+Nezumi Shortfang
+Night Incarnate
+Nightveil Predator
+Nightveil Sprite
+Omnispell Adept
+Ornery Goblin
+Passwall Adept
+Phytotitan
+Pinpoint Avalanche
+Pitiless Gorgon
+Portcullis Vine
+Pyromancer's Assault
+Queen Marchesa
+Ragemonger
+Rampaging Monument
+Ritual of Soot
+Roc Charger
+Rubblebelt Boar
+Sage-Eye Avengers
+Sea Legs
+Selesnya Locket
+Sentinel of the Eternal Watch
+Settle the Score
+Sinister Sabotage
+Skyline Scout
+Smelt-Ward Minotaur
+Spinal Centipede
+Stabwhisker the Odious
+Street Riot
+Subterranean Tremors
+Swiftblade Vindicator
+Talons of Wildwood
+Tempt with Vengeance
+Tenth District Guard
+Thantis, the Warweaver
+The Immortal Sun
+Thoughtbound Phantasm
+Torch Courier
+Undercity Informer
+Unexplained Disappearance
+Unhallowed Cathar
+Urban Utopia
+Urgoros, the Empty One
+Vedalken Mesmerist
+Veiled Shade
+Verix Bladewing
+Vernadi Shieldmate
+Wary Okapi
+Wash Out
+Whisper Agent
+Whisper, Blood Liturgist
+Wild Ceratok
+Winged Temple of Orazca
+Wishcoin Crab
+Zahid, Djinn of the Lamp
 ~~~~
