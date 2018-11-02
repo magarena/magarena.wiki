@@ -22,4 +22,4 @@ The rules of the game follow the ones from [here](http://magic.wizards.com/en/ga
 
 * creatures cannot attack planeswalkers and unblocked attacks can be redirected to planeswalkers
 
-* generic cost reduction does not affect {X} cost, color cost reduction does not affect hybrid mana cost
+* generic cost reduction does not affect {X} cost, colored cost reduction does not affect hybrid mana cost
