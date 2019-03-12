@@ -57,6 +57,5 @@ Instead of always playing till the end of the game in a simulation, we can make 
 References[](#References)
 =========================
 
--   [Sensei's Library: Monte Carlo Tree Search in GO](http://senseis.xmp.net/?MonteCarlo)
--   [Monte-Carlo Tree Search in Lines of Action](http://www.personeel.unimaas.nl/m-winands/documents/TCIAIG_mctsloa.pdf)
-
+- [A Survey of Monte Carlo Tree Search Methods](http://mcts.ai/pubs/mcts-survey-master.pdf)
+- [Monte-Carlo Tree Search (Chaslot's PhD Thesis)](https://project.dke.maastrichtuniversity.nl/games/files/phd/Chaslot_thesis.pdf)
