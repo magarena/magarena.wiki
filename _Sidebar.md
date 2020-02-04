@@ -1,4 +1,4 @@
-[Welcome](/magarena/magarena/wiki)  
+[Home](/magarena/magarena/wiki)  
 [[Getting Started]]  
 [[Upgrading|Upgrading-to-a-new-release]]   
 [[Command-line arguments]]  
@@ -7,10 +7,11 @@
 
 Player Guide
 ---
-[[Keyboard shortcuts]]   
-[[Themes]]   
-[[Customizing Magarena]]  
-[[Translating Magarena]]
+[[Keyboard shortcuts]]  
+[[Supported deck formats]]  
+[[Themes]]  
+[[Customizing Magarena]]    
+[[Translating Magarena]]  
 
 **User Interface**   
 [[Main Menu Screen]]   
