@@ -13,4 +13,4 @@ draft logs (.draft) | :x: | :x:
 Cockatrice (.cod) | :x: | :x:
 OCTGN 2/3 (.o8d) | :x: | :x:
 
-* Sideboard not supported (when importing a deck, Magarena ignores is) 
+*_Sideboard not supported (when importing a deck, Magarena ignores is)_
