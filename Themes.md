@@ -20,12 +20,12 @@ Please click on the theme name to download the zip file.
 </b><br>
 </b><br>
 </b><br>
-<a href="https://github.com/Total-Control/Haunted-Forest/archive/Folders.zip">Haunted Forest</a>
+<a href="https://github.com/Total-Control/Art-Cabin/archive/Folders.zip">Art Cabin</a>
 </b><br>By
 </b><br>Complete Control
 </b><br>
 </b><br>
-<img src="https://github.com/Total-Control/Magarena-Theme-Images/blob/master/Promo.gif">
+<img src="https://github.com/Total-Control/Magarena-Theme-Images/blob/master/Promo%20Animation.gif">
 </p>
 
 </b><br>
