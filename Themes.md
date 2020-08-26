@@ -1,6 +1,6 @@
 </b><br>
 </b><br>
-<img src="https://github.com/Total-Control/Haunted-Forest/blob/master/Magarena.gif">
+<img src="https://github.com/Total-Control/Art-Cabin/blob/Folders/Magarena.gif">
 </b><br>
 </b><br>
 </b><br>
