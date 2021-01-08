@@ -1,6 +1,6 @@
 </b><br>
 </b><br>
-<img src="https://github.com/Total-Control/Art-Cabin/blob/Folders/Magarena.gif">
+<img src="https://github.com/Total-Control/Miscellaneous/raw/main/Magarena%20Animation.png">
 </b><br>
 </b><br>
 </b><br>
