@@ -1,10 +1,10 @@
 ### Magarena 1.96 (Stable Version)
 
-<a href="https://linkify.me/uL7IO58"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/uL7IO58">Magarena for Windows</a>
+<a href="https://github.com/magarena/magarena/releases/tag/1.96"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/uL7IO58">Magarena for Windows</a>
 
-<a href="https://github.com/magarena/magarena/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/magarena/magarena/releases">Magarena for Mac</a>
+<a href="https://github.com/magarena/magarena/releases/tag/1.96"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/magarena/magarena/releases">Magarena for Mac</a>
 
-<a href="https://github.com/magarena/magarena/releases"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/magarena/magarena/releases">Magarena for Linux</a>
+<a href="https://github.com/magarena/magarena/releases/tag/1.96"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/magarena/magarena/releases">Magarena for Linux</a>
 
 
 Magarena is an open-source, single-player fantasy card game played against a
